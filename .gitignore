@@ -1,0 +1,7 @@
+.obsidian/
+_templates/
+.trash/
+.DS_Store
+*.log
+.env
+*.key
