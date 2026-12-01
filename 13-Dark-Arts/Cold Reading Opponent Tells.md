@@ -71,3 +71,8 @@ Watch five minutes of a recorded interview. Write down three tells you notice, t
 - Related: [[Biases Affecting Your Opponent]]
 - Related: [[Tilt Engineering - Disrupting Focus and Tempo]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (39/80):** ← Previous: [[Opponent Modeling - Ego, Skill, Temperament]] · [[Dark Arts MOC|Section index]] · Next: [[Adapting Mid-Debate - No Fixed Playbook]] →
+<!--/nav-->

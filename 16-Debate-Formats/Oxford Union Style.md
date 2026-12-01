@@ -75,3 +75,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[British Parliamentary]]
 - [[Political and Televised Debates]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (23/32):** ← Previous: [[Public Forum Evidence Standards]] · [[Debate Formats MOC|Section index]] · Next: [[Karl Popper and Oxford Styles]] →
+<!--/nav-->

@@ -59,3 +59,8 @@ The opponent consistently rejects evidence without explanation, demands impossib
 - [[Refutation and Rebuttal]]
 - [[Coaching Frameworks]]
 - [[Managing Adrenaline and Anxiety]]
+
+<!--nav-->
+---
+**Reading order (2/33):** ← Previous: [[Master Counter-Strategy Matrix]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Straw Man]] →
+<!--/nav-->

@@ -72,3 +72,8 @@ Ask five questions.
 - [[Lincoln Douglas Debate]]
 - [[Public Forum Debate]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
+
+<!--nav-->
+---
+**Reading order (2/32):** ← Previous: [[Master Format Guide]] · [[Debate Formats MOC|Section index]] · Next: [[Format Comparison]] →
+<!--/nav-->

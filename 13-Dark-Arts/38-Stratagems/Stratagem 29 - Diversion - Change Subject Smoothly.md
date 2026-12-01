@@ -96,3 +96,8 @@ The diversion is the red herring in its stratagem form (see [[Red Herring]]). It
 - Similar: [[Stratagem 18 - Interrupt, Break, Divert|Stratagem 18: Interrupt, Break, Divert]], [[Stratagem 19 - Make It General When Asked Specific|Stratagem 19: Make It General]], [[Stratagem 9 - Deviating Question Order|Stratagem 9: Deviating Question Order]]
 - Fallacy: [[Red Herring]]
 - Fallacy: [[Whataboutism]]
+
+<!--nav-->
+---
+**Reading order (71/80):** ← Previous: [[Stratagem 28 - Address Audience Not Opponent]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 30 - Appeal to Authority Over Reason]] →
+<!--/nav-->

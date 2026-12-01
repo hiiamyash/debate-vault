@@ -116,3 +116,8 @@ To evaluate preference utilitarianism claims fairly:
 - [[Negative Utilitarianism]] - A variant focused on minimizing suffering
 - [[Bentham and Mill]] - Bentham was hedonistic; Mill's later influence opened space for preference-based views
 - [[Peter Singer and Modern Utilitarianism]] - A specific thinker note
+
+<!--nav-->
+---
+**Reading order (7/38):** ← Previous: [[Rule Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Negative Utilitarianism]] →
+<!--/nav-->

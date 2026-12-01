@@ -14,6 +14,53 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Counter Tactics: 33 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Overview
+1. [[Master Counter-Strategy Matrix]]
+2. [[When to Walk Away]]
+
+### Against distortion
+3. [[Countering Straw Man]]
+4. [[Countering Red Herrings]]
+5. [[Countering False Dilemmas]]
+6. [[Countering Slippery Slopes]]
+7. [[Countering Motte-and-Bailey]]
+8. [[Countering Moving Goalposts]]
+9. [[Countering Loaded Language]]
+10. [[Countering Leading Questions]]
+11. [[Countering Technical Jargon as Shield]]
+12. [[Bait and Switch]]
+
+### Against bad evidence
+13. [[Countering Cherry-Picked Statistics]]
+14. [[Countering Fabricated Evidence]]
+15. [[Countering Authority Fallacies]]
+16. [[Countering Anchoring]]
+17. [[Countering Bandwagon Effect]]
+
+### Against overload and rules abuse
+18. [[Countering Gish Gallop]]
+19. [[Countering Speed and Spreading]]
+20. [[Countering Extension Abuses]]
+21. [[Countering Rule-Lawyering]]
+
+### Against personal and emotional pressure
+22. [[Countering Ad Hominem]]
+23. [[Counter Poisoning the Well]]
+24. [[Countering Whataboutism]]
+25. [[Countering Sealioning]]
+26. [[Countering Concern Trolling]]
+27. [[Countering Appeals to Emotion]]
+28. [[Countering Emotional Manipulation]]
+29. [[Countering Gaslighting and DARVO]]
+30. [[Countering Tilt and Provocation]]
+31. [[Countering Interruption and Volume]]
+32. [[Counter Steelmanning]]
+33. [[Godwin's Law]]
+
 ## All notes (33)
 
 - [[Bait and Switch]] — Presenting one claim or definition to win agreement, then replacing it with a different one that does the real work

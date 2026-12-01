@@ -63,3 +63,8 @@ Take 5 common disadvantages (Policy) or opposition arguments (BP). For each, wri
 - Tactic: [[Concession Judo]]
 - Skill: [[Refutation and Rebuttal]]
 - Skill: [[CX POIs and Questioning]]
+
+<!--nav-->
+---
+**Reading order (11/40):** ← Previous: [[First 30 Seconds vs Last 30 Seconds]] · [[Debate Tactics MOC|Section index]] · Next: [[Advanced Turns - Link and Impact]] →
+<!--/nav-->

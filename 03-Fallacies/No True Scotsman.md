@@ -73,3 +73,8 @@ created: 2026-11-28
 - [[Special Pleading]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (31/65):** ← Previous: [[Special Pleading]] · [[Fallacies MOC|Section index]] · Next: [[Moving Goalposts]] →
+<!--/nav-->

@@ -53,3 +53,8 @@ A legitimate average used for what it can show, such as total cost across a popu
 - [[Misleading Axes]]
 - [[Refuting Statistics Live]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (56/65):** ← Previous: [[Base-Rate Neglect]] · [[Fallacies MOC|Section index]] · Next: [[Simpson's Paradox]] →
+<!--/nav-->

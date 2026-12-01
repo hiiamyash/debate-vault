@@ -98,3 +98,8 @@ Deontology provides the **primary alternative framework** to utilitarianism in v
 - [[Rawls' Theory of Justice]]
 - [[Deontology]]
 - [[Deontology]]
+
+<!--nav-->
+---
+**Reading order (12/38):** ← Previous: [[Longtermism]] · [[Ethics MOC|Section index]] · Next: [[Kantian Deontology]] →
+<!--/nav-->

@@ -85,3 +85,8 @@ Hidden premises are often the weakest links in a motion. If you can show a premi
 - [[Argument Types and Schemes]]
 - [[Burden of Proof]]
 - [[Motion Analysis in 5 Minutes]]
+
+<!--nav-->
+---
+**Reading order (5/68):** ← Previous: [[Motion Analysis in 5 Minutes]] · [[Core Debate Skills MOC|Section index]] · Next: [[Definitions]] →
+<!--/nav-->

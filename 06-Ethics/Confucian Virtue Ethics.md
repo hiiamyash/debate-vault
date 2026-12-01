@@ -133,3 +133,8 @@ Confucian ethics offers a distinctive perspective that challenges Western moral 
 - [[Daoism as Framework]]
 - [[Social Contract Tradition]]
 - [[Relativism vs Objectivity|Cultural Relativism in Debate]]
+
+<!--nav-->
+---
+**Reading order (22/38):** ← Previous: [[Stoic Ethics]] · [[Ethics MOC|Section index]] · Next: [[MacIntyre and Narrative Virtue]] →
+<!--/nav-->

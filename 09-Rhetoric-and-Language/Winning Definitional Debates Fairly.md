@@ -161,3 +161,8 @@ Acknowledge legitimate scope while maintaining your core arguments:
 - [[Burke and Dramatism]]
 - [[Metaphor and Analogy]]
 - [[Repetition, Rule of Three, Antithesis]]
+
+<!--nav-->
+---
+**Reading order (17/26):** ← Previous: [[Definitions - Types and Fights]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Framing and Reframing]] →
+<!--/nav-->

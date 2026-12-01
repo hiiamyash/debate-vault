@@ -61,3 +61,8 @@ Choosing the wrong response type is a common source of inefficiency. For example
 - [[Attacking Warrants]]
 - [[Attacking Evidence]]
 - [[Attacking Impacts]]
+
+<!--nav-->
+---
+**Reading order (46/68):** ← Previous: [[Engagement - Meeting Best Argument]] · [[Core Debate Skills MOC|Section index]] · Next: [[Refutation and Rebuttal]] →
+<!--/nav-->

@@ -205,3 +205,8 @@ This shows the judge **multiple independent paths to the ballot**.
 - [[Framing and Language]]
 - [[Persuasion vs Manipulation]]
 - [[Final Speech Craft - Vision, Emotion, Logic]]
+
+<!--nav-->
+---
+**Reading order (12/21):** ← Previous: [[Reply Speeches - WSDC and Australs]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Extensions in BP Closing Half]] →
+<!--/nav-->

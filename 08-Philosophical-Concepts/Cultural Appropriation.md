@@ -81,3 +81,8 @@ Cultural Appropriation arguments structure discussions about identity politics, 
 - [[Harm Principle]]
 - [[Feminism - Waves and Branches]]
 - [[Moral Relativism]]
+
+<!--nav-->
+---
+**Reading order (47/63):** ← Previous: [[Political Ideology Spectrum]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Aesthetics - Art and Morality]] →
+<!--/nav-->

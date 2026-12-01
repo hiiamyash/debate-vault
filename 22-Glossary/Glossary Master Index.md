@@ -198,3 +198,8 @@ created: 2026-11-29
 - [[Format Terms Master Index]]
 - [[Debate Terms Master Index]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (2/39):** ← Previous: [[Glossary A-Z]] · [[Glossary MOC|Section index]] · Next: [[Master Glossary Cross-Reference]] →
+<!--/nav-->

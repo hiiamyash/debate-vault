@@ -75,3 +75,8 @@ Choosing the format that suits your goals (policy skills for law and research ro
 - [[Lincoln Douglas Debate]]
 - [[Public Forum Debate]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
+
+<!--nav-->
+---
+**Reading order (3/32):** ← Previous: [[Format Comparison and Choosing Your Path]] · [[Debate Formats MOC|Section index]] · Next: [[British Parliamentary]] →
+<!--/nav-->

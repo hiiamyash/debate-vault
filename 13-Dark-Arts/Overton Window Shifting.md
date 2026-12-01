@@ -72,3 +72,8 @@ Map a contested issue as a line from far left to far right. Write the position y
 - Related: [[Illusory Truth Effect]]
 - Related: [[Social Media Debate Dynamics]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (36/80):** ← Previous: [[Reputation Warfare]] · [[Dark Arts MOC|Section index]] · Next: [[Rules-Based Exploitation]] →
+<!--/nav-->

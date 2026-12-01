@@ -87,3 +87,8 @@ created: 2026-11-28
 - [[In-Group Bias]]
 - [[Countering Whataboutism]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (28/65):** ← Previous: [[Red Herring]] · [[Fallacies MOC|Section index]] · Next: [[Shifting the Burden]] →
+<!--/nav-->

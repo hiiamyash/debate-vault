@@ -73,3 +73,8 @@ Record a three-minute talk weekly and review for pace, filler words, eye contact
 - [[Everyday Arguments]]
 - [[Debate at Work]]
 - [[Social Media Debate Dynamics]]
+
+<!--nav-->
+---
+**Reading order (11/44):** ← Previous: [[Public Speaking]] · [[Real World Debate MOC|Section index]] · Next: [[TED-Style Talks and Keynotes]] →
+<!--/nav-->

@@ -89,3 +89,8 @@ created: 2026-11-29
 - [[Motion Analysis in 5 Minutes|Motion Analysis]]
 - [[Debate Formats MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (32/39):** ← Previous: [[Glossary Z - Zone of Agreement to Zombie Argument]] · [[Glossary MOC|Section index]] · Next: [[Logic Terms Master Index]] →
+<!--/nav-->

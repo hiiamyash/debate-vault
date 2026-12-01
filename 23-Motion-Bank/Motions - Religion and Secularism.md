@@ -97,3 +97,8 @@ This theme encompasses motions about the relationship between religious institut
 - [[Economics Motions]]
 - [[Environment Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (13/17):** ← Previous: [[Motions - Gender and Identity]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Media and Culture]] →
+<!--/nav-->

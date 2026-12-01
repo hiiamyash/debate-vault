@@ -92,3 +92,8 @@ created: 2026-11-28
 - [[Fair vs Unfair Definitions|Definition Traps]]
 - [[Fallacies MOC]]
 - [[Multi-Step Socratic Traps|Socratic Questioning]]
+
+<!--nav-->
+---
+**Reading order (26/65):** ← Previous: [[Complex Question]] · [[Fallacies MOC|Section index]] · Next: [[Red Herring]] →
+<!--/nav-->

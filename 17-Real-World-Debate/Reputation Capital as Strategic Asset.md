@@ -60,3 +60,8 @@ Reputation changes what you can do. Trusted speakers can use shorter arguments a
 > - [[Everyday Arguments and Relationships]]
 > - [[Persuasion at Scale]]
 > - [[Enforcers and Penalties]]
+
+<!--nav-->
+---
+**Reading order (38/44):** ← Previous: [[Repeated vs One-Shot Games]] · [[Real World Debate MOC|Section index]] · Next: [[Strategic Economics of Dirty Tactics]] →
+<!--/nav-->

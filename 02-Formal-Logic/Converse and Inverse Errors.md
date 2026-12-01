@@ -145,3 +145,8 @@ Judges themselves sometimes commit these errors when evaluating "necessity" or "
 - [[Validity vs Soundness]]
 - [[Biconditional Introduction and Elimination]]
 - [[Translating Natural Language to Logical Form]]
+
+<!--nav-->
+---
+**Reading order (21/28):** ← Previous: [[Reductio ad Absurdum]] · [[Formal Logic MOC|Section index]] · Next: [[Dilemmas and False Dilemmas]] →
+<!--/nav-->

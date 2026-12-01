@@ -110,3 +110,8 @@ Poor argument selection is the root cause of most round losses. A weaker argumen
 
 ---
 STATUS | Choosing Arguments | drafted | cicero
+
+<!--nav-->
+---
+**Reading order (29/68):** ← Previous: [[Argument Structuring]] · [[Core Debate Skills MOC|Section index]] · Next: [[Constructing a Case]] →
+<!--/nav-->

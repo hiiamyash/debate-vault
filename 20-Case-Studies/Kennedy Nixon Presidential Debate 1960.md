@@ -56,3 +56,8 @@ The first debate mattered because it let a younger senator be measured next to t
 - [[Buckley-Vidal 1968|Buckley Vidal Debate]]
 - [[Cialdini Principles]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (8/22):** ← Previous: [[Kennedy-Nixon 1960]] · [[Case Studies MOC|Section index]] · Next: [[Buckley-Baldwin Cambridge 1965]] →
+<!--/nav-->

@@ -14,6 +14,49 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Persuasion Psychology: 29 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Framework
+1. [[Persuasion Psychology Master Framework]]
+2. [[Persuasion vs Manipulation]]
+3. [[Elaboration Likelihood Model]]
+4. [[Source Credibility and Likeability]]
+5. [[Authority Without Arrogance]]
+
+### Cialdini
+6. [[Cialdini Principles]]
+7. [[Cialdini Principles - Reciprocity and Commitment]]
+8. [[Cialdini Principles - Social Proof and Authority]]
+9. [[Cialdini Principles - Liking, Scarcity, and Unity]]
+10. [[Inoculation Theory]]
+11. [[Backfire Effect in Persuasion]]
+
+### Know your audience
+12. [[Audience Analysis]]
+13. [[Audience Adaptation by Setting]]
+14. [[Cultural Adaptation]]
+15. [[Judge Types - Lay, Parent, and Flow]]
+16. [[Reading and Adapting to Paradigms]]
+17. [[Adjusting Register and Evidence Density]]
+18. [[Winning the Ballot vs Winning the Audience]]
+
+### Moral and hostile audiences
+19. [[Moral Foundations Theory]]
+20. [[Arguing Across Moral Lines]]
+21. [[Deep Canvassing and Street Epistemology]]
+22. [[Persuading Hostile Crowds]]
+23. [[Handling Identity-Based Attacks]]
+
+### Presence and composure
+24. [[Humor, Humility, and Warmth]]
+25. [[Reading Nonverbal Cues]]
+26. [[Managing Adrenaline and Anxiety]]
+27. [[Mindfulness and Pre-Round Routines]]
+28. [[Training for Peak Performance]]
+29. [[Resilience After a Bad Round]]
+
 ## All notes (29)
 
 - [[Adjusting Register and Evidence Density]] — Persuasive communication hinges on calibrating two critical dimensions: register (formality, tone, and stylistic complexity)...

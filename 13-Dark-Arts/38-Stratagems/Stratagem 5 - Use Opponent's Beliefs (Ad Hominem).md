@@ -96,3 +96,8 @@ This stratagem is **not** the abusive ad hominem fallacy (attacking character). 
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Ad Hominem Circumstantial]], [[Tu Quoque]]
 - Concept: [[Standards and Value Frameworks|Framework Debate]], [[Running Principled vs Consequentialist Arguments]]
+
+<!--nav-->
+---
+**Reading order (47/80):** ← Previous: [[Stratagem 4 - Conceal Your Game]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 6 - Disguised Petitio Principii]] →
+<!--/nav-->

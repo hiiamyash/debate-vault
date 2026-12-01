@@ -46,3 +46,8 @@ MacIntyre argues that modern moral language is a fragment of an older framework.
 - [[Confucian Virtue Ethics]]
 - [[Moral Relativism]]
 - [[Aristotle]]
+
+<!--nav-->
+---
+**Reading order (23/38):** ← Previous: [[Confucian Virtue Ethics]] · [[Ethics MOC|Section index]] · Next: [[Care Ethics and Feminist Ethics]] →
+<!--/nav-->

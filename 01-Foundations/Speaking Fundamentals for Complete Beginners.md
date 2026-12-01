@@ -64,3 +64,8 @@ A brilliant argument delivered incoherently is often lost. Judges (and audiences
 - [[The Debater's Mindset]]
 - [[Research and Preparation]]
 - [[Refutation and Rebuttal|Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (20/23):** ← Previous: [[Bayesian Intuition and Belief Updating]] · [[Foundations MOC|Section index]] · Next: [[Overcoming Fear of Public Speaking]] →
+<!--/nav-->

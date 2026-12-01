@@ -177,3 +177,8 @@ Defensive strategies:
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (19/21):** ← Previous: [[Prep-Time Communication]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Trust and Disagreement Within Team]] →
+<!--/nav-->

@@ -115,3 +115,8 @@ To evaluate distributive justice claims fairly:
 - [[Rights Theory - Negative vs Positive|Rights Theory: Negative vs Positive]] - How distributive justice interacts with rights frameworks
 - [[The State - Role, Limits, Federalism|The State: Role, Limits, Federalism]] - How distributive justice affects questions of state scope
 - [[Running Principled vs Consequentialist Arguments]] - How political framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (8/35):** ← Previous: [[Paternalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Justice - Procedural and Transitional]] →
+<!--/nav-->

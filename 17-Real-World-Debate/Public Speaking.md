@@ -78,3 +78,8 @@ Judges score "delivery" (often a weighted part of the ballot). Beyond the ballot
 - [[Cialdini Principles]]
 - [[Audience Analysis]]
 - [[Tournament Preparation and Performance|Tournament Prep]]
+
+<!--nav-->
+---
+**Reading order (10/44):** ← Previous: [[Arguing Up, Across, and Down]] · [[Real World Debate MOC|Section index]] · Next: [[Public Speaking Beyond Debate]] →
+<!--/nav-->

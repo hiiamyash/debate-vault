@@ -59,3 +59,8 @@ The opponent introduces new examples, evidence, or arguments in later speeches t
 - [[Strategic Thinking]]
 - [[Frame Control - Controlling the Question]]
 - [[Countering Motte-and-Bailey]]
+
+<!--nav-->
+---
+**Reading order (20/33):** ← Previous: [[Countering Speed and Spreading]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Rule-Lawyering]] →
+<!--/nav-->

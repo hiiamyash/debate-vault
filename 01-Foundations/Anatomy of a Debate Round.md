@@ -166,3 +166,8 @@ Understanding the round anatomy serves several practical purposes:
 - [[Parsing a Motion]]
 - [[Setting the Stage - Framing and Definitions]]
 - [[Burdens and Presumptions]]
+
+<!--nav-->
+---
+**Reading order (22/23):** ← Previous: [[Overcoming Fear of Public Speaking]] · [[Foundations MOC|Section index]] · Next: [[Your First Debate]] →
+<!--/nav-->

@@ -64,3 +64,8 @@ See [[Weekly Routine]], [[Solo Training Overview]] and [[Mirror and Video Self-C
 > - [[Everyday Arguments and Relationships]]
 > - [[Deliberate Practice Handbook]]
 > - [[Weekly Routine]]
+
+<!--nav-->
+---
+**Reading order (2/53):** ← Previous: [[Solo Training Overview]] · [[Training and Drills MOC|Section index]] · Next: [[Weekly Routine]] →
+<!--/nav-->

@@ -101,3 +101,8 @@ Your opponent can defeat risk-based selection by: (a) arguing that your risk ass
 - [[Advanced Turns - Link and Impact]] — related tactic about argument depth
 - [[Reading the Room - Judge and Audience]] — related tactic about adaptation
 - [[Side Choice and Side-Bias Myth]] — related tactic about strategic decisions
+
+<!--nav-->
+---
+**Reading order (5/40):** ← Previous: [[Side Choice and Side-Bias Myth]] · [[Debate Tactics MOC|Section index]] · Next: [[Frame Control]] →
+<!--/nav-->

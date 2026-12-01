@@ -61,3 +61,8 @@ See [[Equity Policies and Safe Spaces]] and [[Judge Decision Process and Ballots
 > - [[Everyday Arguments and Relationships]]
 > - [[Flowing as a Judge]]
 > - [[Judge Decision Process and Ballots]]
+
+<!--nav-->
+---
+**Reading order (7/25):** ← Previous: [[Common Judging Biases]] · [[Judging and Coaching MOC|Section index]] · Next: [[Panel Adjudication Dynamics]] →
+<!--/nav-->

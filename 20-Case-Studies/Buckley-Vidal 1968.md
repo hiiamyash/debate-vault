@@ -62,3 +62,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Political and Televised Debates]]
 - [[Stratagem 8 - Make Opponent Angry|Make Opponent Angry]]
 - [[Frame Control]]
+
+<!--nav-->
+---
+**Reading order (10/22):** ← Previous: [[Buckley-Baldwin Cambridge 1965]] · [[Case Studies MOC|Section index]] · Next: [[Muhammad Ali Oxford Speech]] →
+<!--/nav-->

@@ -62,3 +62,8 @@ Motion: 'THW abolish zoos.' Definition (1 min): zoos that keep animals for displ
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[Solo Training Drills]]
 - [[Understanding Motions]]
+
+<!--nav-->
+---
+**Reading order (26/53):** ← Previous: [[20-Minute Topic Sprint]] · [[Training and Drills MOC|Section index]] · Next: [[60-Second Impromptu]] →
+<!--/nav-->

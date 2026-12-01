@@ -61,3 +61,8 @@ Motion: 'THW ban junk-food advertising to children.' Parse (3 min): define 'junk
 - [[Prep Time Strategy]]
 - [[Search Skills and Databases]]
 - [[Building a Personal Knowledge Base]]
+
+<!--nav-->
+---
+**Reading order (25/53):** ← Previous: [[3-Argument Case in 5 Minutes]] · [[Training and Drills MOC|Section index]] · Next: [[Impromptu Motion Drill]] →
+<!--/nav-->

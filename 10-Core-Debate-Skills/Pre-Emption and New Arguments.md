@@ -111,3 +111,8 @@ However, judges penalize:
 - New Arguments and Late Theory
 - Pre-Emptions and Blocking
 - [[Argument Types and Schemes]]
+
+<!--nav-->
+---
+**Reading order (56/68):** ← Previous: [[Dropped Arguments]] · [[Core Debate Skills MOC|Section index]] · Next: [[Contesting a Frame]] →
+<!--/nav-->

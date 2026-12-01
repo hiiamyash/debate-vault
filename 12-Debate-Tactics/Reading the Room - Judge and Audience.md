@@ -113,3 +113,8 @@ Your opponent can defeat room reading by: (a) arguing that your adaptation seems
 - [[Reading Nonverbal Cues]] — skill related to observation
 - [[Authority Without Arrogance]] — related tactic about presence
 - [[Handling Identity-Based Attacks]] — related tactic about adapting under pressure
+
+<!--nav-->
+---
+**Reading order (36/40):** ← Previous: [[Judge Adaptation]] · [[Debate Tactics MOC|Section index]] · Next: [[Parliamentary Strategy]] →
+<!--/nav-->

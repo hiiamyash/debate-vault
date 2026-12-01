@@ -64,3 +64,8 @@ Compare [[Quote-Tweets and Ratio Culture]] and [[Reputation Capital as Strategic
 > - [[Everyday Arguments and Relationships]]
 > - [[When Not to Debate]]
 > - [[Power and Bias in Circuits]]
+
+<!--nav-->
+---
+**Reading order (24/44):** ← Previous: [[Quote-Tweets and Ratio Culture]] · [[Real World Debate MOC|Section index]] · Next: [[Dealing with Trolls and Bad Actors]] →
+<!--/nav-->

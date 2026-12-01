@@ -110,3 +110,8 @@ This is the **sequencing layer** on top of Stratagem 7 (Yield Admissions Through
 - Similar: [[Stratagem 7 - Yield Admissions Through Questions|Stratagem 7: Yield Admissions Through Questions]], [[Stratagem 4 - Conceal Your Game|Stratagem 4: Conceal Your Game]], [[Multi-Step Socratic Traps]]
 - Thinker: [[Arthur Schopenhauer]]
 - Concept: [[CX POIs and Questioning|Cross-Examination Rules]], Working Memory Limits
+
+<!--nav-->
+---
+**Reading order (51/80):** ← Previous: [[Stratagem 8 - Make Opponent Angry]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 10 - Exploit the No]] →
+<!--/nav-->

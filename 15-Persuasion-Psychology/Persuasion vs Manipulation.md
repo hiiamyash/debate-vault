@@ -87,3 +87,8 @@ In debate, the key is distinguishing between:
 - [[Ethics MOC]]
 - [[Authority Bias]]
 - [[Ethos Pathos Logos]]
+
+<!--nav-->
+---
+**Reading order (2/29):** ← Previous: [[Persuasion Psychology Master Framework]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Elaboration Likelihood Model]] →
+<!--/nav-->

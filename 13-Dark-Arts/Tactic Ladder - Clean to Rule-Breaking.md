@@ -77,3 +77,8 @@ Take 12 tactic names from this folder. In 8 minutes place each on a rung, then a
 - Related: [[Economics of Dirty Tactics]]
 - Related: [[Ad Hominem in Debate]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (2/80):** ← Previous: [[Truth-Seeking vs Victory-Seeking]] · [[Dark Arts MOC|Section index]] · Next: [[Risk Model - Detection × Penalty + Blowback]] →
+<!--/nav-->

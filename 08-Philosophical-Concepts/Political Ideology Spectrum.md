@@ -56,3 +56,8 @@ Before a motion on a contested issue, write the best case for each of the main c
 - [[Edmund Burke]]
 - [[Karl Marx]]
 - [[Friedrich Hayek]]
+
+<!--nav-->
+---
+**Reading order (46/63):** ← Previous: [[Punishment Theory]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Cultural Appropriation]] →
+<!--/nav-->

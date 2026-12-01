@@ -126,3 +126,8 @@ To evaluate Bentham and Mill claims fairly:
 - [[Preference Utilitarianism]] - A later development that shifts from hedonistic to preference-based value
 - [[Negative Utilitarianism]] - A variant that prioritizes suffering reduction over happiness maximization
 - [[Peter Singer and Modern Utilitarianism]] - A later thinker who developed preference utilitarianism
+
+<!--nav-->
+---
+**Reading order (4/38):** ← Previous: [[Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Act Utilitarianism]] →
+<!--/nav-->

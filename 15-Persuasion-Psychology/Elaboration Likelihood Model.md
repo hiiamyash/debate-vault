@@ -72,3 +72,8 @@ Developed by Petty and Cacioppo (1986), the **Elaboration Likelihood Model** des
 - [[System 1 vs System 2 Thinking]]
 - [[Source Credibility and Likeability]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (3/29):** ← Previous: [[Persuasion vs Manipulation]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Source Credibility and Likeability]] →
+<!--/nav-->

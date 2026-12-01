@@ -94,3 +94,8 @@ Understanding the distinction prevents two common losing patterns:
 - [[What Is Clash and Why Comparative]]
 - [[Engagement - Meeting Best Argument]]
 - [[Weighing Metrics]]
+
+<!--nav-->
+---
+**Reading order (41/68):** ← Previous: [[Burden of Proof vs Burden of Clash]] · [[Core Debate Skills MOC|Section index]] · Next: [[Presumption]] →
+<!--/nav-->

@@ -61,3 +61,8 @@ Debaters must understand these dynamics because they are where most "real world"
 - [[Confirmation Bias]]
 - [[Everyday Arguments]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (20/44):** ← Previous: [[Social Media and Attention Economy]] · [[Real World Debate MOC|Section index]] · Next: [[Social Media Debate Dynamics]] →
+<!--/nav-->

@@ -78,3 +78,8 @@ This is the broad fallacy category that includes post hoc, cum hoc, and other ca
 - [[False Cause|Causal Reasoning]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (42/65):** ← Previous: [[Converse Accident]] · [[Fallacies MOC|Section index]] · Next: [[Post Hoc Ergo Propter Hoc]] →
+<!--/nav-->

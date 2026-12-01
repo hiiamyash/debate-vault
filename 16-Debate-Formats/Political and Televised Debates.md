@@ -68,3 +68,8 @@ There are no definitions or burdens, no points of information, and no "dropped a
 - [[Social Media Debate Dynamics]]
 - [[Cialdini Principles]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (25/32):** ← Previous: [[Karl Popper and Oxford Styles]] · [[Debate Formats MOC|Section index]] · Next: [[Online and Hybrid Debates]] →
+<!--/nav-->

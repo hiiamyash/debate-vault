@@ -74,3 +74,8 @@ Good online debate depends on norms as much as skill. Try these steps with this 
 - [[Evidence Ethics]]
 - [[Online and Hybrid Debates]]
 - [[Dealing with Trolls and Bad Actors|Handling Trolls and Bad Actors]]
+
+<!--nav-->
+---
+**Reading order (18/22):** ← Previous: [[Workplace Negotiation Case Studies]] · [[Case Studies MOC|Section index]] · Next: [[WSDC World Championships]] →
+<!--/nav-->

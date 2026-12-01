@@ -63,3 +63,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Political and Televised Debates]]
 - [[Audience Analysis]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (14/22):** ← Previous: [[Intelligence Squared Debates]] · [[Case Studies MOC|Section index]] · Next: [[Oxford Union Modern Debates]] →
+<!--/nav-->

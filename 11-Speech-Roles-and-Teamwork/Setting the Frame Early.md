@@ -158,3 +158,8 @@ A well-set frame provides the judge with explicit criteria for comparing the com
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (2/21):** ← Previous: [[Constructive Speeches]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Time Management - Rebuttal vs Construction]] →
+<!--/nav-->

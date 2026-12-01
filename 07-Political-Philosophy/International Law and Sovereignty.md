@@ -144,3 +144,8 @@ NATO's eastward expansion challenged Russian sphere of influence claims, while R
 - [[Fascism as Analytical Category]] - When sovereignty becomes totalitarian
 - [[The State - Role, Limits, Federalism]] - Domestic state sovereignty vs. international
 - [[Attacking Moral Frameworks Without Ad Hominem]] - Fair critique of sovereignty claims
+
+<!--nav-->
+---
+**Reading order (34/35):** ← Previous: [[Electoral Systems]] · [[Political Philosophy MOC|Section index]] · Next: [[Global Political Thought]] →
+<!--/nav-->

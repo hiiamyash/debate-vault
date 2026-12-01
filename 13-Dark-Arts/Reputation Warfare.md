@@ -83,3 +83,8 @@ Blowback is high if the audience reads it as dirty pool, low if it reads as acco
 - Related: [[Poisoning the Well, Guilt by Association, Labeling]]
 - Related: [[Why Dirtiest Tactic Often Loses in Repeated Games]]
 - Related: [[Genetic Fallacy]]
+
+<!--nav-->
+---
+**Reading order (35/80):** ← Previous: [[Poisoning the Well, Guilt by Association, Labeling]] · [[Dark Arts MOC|Section index]] · Next: [[Overton Window Shifting]] →
+<!--/nav-->

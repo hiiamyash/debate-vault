@@ -98,3 +98,8 @@ This framework helps debaters categorize arguments based on their epistemic weig
 - [[Bayesian Reasoning]]
 - [[Propositions and Truth Values]]
 - [[Epistemology MOC]]
+
+<!--nav-->
+---
+**Reading order (6/22):** ← Previous: [[Skepticism]] · [[Epistemology MOC|Section index]] · Next: [[Empiricism]] →
+<!--/nav-->

@@ -104,3 +104,8 @@ Your whataboutism defense can be defeated by: (a) arguing that your acknowledgme
 - [[Countering Appeals to Emotion]] — related counter for emotional deflection
 - [[Countering Motte-and-Bailey]] — related counter for retreat/replace tactics
 - [[Master Counter-Strategy Matrix]] — unified defense catalog
+
+<!--nav-->
+---
+**Reading order (24/33):** ← Previous: [[Counter Poisoning the Well]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Sealioning]] →
+<!--/nav-->

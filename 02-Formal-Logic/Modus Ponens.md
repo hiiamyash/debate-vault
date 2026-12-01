@@ -107,3 +107,8 @@ In debate rounds, understanding Modus Ponens provides clear strategic directives
 - [[Propositions and Truth Values]]
 - [[Validity vs Soundness]]
 - [[Syllogism]]
+
+<!--nav-->
+---
+**Reading order (5/28):** ← Previous: [[Translating Natural Language to Logical Form]] · [[Formal Logic MOC|Section index]] · Next: [[Modus Tollens]] →
+<!--/nav-->

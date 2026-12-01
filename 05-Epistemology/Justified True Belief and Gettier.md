@@ -129,3 +129,8 @@ When debating "Does X work/harm?" the proposition must establish that their clai
 - [[Bayesian Reasoning]]
 - [[Hume's Guillotine]]
 - [[Burden of Proof and Extraordinary Claims]]
+
+<!--nav-->
+---
+**Reading order (2/22):** ← Previous: [[Knowledge vs Belief vs Opinion]] · [[Epistemology MOC|Section index]] · Next: [[Foundationalism vs Coherentism]] →
+<!--/nav-->

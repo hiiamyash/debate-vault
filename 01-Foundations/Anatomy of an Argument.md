@@ -62,3 +62,8 @@ Without these three parts, an argument is "unresponsive" or "assertion-only." A 
 - [[Weighing and Impact Calculation|Weighing]]
 - [[British Parliamentary]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (14/23):** ← Previous: [[Adversarial vs Cooperative Argumentation]] · [[Foundations MOC|Section index]] · Next: [[Reasoning Types and Validity]] →
+<!--/nav-->

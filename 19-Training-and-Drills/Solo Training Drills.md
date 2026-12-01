@@ -53,3 +53,8 @@ Consistent solo practice allows debaters to maintain and refine skills between t
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[Advanced Refutation]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (5/53):** ← Previous: [[Deliberate Practice Handbook]] · [[Training and Drills MOC|Section index]] · Next: [[Partner Training]] →
+<!--/nav-->

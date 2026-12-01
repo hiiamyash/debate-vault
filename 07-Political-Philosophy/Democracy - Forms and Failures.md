@@ -105,3 +105,8 @@ Populists exploit democratic procedures to undermine democratic norms and instit
 - [[Feminism - Waves and Branches]] - Democratic systems and gender equality
 - [[International Law and Sovereignty]] - Democratic legitimacy claims
 - [[Attacking Moral Frameworks Without Ad Hominem]] - Fair critique of democratic ideals
+
+<!--nav-->
+---
+**Reading order (32/35):** ← Previous: [[Theocracy]] · [[Political Philosophy MOC|Section index]] · Next: [[Electoral Systems]] →
+<!--/nav-->

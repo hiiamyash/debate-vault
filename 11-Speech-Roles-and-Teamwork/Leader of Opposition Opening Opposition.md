@@ -173,3 +173,8 @@ Conversely, a weak LO:
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (7/21):** ← Previous: [[Prime Minister Opening Government]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Deputy PM Deputy LO Member Speeches]] →
+<!--/nav-->

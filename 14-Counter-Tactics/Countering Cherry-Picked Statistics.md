@@ -59,3 +59,8 @@ The opponent presents a statistic without source, denominator, timeframe, or com
 - [[Source Evaluation]]
 - [[Refutation and Rebuttal]]
 - [[Weighing and Impact Calculation|Impact Calculus]]
+
+<!--nav-->
+---
+**Reading order (13/33):** ← Previous: [[Bait and Switch]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Fabricated Evidence]] →
+<!--/nav-->

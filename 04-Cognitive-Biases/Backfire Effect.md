@@ -65,3 +65,8 @@ To prevent or reduce backfire:
 - [[Bandwagon Effect]] - Group identity triggering defensive responses
 - [[Status Quo Bias]] - Resistance to belief change
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (33/44):** ← Previous: [[Illusory Truth Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Amygdala Hijack]] →
+<!--/nav-->

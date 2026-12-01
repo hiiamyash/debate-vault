@@ -120,3 +120,8 @@ To prevent weighing from introducing or relying on biased reasoning:
 - [[Flowing and Line-by-Line]] - How flowed arguments feed into the weighing path
 - [[Debate Application - Designing Bias-Resistant Arguments|Debate Application: Designing Bias-Resistant Arguments]] - Countering weighing manipulation
 - [[Evidence Cards and Tagging]] - How evidence tracking supports impact calculation
+
+<!--nav-->
+---
+**Reading order (59/68):** ← Previous: [[Framing and Language]] · [[Core Debate Skills MOC|Section index]] · Next: [[Weighing Metrics]] →
+<!--/nav-->

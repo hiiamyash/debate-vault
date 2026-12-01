@@ -138,3 +138,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'David Hume' (https://plato.stanford.edu/entries/hume/)
 - Hume, My Own Life (1776)
 - Britannica, 'David Hume'
+
+<!--nav-->
+---
+**Reading order (9/48):** ← Previous: [[John Locke]] · [[Thinkers MOC|Section index]] · Next: [[Jean-Jacques Rousseau]] →
+<!--/nav-->

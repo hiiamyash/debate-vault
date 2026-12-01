@@ -72,3 +72,8 @@ Delay the verdict, seek disconfirming evidence, and ask 'would I accept this if 
 - [[Biases Affecting You the Debater]]
 - [[Biases Affecting Your Opponent]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (6/44):** ← Previous: [[Confirmation Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Overconfidence Effect]] →
+<!--/nav-->

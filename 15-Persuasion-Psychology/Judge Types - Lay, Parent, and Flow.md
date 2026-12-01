@@ -57,3 +57,8 @@ Failure to adapt is one of the most common causes of unexpected losses at tourna
 - [[Winning the Ballot vs Winning the Audience]]
 - [[Cultural Adaptation]]
 - [[Persuasion Psychology Master Framework]]
+
+<!--nav-->
+---
+**Reading order (15/29):** ← Previous: [[Cultural Adaptation]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Reading and Adapting to Paradigms]] →
+<!--/nav-->

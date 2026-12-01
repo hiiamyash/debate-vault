@@ -59,3 +59,8 @@ The opponent denies verifiable facts, shifts the conversation from their action 
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
 - [[Tilt Engineering - Disrupting Focus and Tempo]]
+
+<!--nav-->
+---
+**Reading order (29/33):** ← Previous: [[Countering Emotional Manipulation]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Tilt and Provocation]] →
+<!--/nav-->

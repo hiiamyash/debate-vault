@@ -74,3 +74,8 @@ Keep a one-page log: date, skill, target, result, next step ([[Monthly Review wi
 - [[Solo Training Drills]]
 - [[Advanced Refutation]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (17/25):** ← Previous: [[Practice Session Design]] · [[Judging and Coaching MOC|Section index]] · Next: [[Partner and Group Training]] →
+<!--/nav-->

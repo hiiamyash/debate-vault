@@ -129,3 +129,8 @@ Open [[Training and Drills MOC]] and pick one drill to do today. Consistency bea
 - [[Core Debate Skills MOC]]
 - [[Debate Formats MOC]]
 - [[Training and Drills MOC]]
+
+<!--nav-->
+---
+**Reading order (1/9):** [[Home]] · Next: [[How to Read This Book]] →
+<!--/nav-->

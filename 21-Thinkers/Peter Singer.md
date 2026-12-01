@@ -78,3 +78,8 @@ Peter Singer was born in Melbourne in 1946 to Jewish parents who had fled Vienna
 Fact-checked 2026-11-28 against:
 - Princeton University faculty page; Britannica, 'Peter Singer'
 - Singer, 'Famine, Affluence, and Morality', Philosophy & Public Affairs 1 (1972)
+
+<!--nav-->
+---
+**Reading order (40/48):** ← Previous: [[Martha Nussbaum]] · [[Thinkers MOC|Section index]] · Next: [[Judith Butler]] →
+<!--/nav-->

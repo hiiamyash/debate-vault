@@ -80,3 +80,8 @@ Religious pluralism arguments structure debates about religious freedom, multicu
 - [[Faith vs Reason]]
 - [[Natural Law]]
 - [[Human Rights and Group Rights]]
+
+<!--nav-->
+---
+**Reading order (34/63):** ← Previous: [[Secularism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Existentialism]] →
+<!--/nav-->

@@ -71,3 +71,8 @@ Write five rhetorical closers for five motions. For each write the best honest a
 - Related: [[Ethos Pathos Logos]]
 - Related: [[Delivery and Performance]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (15/80):** ← Previous: [[Thought-Terminating Clichés and Soundbites]] · [[Dark Arts MOC|Section index]] · Next: [[Evidence Warfare]] →
+<!--/nav-->

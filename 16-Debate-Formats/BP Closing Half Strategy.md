@@ -66,3 +66,8 @@ Judges rank all four teams (3-2-1-0 points). A closing team can finish 1st only 
 - [[Clash and Weighing]]
 - [[Parliamentary Strategy]]
 - [[Crystallization]]
+
+<!--nav-->
+---
+**Reading order (6/32):** ← Previous: [[BP Opening Half Strategy]] · [[Debate Formats MOC|Section index]] · Next: [[World Schools Debating Championships]] →
+<!--/nav-->

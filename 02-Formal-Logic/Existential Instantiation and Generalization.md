@@ -179,3 +179,8 @@ In LD debate, value frames can shift between universal and existential burdens:
 - [[Dilemmas and False Dilemmas]]
 - [[Translating Natural Language to Logical Form|Translation of Natural Language to Logical Form]]
 - [[Burden of Proof and Negative Claims]]
+
+<!--nav-->
+---
+**Reading order (17/28):** ← Previous: [[Universal Instantiation and Generalization]] · [[Formal Logic MOC|Section index]] · Next: [[Proof by Cases]] →
+<!--/nav-->

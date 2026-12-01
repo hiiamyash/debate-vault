@@ -87,3 +87,8 @@ Take a dataset and argue opposite conclusions; debunk a statistic in 30 seconds 
 - Related: [[Source Laundering]]
 - Related: [[Out-of-Context Quoting]]
 - Related: [[Relative vs Absolute Risk Games]]
+
+<!--nav-->
+---
+**Reading order (16/80):** ← Previous: [[Rhetorical Question Closers]] · [[Dark Arts MOC|Section index]] · Next: [[Out-of-Context Quoting]] →
+<!--/nav-->

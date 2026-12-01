@@ -125,3 +125,8 @@ Most paternalistic policies claim to respect autonomy, but any restriction of ch
 - [[Social Liberalism]] - Paternalism in modern liberal theory
 - [[Libertarianism]] - The primary anti-paternalist tradition
 - [[Deontology]] - Kant's connection to autonomy
+
+<!--nav-->
+---
+**Reading order (7/35):** ← Previous: [[Harm Principle]] · [[Political Philosophy MOC|Section index]] · Next: [[Justice - Distributive]] →
+<!--/nav-->

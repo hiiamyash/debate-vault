@@ -66,3 +66,8 @@ Compare with [[Double-Crux Technique]] and [[Concession Judo]].
 > - [[Everyday Arguments and Relationships]]
 > - [[Interest-based conflict resolution]]
 > - [[Repeated vs One-Shot Games]]
+
+<!--nav-->
+---
+**Reading order (6/44):** ← Previous: [[Persuasive Business Writing]] · [[Real World Debate MOC|Section index]] · Next: [[Interest-based conflict resolution]] →
+<!--/nav-->

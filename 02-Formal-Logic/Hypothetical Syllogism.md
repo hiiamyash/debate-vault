@@ -136,3 +136,8 @@ See [[Slippery Slope]] for the fallacy analysis.
 - [[Translating Natural Language to Logical Form]]
 - [[Spotting Invalid Structure in Speeches]]
 - [[Categorical Syllogisms]]
+
+<!--nav-->
+---
+**Reading order (7/28):** ← Previous: [[Modus Tollens]] · [[Formal Logic MOC|Section index]] · Next: [[Disjunctive Syllogism]] →
+<!--/nav-->

@@ -64,3 +64,8 @@ Arguments are only as strong as their warrants. Quality research provides empiri
 - [[Refutation and Rebuttal|Rebuttal]]
 - [[British Parliamentary]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (13/68):** ← Previous: [[Proposition vs Opposition Cases]] · [[Core Debate Skills MOC|Section index]] · Next: [[Research Workflow]] →
+<!--/nav-->

@@ -98,3 +98,8 @@ Anarchism provides the **radical critique of state power and capitalist hierarch
 - [[Anarchism]]
 - [[Anarchism]]
 - [[Anarchism]]
+
+<!--nav-->
+---
+**Reading order (22/35):** ← Previous: [[Communism]] · [[Political Philosophy MOC|Section index]] · Next: [[Republicanism]] →
+<!--/nav-->

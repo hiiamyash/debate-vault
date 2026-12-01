@@ -106,3 +106,8 @@ Critical Theory provides the **framework for structural/systemic arguments** —
 - Ideology Critique
 - [[Critical Theory]]
 - [[Critical Theory]]
+
+<!--nav-->
+---
+**Reading order (55/63):** ← Previous: [[Daoism as Framework]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Critical Theory Applications - Kritiks in Debate]] →
+<!--/nav-->

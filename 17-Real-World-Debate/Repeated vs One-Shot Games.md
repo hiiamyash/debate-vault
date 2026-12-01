@@ -59,3 +59,8 @@ See [[Reputation Capital as Strategic Asset]] and [[Game-Theoretic Framing]].
 > - [[Everyday Arguments and Relationships]]
 > - [[Enforcers and Penalties]]
 > - [[Power and Bias in Circuits]]
+
+<!--nav-->
+---
+**Reading order (37/44):** ← Previous: [[Security and Technical Argumentation]] · [[Real World Debate MOC|Section index]] · Next: [[Reputation Capital as Strategic Asset]] →
+<!--/nav-->

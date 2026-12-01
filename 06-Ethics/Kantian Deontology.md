@@ -135,3 +135,8 @@ Kantian deontology is the **primary philosophical weapon against pure consequent
 - [[Rawls' Theory of Justice]]
 - [[Kantian Deontology]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (13/38):** ← Previous: [[Deontology]] · [[Ethics MOC|Section index]] · Next: [[Kant's Categorical Imperative]] →
+<!--/nav-->

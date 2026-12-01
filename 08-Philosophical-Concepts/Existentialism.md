@@ -77,3 +77,8 @@ Existentialism informs debates about personal responsibility, authenticity, and 
 - [[Nature of Reality]]
 - [[Liberty - Negative vs Positive]]
 - [[Absurdism]]
+
+<!--nav-->
+---
+**Reading order (35/63):** ← Previous: [[Religious Pluralism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Absurdism]] →
+<!--/nav-->

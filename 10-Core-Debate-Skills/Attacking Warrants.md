@@ -110,3 +110,8 @@ Attacking warrants is high-leverage because:
 - [[Advanced Turns - Link and Impact|Turning Arguments]]
 - [[Fallacies MOC|Logical Fallacies]]
 - [[False Cause|Causal Reasoning]]
+
+<!--nav-->
+---
+**Reading order (49/68):** ← Previous: [[Four-Step Refutation]] · [[Core Debate Skills MOC|Section index]] · Next: [[Attacking Evidence]] →
+<!--/nav-->

@@ -85,3 +85,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Karl Marx'
 - Britannica, 'Karl Marx'
 - Marx, Theses on Feuerbach (1845); Critique of the Gotha Programme (1875)
+
+<!--nav-->
+---
+**Reading order (19/48):** ← Previous: [[Alexis de Tocqueville]] · [[Thinkers MOC|Section index]] · Next: [[Arthur Schopenhauer]] →
+<!--/nav-->

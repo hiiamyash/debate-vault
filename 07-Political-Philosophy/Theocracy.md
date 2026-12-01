@@ -97,3 +97,8 @@ Theocracy appears in debates about religious freedom, church-state separation, a
 - [[Divine Command Theory]] - Ethical foundation of theocratic rule
 - [[Rights Theory - Negative vs Positive]] - How theocracy treats individual liberty
 - [[Political Philosophy MOC]] - Ideological placement in governance spectrum
+
+<!--nav-->
+---
+**Reading order (31/35):** ← Previous: [[Technocracy]] · [[Political Philosophy MOC|Section index]] · Next: [[Democracy - Forms and Failures]] →
+<!--/nav-->

@@ -81,3 +81,8 @@ created: 2026-11-28
 - [[Confirmation Bias]]
 - [[Motte and Bailey]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (1/65):** [[Fallacies MOC|Section index]] · Next: [[Ad Hominem Abusive]] →
+<!--/nav-->

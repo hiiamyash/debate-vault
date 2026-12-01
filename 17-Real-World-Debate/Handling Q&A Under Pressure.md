@@ -60,3 +60,8 @@ Write the ten hardest questions for any talk and practise short answers aloud. U
 > - [[Everyday Arguments and Relationships]]
 > - [[TED-Style Talks and Keynotes]]
 > - [[Public Speaking]]
+
+<!--nav-->
+---
+**Reading order (14/44):** ← Previous: [[Media Training Basics]] · [[Real World Debate MOC|Section index]] · Next: [[Political Communication]] →
+<!--/nav-->

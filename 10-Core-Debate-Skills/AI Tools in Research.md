@@ -167,3 +167,8 @@ If you used AI tools in your prep, you have two options:
 - [[Case Files for Common Topics]]
 - [[Prep Time Strategy]]
 - [[Source Types and Credibility]]
+
+<!--nav-->
+---
+**Reading order (17/68):** ← Previous: [[Source Types and Credibility]] · [[Core Debate Skills MOC|Section index]] · Next: [[Evidence and Statistics]] →
+<!--/nav-->

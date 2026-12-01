@@ -58,3 +58,8 @@ When a motion asks whether someone should be punished or blamed, ask three quest
 - [[Doctrine of Double Effect]]
 - [[Deontology]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (26/63):** ← Previous: [[Compatibilism and Incompatibilism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Faith vs Reason]] →
+<!--/nav-->

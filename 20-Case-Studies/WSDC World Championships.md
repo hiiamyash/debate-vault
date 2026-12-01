@@ -63,3 +63,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[WUDC Grand Finals]]
 - [[EUDC and Regional Championship Finals]]
 - [[Whip and Reply]]
+
+<!--nav-->
+---
+**Reading order (19/22):** ← Previous: [[Online Debate Case Studies]] · [[Case Studies MOC|Section index]] · Next: [[WUDC Grand Finals]] →
+<!--/nav-->

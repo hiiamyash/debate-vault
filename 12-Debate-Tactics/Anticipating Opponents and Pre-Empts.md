@@ -95,3 +95,8 @@ Your opponent can defeat pre-emption by: (a) using it as evidence you're not eng
 - [[Strategic Thinking]] — related tactic about case strategy
 - [[Getting Concessions - Small Safe Agreements]] — related tactic about engagement
 - [[Counter-Model and Counter-Proposal]] — related tactic about alternative models
+
+<!--nav-->
+---
+**Reading order (31/40):** ← Previous: [[Legitimate Burden Shifts]] · [[Debate Tactics MOC|Section index]] · Next: [[Pre-emption in Debate]] →
+<!--/nav-->

@@ -96,3 +96,8 @@ Specific objections have a binary shape: you answered or you did not. General di
 - Similar: [[Stratagem 29 - Diversion - Change Subject Smoothly|Stratagem 29: Diversion]], [[Stratagem 34 - Press Point When They Dodge|Stratagem 34: Press Point When They Dodge]]
 - Fallacy: [[Red Herring]]
 - Skill: [[Advanced Questioning]], [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (61/80):** ← Previous: [[Stratagem 18 - Interrupt, Break, Divert]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 20 - Draw Conclusion Yourself]] →
+<!--/nav-->

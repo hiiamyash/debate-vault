@@ -97,3 +97,8 @@ To build fluency with conditional (if-then) reasoning, the backbone of causal ar
 - [[Formal Logic MOC|Formal Logic]]
 - [[False Cause|Causal Arguments]]
 - Mechanism (Policy Debate)
+
+<!--nav-->
+---
+**Reading order (16/53):** ← Previous: [[Drill Library]] · [[Training and Drills MOC|Section index]] · Next: [[Syllogism Builder]] →
+<!--/nav-->

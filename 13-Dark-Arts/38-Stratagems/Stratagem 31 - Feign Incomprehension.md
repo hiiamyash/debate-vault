@@ -96,3 +96,8 @@ Feigned incomprehension is a status move: you declare yourself a reliable reader
 - Similar: [[Stratagem 36 - Bewilder with BombastJargon|Stratagem 36: Bewilder with Bombast]], [[Stratagem 28 - Address Audience Not Opponent|Stratagem 28: Address Audience]]
 - Concept: [[Linguistic Manipulation]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (73/80):** ← Previous: [[Stratagem 30 - Appeal to Authority Over Reason]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 32 - Put Thesis in Hated Category]] →
+<!--/nav-->

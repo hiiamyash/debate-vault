@@ -100,3 +100,8 @@ This stratagem is the **Sophist's gambit**: a false dilemma disguised as a hypot
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[False Dilemma]], Bait and Switch, [[Loaded Question]]
 - Concept: [[Framing and Reframing]], [[Burden of Proof and Negative Claims]]
+
+<!--nav-->
+---
+**Reading order (57/80):** ← Previous: [[Stratagem 14 - Claim Victory Despite Defeat]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 16 - Turn Opponent's WordsDeeds]] →
+<!--/nav-->

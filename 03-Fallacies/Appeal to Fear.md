@@ -79,3 +79,8 @@ created: 2026-11-28
 - [[Fallacies MOC]]
 - [[Countering Appeals to Emotion|Countering Appeal to Emotion]]
 - Terror Management Theory
+
+<!--nav-->
+---
+**Reading order (20/65):** ← Previous: [[Appeal to Emotion]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Pity]] →
+<!--/nav-->

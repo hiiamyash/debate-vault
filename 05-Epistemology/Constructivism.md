@@ -115,3 +115,8 @@ Constructivism is the **epistemological defense against claims of "objective tru
 - [[Knowledge vs Belief vs Opinion|Knowledge vs Belief]]
 - [[Testimony and Trust]]
 - [[Relativism vs Objectivity]]
+
+<!--nav-->
+---
+**Reading order (8/22):** ← Previous: [[Empiricism]] · [[Epistemology MOC|Section index]] · Next: [[Pragmatism]] →
+<!--/nav-->

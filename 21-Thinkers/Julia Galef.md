@@ -79,3 +79,8 @@ Fact-checked 2026-11-28 against:
 - Wikipedia, 'Julia Galef' (https://en.wikipedia.org/wiki/Julia_Galef)
 - O'Reilly speaker profile; juliagalef.com
 - TED 2016 talk 'Why you think you're right -- even if you're wrong'
+
+<!--nav-->
+---
+**Reading order (48/48):** ← Previous: [[Philip Tetlock]] · [[Thinkers MOC|Section index]]
+<!--/nav-->

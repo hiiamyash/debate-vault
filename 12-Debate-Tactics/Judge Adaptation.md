@@ -90,3 +90,8 @@ created: 2026-11-28
 - Format: [[Policy Debate CX|Policy Debate]]
 - Format: [[Lincoln Douglas Debate]]
 - Format: [[British Parliamentary]]
+
+<!--nav-->
+---
+**Reading order (35/40):** ← Previous: [[Game-Theoretic Framing]] · [[Debate Tactics MOC|Section index]] · Next: [[Reading the Room - Judge and Audience]] →
+<!--/nav-->

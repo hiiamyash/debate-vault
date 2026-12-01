@@ -73,3 +73,8 @@ The combination lowers affective resistance, making the subsequent evidence more
 - [[Adjusting Register and Evidence Density]]
 
 ## Related
+
+<!--nav-->
+---
+**Reading order (24/29):** ← Previous: [[Handling Identity-Based Attacks]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Reading Nonverbal Cues]] →
+<!--/nav-->

@@ -74,3 +74,8 @@ These speeches determine which arguments survive to the final focus. A team that
 - [[Whip and Reply]]
 - [[Flowing and Note-Taking]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (4/21):** ← Previous: [[Time Management - Rebuttal vs Construction]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Rebuilding Your Case]] →
+<!--/nav-->

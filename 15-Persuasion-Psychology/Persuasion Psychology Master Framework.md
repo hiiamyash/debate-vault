@@ -67,3 +67,8 @@ Debate practitioners often focus on one pathway (pure logic or pure rhetoric) wh
 - [[Winning the Ballot vs Winning the Audience]]
 - [[Audience Adaptation by Setting]]
 - [[Cialdini Principles - Reciprocity and Commitment]]
+
+<!--nav-->
+---
+**Reading order (1/29):** [[Persuasion Psychology MOC|Section index]] · Next: [[Persuasion vs Manipulation]] →
+<!--/nav-->

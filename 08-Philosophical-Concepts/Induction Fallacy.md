@@ -86,3 +86,8 @@ The formal structure is enumerative induction: *n* observed A's were B, therefor
 - [[Bayesian Reasoning]] — how much a single case *should* move your belief
 - [[Replication Crisis]] — population-level evidence failures inside science itself
 - [[Availability Heuristic]] — why vivid cases feel more numerous than they are
+
+<!--nav-->
+---
+**Reading order (3/63):** ← Previous: [[Deductive Reasoning]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Problem of Induction]] →
+<!--/nav-->

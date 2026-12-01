@@ -73,3 +73,7 @@ The panel later commends the "accessible yet rigorous" approach, demonstrating h
 
 ## Related
 
+<!--nav-->
+---
+**Reading order (17/29):** ← Previous: [[Reading and Adapting to Paradigms]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Winning the Ballot vs Winning the Audience]] →
+<!--/nav-->

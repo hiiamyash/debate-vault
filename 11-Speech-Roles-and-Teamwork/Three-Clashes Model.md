@@ -122,3 +122,8 @@ The Three-Clashes Model is a powerful way to frame closing speeches (Whip, Reply
 - [[Case Themes and Team Line]]
 - [[Weighing and Impact Calculation]]
 - [[What Is Clash and Why Comparative]]
+
+<!--nav-->
+---
+**Reading order (16/21):** ← Previous: [[Team Partnership]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Case Split and Team Preparation]] →
+<!--/nav-->

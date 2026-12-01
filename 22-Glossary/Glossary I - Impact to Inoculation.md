@@ -55,3 +55,8 @@ Key terms in this range, each with a short definition and a note on how it matte
 - [[Glossary A-Z]]
 - [[Glossary MOC]]
 - [[Glossary Master Index]]
+
+<!--nav-->
+---
+**Reading order (14/39):** ← Previous: [[Glossary H - Halo Effect to Hybrid Format]] · [[Glossary MOC|Section index]] · Next: [[Glossary J - Judge to JAQing]] →
+<!--/nav-->

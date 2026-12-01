@@ -89,3 +89,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Sunzi'
 - Stanford Encyclopedia of Philosophy, 'Chinese Philosophy of War'
 - Sun Tzu, The Art of War, trans. Lionel Giles (1910), Gutenberg
+
+<!--nav-->
+---
+**Reading order (5/48):** ← Previous: [[Cicero]] · [[Thinkers MOC|Section index]] · Next: [[Niccolò Machiavelli]] →
+<!--/nav-->

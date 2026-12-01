@@ -58,3 +58,8 @@ Attend one open event a term, volunteer to judge or timekeep (you will meet many
 - [[Mock Tournaments and Scrimmages]]
 - [[Club Culture and Burnout Prevention]]
 - [[Solo Training Overview]]
+
+<!--nav-->
+---
+**Reading order (21/25):** ← Previous: [[Mock Tournaments and Scrimmages]] · [[Judging and Coaching MOC|Section index]] · Next: [[Building a Debate Club from Scratch]] →
+<!--/nav-->

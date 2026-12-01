@@ -55,3 +55,8 @@ A debater who reaches for Hitler or Nazis in a round signals that they have run 
 - [[Appeal to Fear]]
 - [[Countering Tilt and Provocation]]
 - [[Red Herring]]
+
+<!--nav-->
+---
+**Reading order (33/33):** ← Previous: [[Counter Steelmanning]] · [[Counter Tactics MOC|Section index]]
+<!--/nav-->

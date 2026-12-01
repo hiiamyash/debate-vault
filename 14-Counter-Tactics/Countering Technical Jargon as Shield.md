@@ -106,3 +106,8 @@ Your jargon defense can be defeated by: (a) arguing that you're dismissing legit
 - [[Advanced Turns - Link and Impact]] — related tactic for evidence analysis
 - [[Master Counter-Strategy Matrix]] — unified defense catalog
 - [[Source Credibility and Likeability]] — related concept about evidence quality
+
+<!--nav-->
+---
+**Reading order (11/33):** ← Previous: [[Countering Leading Questions]] · [[Counter Tactics MOC|Section index]] · Next: [[Bait and Switch]] →
+<!--/nav-->

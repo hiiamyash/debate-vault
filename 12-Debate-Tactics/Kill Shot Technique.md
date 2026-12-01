@@ -57,3 +57,8 @@ Look for the speaker suddenly shifting focus to a single argument, piling on mul
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
 - [[Whip and Reply]]
+
+<!--nav-->
+---
+**Reading order (21/40):** ← Previous: [[Layered Even If]] · [[Debate Tactics MOC|Section index]] · Next: [[Crystallization]] →
+<!--/nav-->

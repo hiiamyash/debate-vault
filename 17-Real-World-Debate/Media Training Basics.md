@@ -62,3 +62,8 @@ Review the recording, note what worked, correct errors promptly. See [[Political
 > - [[Everyday Arguments and Relationships]]
 > - [[Political Communication]]
 > - [[Public Speaking]]
+
+<!--nav-->
+---
+**Reading order (13/44):** ← Previous: [[TED-Style Talks and Keynotes]] · [[Real World Debate MOC|Section index]] · Next: [[Handling Q&A Under Pressure]] →
+<!--/nav-->

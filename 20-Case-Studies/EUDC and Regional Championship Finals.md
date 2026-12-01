@@ -72,3 +72,8 @@ Tournament results pages are the best primary source for finals. Try these steps
 - [[British Parliamentary]]
 - [[Asian Parliamentary and Australs]]
 - [[Format Comparison]]
+
+<!--nav-->
+---
+**Reading order (21/22):** ← Previous: [[WUDC Grand Finals]] · [[Case Studies MOC|Section index]] · Next: [[Debate Lord Capstone Case Studies]] →
+<!--/nav-->

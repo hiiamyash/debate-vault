@@ -74,3 +74,8 @@ Red teams fail when they are ignored, when members fear punishment, or when they
 - [[Biases Affecting You the Debater]]
 - [[Debiasing - Consider the Opposite|Debiasing: Consider the Opponent]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (42/44):** ← Previous: [[Debiasing - Pre-Mortems]] · [[Cognitive Biases MOC|Section index]] · Next: [[Debate Application - Designing Bias-Resistant Arguments]] →
+<!--/nav-->

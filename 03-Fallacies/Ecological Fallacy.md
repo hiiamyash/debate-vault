@@ -111,3 +111,8 @@ Ecological fallacy is persuasive because:
 - [[Source Types and Credibility]]
 - [[Debate Application - Language as Strategic Tool]]
 - [[Fallacy Fallacy]]
+
+<!--nav-->
+---
+**Reading order (58/65):** ← Previous: [[Simpson's Paradox]] · [[Fallacies MOC|Section index]] · Next: [[Misleading Axes]] →
+<!--/nav-->

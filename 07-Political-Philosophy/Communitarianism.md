@@ -146,3 +146,8 @@ created: 2026-11-28
 - [[Cultural Appropriation]] - Connection to community and identity
 - Multiculturalism - The policy context
 - [[Deontology]] - The rights-based challenge
+
+<!--nav-->
+---
+**Reading order (24/35):** ← Previous: [[Republicanism]] · [[Political Philosophy MOC|Section index]] · Next: [[Nationalism]] →
+<!--/nav-->

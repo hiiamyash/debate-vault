@@ -94,3 +94,8 @@ The distinction is the oldest defensive move in scholastic disputation (*disting
 - Similar: [[Stratagem 2 - Homonymy (Equivocation)|Stratagem 2: Homonymy]], [[Stratagem 22 - Reject Premise as Petitio|Stratagem 22: Reject Premise as Petitio]]
 - Skill: [[Definitions and Burdens]], [[Fair vs Unfair Definitions]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (59/80):** ← Previous: [[Stratagem 16 - Turn Opponent's WordsDeeds]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 18 - Interrupt, Break, Divert]] →
+<!--/nav-->

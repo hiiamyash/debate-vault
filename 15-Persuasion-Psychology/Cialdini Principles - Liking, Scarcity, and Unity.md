@@ -76,3 +76,8 @@ Ask what you would decide without the pressure. See [[Robert Cialdini]] and [[So
 - Scarcity Heuristic
 - [[In-Group Bias]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (9/29):** ← Previous: [[Cialdini Principles - Social Proof and Authority]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Inoculation Theory]] →
+<!--/nav-->

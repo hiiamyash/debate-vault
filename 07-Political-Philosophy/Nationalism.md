@@ -166,3 +166,8 @@ created: 2026-11-28
 - Secession and Self-Determination - The practical application
 - [[Cultural Appropriation]] - Connection to national identity
 - [[Deontology]] - The rights-based foundation
+
+<!--nav-->
+---
+**Reading order (25/35):** ← Previous: [[Communitarianism]] · [[Political Philosophy MOC|Section index]] · Next: [[Populism]] →
+<!--/nav-->

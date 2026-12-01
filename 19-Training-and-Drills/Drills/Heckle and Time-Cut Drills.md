@@ -61,3 +61,8 @@ Agree beforehand on what the hecklers may say. Keep the remarks about arguments,
 - [[Impromptu Speaking Drills]]
 - [[Pace Control Drill]]
 - [[Time Allocation and Strategic Dropping]]
+
+<!--nav-->
+---
+**Reading order (45/53):** ← Previous: [[POI Pressure Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Flow a Podcast]] →
+<!--/nav-->

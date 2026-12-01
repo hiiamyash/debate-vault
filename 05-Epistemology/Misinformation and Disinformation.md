@@ -117,3 +117,8 @@ Misinformation disposes some to argue that "both sides have misinformation, so w
 - [[Replication Crisis]]
 - [[Hume's Guillotine]]
 - [[Burden of Proof and Extraordinary Claims]]
+
+<!--nav-->
+---
+**Reading order (20/22):** ← Previous: [[Burden of Proof and Extraordinary Claims]] · [[Epistemology MOC|Section index]] · Next: [[Conspiracy Theories]] →
+<!--/nav-->

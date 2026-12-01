@@ -160,3 +160,8 @@ Truth tables and logical equivalences are essential tools for both constructing 
 - [[Addition and Disjunctive Addition]]
 - [[Categorical Syllogisms]]
 - [[Reductio ad Absurdum]]
+
+<!--nav-->
+---
+**Reading order (3/28):** ← Previous: [[Validity vs Soundness]] · [[Formal Logic MOC|Section index]] · Next: [[Translating Natural Language to Logical Form]] →
+<!--/nav-->

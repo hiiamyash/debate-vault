@@ -79,3 +79,8 @@ Take a headline. Write the JAQ version, then the claim it implies, then the prop
 - Related: [[Sealioning]]
 - Related: [[Presupposition - Embedding Claims in Questions]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (11/80):** ← Previous: [[Presupposition - Embedding Claims in Questions]] · [[Dark Arts MOC|Section index]] · Next: [[Strategic Vagueness and Weasel Words]] →
+<!--/nav-->

@@ -108,3 +108,8 @@ To evaluate equality claims fairly:
 - [[Justice - Retributive and Restorative|Justice: Retributive and Restorative]] - How equality concepts apply to justice questions
 - [[The State - Role, Limits, Federalism|The State: Role, Limits, Federalism]] - How equality affects questions of state scope
 - [[Running Principled vs Consequentialist Arguments]] - How political framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (12/35):** ← Previous: [[Rawls' Theory of Justice]] · [[Political Philosophy MOC|Section index]] · Next: [[Egalitarianism vs Sufficientarianism vs Prioritarianism]] →
+<!--/nav-->

@@ -63,3 +63,8 @@ Now in your speech: 'My opponent conceded that some jobs may not be created. The
 - [[Advanced Questioning]]
 - [[CX POIs and Questioning]]
 - [[Cialdini Principles - Reciprocity and Commitment]]
+
+<!--nav-->
+---
+**Reading order (28/40):** ← Previous: [[Multi-Step Socratic Traps]] · [[Debate Tactics MOC|Section index]] · Next: [[Concession Judo]] →
+<!--/nav-->

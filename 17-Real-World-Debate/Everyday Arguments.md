@@ -64,3 +64,8 @@ See [[Everyday Arguments and Relationships]] and [[Double-Crux Technique]]. Avoi
 - [[Debate at Work]]
 - [[Social Media Debate Dynamics]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (1/44):** [[Real World Debate MOC|Section index]] · Next: [[Everyday Arguments and Relationships]] →
+<!--/nav-->

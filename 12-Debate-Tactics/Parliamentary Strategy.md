@@ -98,3 +98,8 @@ created: 2026-11-28
 - Concept: [[Extensions and Rebuttals]]
 - Concept: [[Parliamentary Strategy]]
 - Concept: [[Parliamentary Strategy]]
+
+<!--nav-->
+---
+**Reading order (37/40):** ← Previous: [[Reading the Room - Judge and Audience]] · [[Debate Tactics MOC|Section index]] · Next: [[Policy Debate Specifics]] →
+<!--/nav-->

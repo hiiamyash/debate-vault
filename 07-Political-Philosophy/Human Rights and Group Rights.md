@@ -132,3 +132,8 @@ The human vs. group rights debate shapes how we balance universal moral principl
 - [[International Law and Sovereignty]] - Universal rights vs particular group sovereignty claims
 - [[Feminism - Waves and Branches]] - Both universal and group aspects of gender justice
 - [[Attacking Moral Frameworks Without Ad Hominem]] - Fair critique of both universalist and particularist claims
+
+<!--nav-->
+---
+**Reading order (5/35):** ← Previous: [[Rights Theory - Negative vs Positive]] · [[Political Philosophy MOC|Section index]] · Next: [[Harm Principle]] →
+<!--/nav-->

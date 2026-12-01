@@ -46,3 +46,8 @@ These vary widely, so avoid generalising. Common themes include **relationality*
 - [[Care Ethics and Feminist Ethics]]
 - [[Mahatma Gandhi]]
 - [[Nelson Mandela]]
+
+<!--nav-->
+---
+**Reading order (29/38):** ← Previous: [[Contractualism - Scanlon]] · [[Ethics MOC|Section index]] · Next: [[Divine Command Theory]] →
+<!--/nav-->

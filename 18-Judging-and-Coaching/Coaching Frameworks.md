@@ -67,3 +67,8 @@ Measure progress; keep notes; praise specific behaviour; care for the debater's 
 > - [[Everyday Arguments and Relationships]]
 > - [[Practice Session Design]]
 > - [[Building a Debate Club from Scratch]]
+
+<!--nav-->
+---
+**Reading order (15/25):** ← Previous: [[Coaching Beginners vs Advanced Debaters]] · [[Judging and Coaching MOC|Section index]] · Next: [[Practice Session Design]] →
+<!--/nav-->

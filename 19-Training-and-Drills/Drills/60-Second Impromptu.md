@@ -67,3 +67,8 @@ Topic: 'The best season of the year.' Structure: Point (10 s): 'Autumn is the be
 - [[Managing Adrenaline and Anxiety]]
 - [[Impromptu Speaking Drills]]
 - [[Public Speaking|Public Speaking Basics]]
+
+<!--nav-->
+---
+**Reading order (27/53):** ← Previous: [[Impromptu Motion Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Find the Best Counter-Evidence]] →
+<!--/nav-->

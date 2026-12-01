@@ -96,3 +96,8 @@ created: 2026-11-28
 - [[Confirmation Bias]]
 - [[Confirmation Bias]]
 - [[Ethos Pathos Logos]]
+
+<!--nav-->
+---
+**Reading order (8/65):** ← Previous: [[Tu Quoque]] · [[Fallacies MOC|Section index]] · Next: [[Poisoning the Well]] →
+<!--/nav-->

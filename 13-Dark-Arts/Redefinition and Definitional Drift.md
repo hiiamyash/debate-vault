@@ -76,3 +76,8 @@ Write a fair and an unfair definition for five motion terms. Then take a partner
 - Related: [[Parsing a Motion]]
 - Related: [[Moving Goalposts]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (9/80):** ← Previous: [[Linguistic Manipulation]] · [[Dark Arts MOC|Section index]] · Next: [[Presupposition - Embedding Claims in Questions]] →
+<!--/nav-->

@@ -81,3 +81,8 @@ Autonomy debates structure discussions about social media regulation, AI governa
 - [[Democracy - Forms and Failures]]
 - [[Science and Values]]
 - [[Surveillance]]
+
+<!--nav-->
+---
+**Reading order (60/63):** ← Previous: [[George Lakoff]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Surveillance]] →
+<!--/nav-->

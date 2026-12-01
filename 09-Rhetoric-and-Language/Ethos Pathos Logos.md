@@ -61,3 +61,8 @@ A balanced debate will strategically deploy all three appeals in different ways 
 - [[Speaking Fundamentals for Complete Beginners]]
 - [[Persuasion Psychology MOC]]
 - [[Robert Cialdini|Cialdini]]
+
+<!--nav-->
+---
+**Reading order (2/26):** ← Previous: [[Classical Rhetoric - Sophists to Aristotle]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Cicero's Five Canons]] →
+<!--/nav-->

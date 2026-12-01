@@ -71,3 +71,8 @@ Rewrite drill (12 min): take five loaded questions from interviews and produce (
 - Related: [[Countering False Dilemmas]]
 - Related: [[Linguistic Manipulation]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (41/80):** ← Previous: [[Adapting Mid-Debate - No Fixed Playbook]] · [[Dark Arts MOC|Section index]] · Next: [[Self-Armor - Immunity to Psychological Attacks]] →
+<!--/nav-->

@@ -57,3 +57,8 @@ Three psychological processes drive the effect:
 - [[Cialdini Principles|Cialdini Principles: Scarcity and Commitment]]
 - [[Persuasion Psychology Master Framework]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (29/44):** ← Previous: [[Authority Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Identifiable Victim Effect]] →
+<!--/nav-->

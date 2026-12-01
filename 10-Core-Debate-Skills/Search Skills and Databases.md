@@ -178,3 +178,8 @@ created: 2026-11-28
 - [[AI Tools in Research]]
 - [[Prep Time Strategy]]
 - [[Parsing a Motion]]
+
+<!--nav-->
+---
+**Reading order (15/68):** ← Previous: [[Research Workflow]] · [[Core Debate Skills MOC|Section index]] · Next: [[Source Types and Credibility]] →
+<!--/nav-->

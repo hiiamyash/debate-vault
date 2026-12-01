@@ -124,3 +124,8 @@ To evaluate prima facie duties claims fairly:
 - Fidelity and Promise-Keeping - One of the seven prima facie duties
 - [[Moral Relativism]] - Contrasted with Ross's objective duty view
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (15/38):** ← Previous: [[Kant's Categorical Imperative]] · [[Ethics MOC|Section index]] · Next: [[Rights-Based Theories]] →
+<!--/nav-->

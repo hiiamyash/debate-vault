@@ -107,3 +107,8 @@ In the 2026 debate season, environmentalism-related motions frequently appear in
 - [[The State - Role, Limits, Federalism]]
 - [[International Law and Sovereignty]]
 - [[Global Political Thought]]
+
+<!--nav-->
+---
+**Reading order (28/35):** ← Previous: [[Feminism - Waves and Branches]] · [[Political Philosophy MOC|Section index]] · Next: [[Fascism as Analytical Category]] →
+<!--/nav-->

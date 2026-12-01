@@ -135,3 +135,8 @@ Stasis theory provides a diagnostic tool for debaters at every stage of the roun
 - [[Ethos Pathos Logos]]
 - [[Quintilian and the Ideal Orator]]
 - [[Stasis Theory]] (this note)
+
+<!--nav-->
+---
+**Reading order (5/26):** ← Previous: [[Quintilian and the Ideal Orator]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Modern Rhetoric - Toulmin and Perelman]] →
+<!--/nav-->

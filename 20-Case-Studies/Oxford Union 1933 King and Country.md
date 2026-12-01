@@ -57,3 +57,8 @@ The motion won because the audience's mood in 1933 matched its message, and beca
 - [[Muhammad Ali Oxford Speech]]
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (4/22):** ← Previous: [[Lincoln-Douglas Debates 1858]] · [[Case Studies MOC|Section index]] · Next: [[Gandhi-Ambedkar Debates]] →
+<!--/nav-->

@@ -77,3 +77,8 @@ This is the inverse of the Fallacy of Composition—rather than transferring pro
 - [[Ecological Fallacy]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (39/65):** ← Previous: [[Fallacy of Composition]] · [[Fallacies MOC|Section index]] · Next: [[Continuum Fallacy]] →
+<!--/nav-->

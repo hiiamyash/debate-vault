@@ -14,6 +14,64 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Cognitive Biases: 44 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### How the mind works
+1. [[Heuristics and Biases Overview]]
+2. [[System 1 vs System 2 Thinking]]
+3. [[Cognitive Load]]
+4. [[Ten Key Cognitive Biases for Debaters]]
+
+### Biases in your own thinking
+5. [[Confirmation Bias]]
+6. [[Motivated Reasoning]]
+7. [[Overconfidence Effect]]
+8. [[Dunning-Kruger Effect]]
+9. [[Optimism Bias]]
+10. [[Hindsight Bias]]
+11. [[Belief Perseverance]]
+12. [[Choice Supportive Bias]]
+13. [[Sunk Cost Fallacy]]
+14. [[Status Quo Bias]]
+15. [[Ostrich Effect]]
+
+### Judgement and framing biases
+16. [[Anchoring Bias]]
+17. [[Framing Effects]]
+18. [[Availability Heuristic]]
+19. [[Contrast Effect]]
+20. [[Loss Aversion]]
+21. [[Negativity Bias]]
+22. [[Halo Effect]]
+23. [[Fundamental Attribution Error]]
+
+### Social and emotional biases
+24. [[In-Group Bias]]
+25. [[Out-Group Homogeneity Bias]]
+26. [[Bandwagon Effect]]
+27. [[Social Proof Bias]]
+28. [[Authority Bias]]
+29. [[Scarcity Effect]]
+30. [[Identifiable Victim Effect]]
+31. [[Moral Licensing]]
+32. [[Illusory Truth Effect]]
+33. [[Backfire Effect]]
+34. [[Amygdala Hijack]]
+35. [[Hot-Cold Empathy Gap]]
+36. [[Terror Management Theory]]
+
+### Using and defending against bias
+37. [[Biases Affecting You the Debater]]
+38. [[Biases Affecting Your Judge]]
+39. [[Biases Affecting Your Opponent]]
+40. [[Debiasing - Consider the Opposite]]
+41. [[Debiasing - Pre-Mortems]]
+42. [[Debiasing - Red Teams]]
+43. [[Debate Application - Designing Bias-Resistant Arguments]]
+44. [[Bias and Heuristic Entry Template]]
+
 ## All notes (44)
 
 - [[Amygdala Hijack]] — A popular term, coined by Daniel Goleman in *Emotional Intelligence* (1995), for a sudden emotional reaction that overrides...

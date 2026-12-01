@@ -109,3 +109,8 @@ Both positions are responses to the **regress problem**: if every belief require
 - [[Bayesian Reasoning]]
 - [[Hume's Guillotine]]
 - [[Evidence Hierarchy]]
+
+<!--nav-->
+---
+**Reading order (3/22):** ← Previous: [[Justified True Belief and Gettier]] · [[Epistemology MOC|Section index]] · Next: [[Reliabilism]] →
+<!--/nav-->

@@ -64,3 +64,8 @@ Pair: 'Their policy creates 5,000 jobs next year; ours prevents a possible shock
 - [[Impact Weighing Drill]]
 - [[Clash and Weighing]]
 - [[Choosing a Weighing Mechanism]]
+
+<!--nav-->
+---
+**Reading order (37/53):** ← Previous: [[Impact Weighing Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Meta-Weighing Drill]] →
+<!--/nav-->

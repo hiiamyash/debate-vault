@@ -85,3 +85,8 @@ Unlike mere analogy, historical precedent requires rigorous attention to:
 - [[Argument Types and Schemes]] - Causal arguments and analogical reasoning
 - [[Evidence and Statistics|Evidence Standards]] - Evaluating different types of evidence
 - [[Persuasion at Scale]] - How historical narratives shape public opinion
+
+<!--nav-->
+---
+**Reading order (34/44):** ← Previous: [[Academic Thesis Defense and Conferences]] · [[Real World Debate MOC|Section index]] · Next: [[Historical Precedents]] →
+<!--/nav-->

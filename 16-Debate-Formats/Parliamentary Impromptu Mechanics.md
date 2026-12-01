@@ -73,3 +73,8 @@ Run timed 15-minute preps on a random motion every day for two weeks, then speak
 - [[Prep Time Strategy]]
 - [[Understanding Motions]]
 - [[Impromptu and Extemporaneous Speaking]]
+
+<!--nav-->
+---
+**Reading order (15/32):** ← Previous: [[World Parliamentary]] · [[Debate Formats MOC|Section index]] · Next: [[Policy Debate CX]] →
+<!--/nav-->

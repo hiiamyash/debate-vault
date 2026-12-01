@@ -75,3 +75,8 @@ created: 2026-11-28
 - [[Ad Hominem in Debate]]
 - [[Burden of Proof]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (6/65):** ← Previous: [[Slippery Slope]] · [[Fallacies MOC|Section index]] · Next: [[Tu Quoque]] →
+<!--/nav-->

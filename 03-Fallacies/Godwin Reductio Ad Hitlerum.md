@@ -82,3 +82,8 @@ created: 2026-11-28
 - [[Ad Hominem Abusive]]
 - [[Fallacies MOC]]
 - Godwin's Law (see also glossary note for the meta-principle)
+
+<!--nav-->
+---
+**Reading order (13/65):** ← Previous: [[Appeal to Motive]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Authority]] →
+<!--/nav-->

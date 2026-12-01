@@ -61,3 +61,8 @@ Denial of clear statements, distortion of opponent's words, accusations of oppon
 - [[Concern Trolling]]
 - [[Ad Hominem in Debate]]
 - [[Counter Poisoning the Well]]
+
+<!--nav-->
+---
+**Reading order (30/80):** ← Previous: [[Psychological Warfare]] · [[Dark Arts MOC|Section index]] · Next: [[Isolating the Target]] →
+<!--/nav-->

@@ -96,3 +96,8 @@ See [[Countering Authority Fallacies]] and [[Authority Bias]].
 - Fallacy: [[Appeal to Authority]]
 - Bias: [[Authority Bias]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (72/80):** ← Previous: [[Stratagem 29 - Diversion - Change Subject Smoothly]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 31 - Feign Incomprehension]] →
+<!--/nav-->

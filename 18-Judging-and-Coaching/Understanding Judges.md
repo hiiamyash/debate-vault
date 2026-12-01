@@ -56,3 +56,8 @@ A debate round is not decided solely on the strength of arguments—it is decide
 - [[Writing Useful Feedback]]
 - [[Running Tournaments and Tabulation|Running Tournaments]]
 - [[Coaching and Training Others|Coaching Others]]
+
+<!--nav-->
+---
+**Reading order (2/25):** ← Previous: [[Becoming a Good Judge]] · [[Judging and Coaching MOC|Section index]] · Next: [[Judge Decision Process and Ballots]] →
+<!--/nav-->

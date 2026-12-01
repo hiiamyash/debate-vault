@@ -109,3 +109,8 @@ Quintilian's emphasis on comprehensive education has direct implications for deb
 - [[Ethos Pathos Logos]]
 - [[Stasis Theory]]
 - [[Quintilian and the Ideal Orator]] (this note)
+
+<!--nav-->
+---
+**Reading order (4/26):** ← Previous: [[Cicero's Five Canons]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Stasis Theory]] →
+<!--/nav-->

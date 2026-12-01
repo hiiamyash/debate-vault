@@ -160,3 +160,8 @@ Categorical syllogisms are the engine of structured argumentation. Understanding
 - [[Truth Tables and Logical Equivalences]]
 - [[Reductio ad Absurdum]]
 - Valid vs Invalid Arguments
+
+<!--nav-->
+---
+**Reading order (14/28):** ← Previous: [[Syllogism]] · [[Formal Logic MOC|Section index]] · Next: [[Quantifiers and Predicate Logic Basics]] →
+<!--/nav-->

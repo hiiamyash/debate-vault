@@ -87,3 +87,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Jean-Jacques Rousseau'
 - Britannica, 'Jean-Jacques Rousseau'
 - Rousseau, The Social Contract (1762), Book I ch. 1, 7; Book III ch. 15
+
+<!--nav-->
+---
+**Reading order (10/48):** ← Previous: [[David Hume]] · [[Thinkers MOC|Section index]] · Next: [[Adam Smith]] →
+<!--/nav-->

@@ -124,3 +124,8 @@ Objectivist responses:
 - [[Testimony and Trust]]
 - [[Evidence Hierarchy]]
 - [[Paradigms and Research Programs]]
+
+<!--nav-->
+---
+**Reading order (17/22):** ← Previous: [[Replication Crisis]] · [[Epistemology MOC|Section index]] · Next: [[Hume's Guillotine]] →
+<!--/nav-->

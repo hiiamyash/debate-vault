@@ -95,3 +95,8 @@ created: 2026-11-29
 - [[Logic Terms Master Index]]
 - [[Glossary Master Index]]
 - [[Critical Theory Applications - Kritiks in Debate]]
+
+<!--nav-->
+---
+**Reading order (34/39):** ← Previous: [[Logic Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Rhetorical Terms Master Index]] →
+<!--/nav-->

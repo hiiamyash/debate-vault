@@ -79,3 +79,8 @@ A brilliant debater with a poor partner will lose to a mediocre pair with excell
 - [[Clash and Weighing]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[British Parliamentary]]
+
+<!--nav-->
+---
+**Reading order (15/21):** ← Previous: [[Closing Team Strategy - Finding Space, Knifing]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Three-Clashes Model]] →
+<!--/nav-->

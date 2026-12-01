@@ -134,3 +134,8 @@ When debating moral frameworks, the quality of argument determines the strength 
 - [[Deontology]]
 - [[Virtue Ethics]]
 - Argumentation Theory
+
+<!--nav-->
+---
+**Reading order (38/38):** ← Previous: [[Moral Uncertainty]] · [[Ethics MOC|Section index]]
+<!--/nav-->

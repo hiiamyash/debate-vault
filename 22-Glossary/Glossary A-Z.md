@@ -254,3 +254,8 @@ created: 2026-11-28
 
 ## Next Steps
 This index covers the 212 existing notes. As new notes are added, update this file to link them. The manifest plans ~350 glossary entries across A-Z letter files and master indexes.
+
+<!--nav-->
+---
+**Reading order (1/39):** [[Glossary MOC|Section index]] · Next: [[Glossary Master Index]] →
+<!--/nav-->

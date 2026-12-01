@@ -14,6 +14,64 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Real World Debate: 44 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Everyday and work
+1. [[Everyday Arguments]]
+2. [[Everyday Arguments and Relationships]]
+3. [[Debate at Work]]
+4. [[Workplace Meetings and Pitches]]
+5. [[Persuasive Business Writing]]
+6. [[Principled Negotiation]]
+7. [[Interest-based conflict resolution]]
+8. [[Double-Crux Technique]]
+9. [[Arguing Up, Across, and Down]]
+
+### Public speaking and media
+10. [[Public Speaking]]
+11. [[Public Speaking Beyond Debate]]
+12. [[TED-Style Talks and Keynotes]]
+13. [[Media Training Basics]]
+14. [[Handling Q&A Under Pressure]]
+15. [[Political Communication]]
+16. [[Investigative Journalism and Interviewing]]
+17. [[Law Politics Journalism]]
+18. [[Persuasion at Scale]]
+
+### Online debate
+19. [[Social Media and Attention Economy]]
+20. [[Social Media Debate]]
+21. [[Social Media Debate Dynamics]]
+22. [[Short-Form Argumentation]]
+23. [[Quote-Tweets and Ratio Culture]]
+24. [[Blowback Dynamics and Streisand Effect]]
+25. [[Dealing with Trolls and Bad Actors]]
+26. [[When Not to Debate]]
+
+### Experts, law and history
+27. [[Expertise and Credibility]]
+28. [[Appeal to Expertise]]
+29. [[Expert Witnesses in Debate]]
+30. [[Legal Reasoning and IRAC]]
+31. [[Topicality]]
+32. [[Legal Exposure in Real-World Debates]]
+33. [[Academic Thesis Defense and Conferences]]
+34. [[Historical Precedent in Debate]]
+35. [[Historical Precedents]]
+36. [[Security and Technical Argumentation]]
+
+### Strategy and reputation
+37. [[Repeated vs One-Shot Games]]
+38. [[Reputation Capital as Strategic Asset]]
+39. [[Strategic Economics of Dirty Tactics]]
+40. [[Power and Bias in Circuits]]
+41. [[Enforcers and Penalties]]
+42. [[European Debating Federation]]
+43. [[Muhammad Ali Oxford Speech Debate Motions]]
+44. [[Real-World Debate Master Synthesis]]
+
 ## All notes (44)
 
 - [[Academic Thesis Defense and Conferences]] — An academic thesis defense is a rigorous peer debate where the candidate demonstrates that their research holds up to critical...

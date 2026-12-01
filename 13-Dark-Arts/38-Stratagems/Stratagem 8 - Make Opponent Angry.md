@@ -101,3 +101,8 @@ Anger triggers a **physiological and cognitive shift** that systematically impai
 - Thinker: [[Arthur Schopenhauer]]
 - Bias: Amygdala Hijack, Hot-Cold Empathy Gap
 - Concept: [[Managing Adrenaline and Anxiety]], [[Strategic Anger and Strategic Calm]]
+
+<!--nav-->
+---
+**Reading order (50/80):** ← Previous: [[Stratagem 7 - Yield Admissions Through Questions]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 9 - Deviating Question Order]] →
+<!--/nav-->

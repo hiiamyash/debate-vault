@@ -111,3 +111,8 @@ A research program has two parts:
 - [[Evidence Hierarchy]]
 - [[Bayesian Reasoning]]
 - [[Hume's Guillotine]]
+
+<!--nav-->
+---
+**Reading order (15/22):** ← Previous: [[Bayesian Reasoning]] · [[Epistemology MOC|Section index]] · Next: [[Replication Crisis]] →
+<!--/nav-->

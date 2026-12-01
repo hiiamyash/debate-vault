@@ -145,3 +145,8 @@ This quick reference catalogs the most common cognitive biases and logical falla
 - [[Halo Effect]]
 - [[Fundamental Attribution Error]]
 - [[Availability Heuristic]]
+
+<!--nav-->
+---
+**Reading order (39/39):** ← Previous: [[Tactic Class Terms Index]] · [[Glossary MOC|Section index]]
+<!--/nav-->

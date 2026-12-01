@@ -85,3 +85,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Jeremy Bentham'
 - Utilitas article on 'Nonsense upon Stilts' (Cambridge)
 - Bentham, Introduction to the Principles of Morals and Legislation (1789)
+
+<!--nav-->
+---
+**Reading order (15/48):** ← Previous: [[Kant]] · [[Thinkers MOC|Section index]] · Next: [[John Stuart Mill]] →
+<!--/nav-->

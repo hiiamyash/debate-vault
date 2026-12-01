@@ -54,3 +54,8 @@ The bias helps explain stereotyping and policy mistakes: planners who see 'the p
 - [[Straw Man]]
 - [[Steelmanning]]
 - [[Moral Foundations Theory]]
+
+<!--nav-->
+---
+**Reading order (25/44):** ← Previous: [[In-Group Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Bandwagon Effect]] →
+<!--/nav-->

@@ -68,3 +68,8 @@ Tournament finals are often posted on video platforms, and some leagues publish 
 
 ## Scoring yourself
 Compare your flow with a partner's. Count arguments both captured, arguments only one captured, and disagreements about placement. Aim to raise the first number while keeping the flow readable.
+
+<!--nav-->
+---
+**Reading order (8/53):** ← Previous: [[Impromptu Speaking Drills]] · [[Training and Drills MOC|Section index]] · Next: [[Mirror and Video Self-Critique]] →
+<!--/nav-->

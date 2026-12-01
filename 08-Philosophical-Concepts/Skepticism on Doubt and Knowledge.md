@@ -92,3 +92,8 @@ Skepticism (from *skepsis*, examination) has two faces that must never be confla
 - [[Knowledge vs Belief vs Opinion]] — the categories doubt interrogates
 - [[Relativism vs Objectivity]] — the neighboring thesis skepticism is often confused with
 - [[Conspiracy Theories]] — selective skepticism's failure mode
+
+<!--nav-->
+---
+**Reading order (5/63):** ← Previous: [[Problem of Induction]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Causation]] →
+<!--/nav-->

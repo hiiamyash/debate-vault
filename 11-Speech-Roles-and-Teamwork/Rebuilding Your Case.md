@@ -204,3 +204,8 @@ During the reply speeches, rebuilding is **most constrained** because no new arg
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (5/21):** ← Previous: [[Extensions and Rebuttals]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Prime Minister Opening Government]] →
+<!--/nav-->

@@ -101,3 +101,8 @@ To evaluate Euthyphro Dilemma applications fairly:
 - [[Error Theory]] - The view that all positive moral statements are false
 - [[Moral Relativism]] - Moral truths are relative to cultures or individuals
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (31/38):** ← Previous: [[Divine Command Theory]] · [[Ethics MOC|Section index]] · Next: [[Moral Realism]] →
+<!--/nav-->

@@ -71,3 +71,7 @@ The public audience responds with nods and applause, demonstrating how setting-s
 
 ## Related
 
+<!--nav-->
+---
+**Reading order (13/29):** ← Previous: [[Audience Analysis]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Cultural Adaptation]] →
+<!--/nav-->

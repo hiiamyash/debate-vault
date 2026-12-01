@@ -70,3 +70,8 @@ Take a motion and rewrite its core description five ways, from warm to cold. Ran
 - Related: [[Frame Control]]
 - Related: [[Stratagem 12 - Favorable Metaphors and Labels]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (7/80):** ← Previous: [[Defining Win - Ballot, Audience, Concession, Narrative]] · [[Dark Arts MOC|Section index]] · Next: [[Linguistic Manipulation]] →
+<!--/nav-->

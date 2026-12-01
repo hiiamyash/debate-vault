@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Judith Butler'
 - Butler, Gender Trouble (1990)
 - Philosophy and Literature Bad Writing Contest 1998
+
+<!--nav-->
+---
+**Reading order (41/48):** ← Previous: [[Peter Singer]] · [[Thinkers MOC|Section index]] · Next: [[Kimberlé Crenshaw]] →
+<!--/nav-->

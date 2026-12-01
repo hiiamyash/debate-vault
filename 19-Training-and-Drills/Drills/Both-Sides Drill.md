@@ -77,3 +77,8 @@ To build the discipline of constructing the strongest possible case for a positi
 - [[Constructing a Case|Case Construction]]
 - [[Understanding Motions]]
 - [[Steelman Swap]]
+
+<!--nav-->
+---
+**Reading order (21/53):** ← Previous: [[Argue Both Sides Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Steelman Swap]] →
+<!--/nav-->

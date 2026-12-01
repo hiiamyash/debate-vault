@@ -142,3 +142,8 @@ Debaters who master emotional regulation:
 - [[Anatomy of an Argument]] — claim, reason, evidence, warrant, impact models
 - [[Argument Types and Schemes]] — Walton’s argumentation schemes
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (11/23):** ← Previous: [[Argue-Both-Sides Habit]] · [[Foundations MOC|Section index]] · Next: [[Why People Lose Arguments]] →
+<!--/nav-->

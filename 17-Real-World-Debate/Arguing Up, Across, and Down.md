@@ -63,3 +63,8 @@ Tone shifts, logic does not: claim, reason, evidence. Keep the record of decisio
 > - [[Everyday Arguments and Relationships]]
 > - [[Persuasive Business Writing]]
 > - [[Workplace Meetings and Pitches]]
+
+<!--nav-->
+---
+**Reading order (9/44):** ← Previous: [[Double-Crux Technique]] · [[Real World Debate MOC|Section index]] · Next: [[Public Speaking]] →
+<!--/nav-->

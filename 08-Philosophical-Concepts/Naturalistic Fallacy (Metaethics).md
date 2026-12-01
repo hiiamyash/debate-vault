@@ -84,3 +84,8 @@ Twentieth-century metaethics pushed back hard. **Analytic naturalists** (the Cor
 - [[Error Theory]] — a different anti-naturalist diagnosis of moral language
 - [[Divine Command Theory]] — the supernaturalist grounding contrast
 - [[Bentham and Mill]] — the hedonist definition that motivated Moore's attack
+
+<!--nav-->
+---
+**Reading order (38/63):** ← Previous: [[Ethics and Existence]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Moral Subjectivism]] →
+<!--/nav-->

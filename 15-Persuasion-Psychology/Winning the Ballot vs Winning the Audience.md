@@ -53,3 +53,8 @@ Many debaters treat the round as a closed system: if the judge votes for them, t
 - [[Persuading Hostile Crowds]]
 - [[Persuasion Psychology Master Framework]]
 - [[Cultural Adaptation]]
+
+<!--nav-->
+---
+**Reading order (18/29):** ← Previous: [[Adjusting Register and Evidence Density]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Moral Foundations Theory]] →
+<!--/nav-->

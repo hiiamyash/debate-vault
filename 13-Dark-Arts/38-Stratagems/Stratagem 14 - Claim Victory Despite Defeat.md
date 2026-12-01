@@ -95,3 +95,8 @@ This stratagem exploits the **confidence heuristic**: humans use speaker confide
 - Thinker: [[Arthur Schopenhauer]]
 - Bias: Confidence Heuristic, [[Illusory Truth Effect]], [[Bandwagon Effect]]
 - Concept: [[Crystallization]], [[Final Speech Craft - Vision, Emotion, Logic|Final Speech Craft: Vision, Emotion, Logic]], [[Winning the Ballot vs Winning the Audience]]
+
+<!--nav-->
+---
+**Reading order (56/80):** ← Previous: [[Stratagem 13 - Contrast Pair]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 15 - Bait with Doubtful Proposition]] →
+<!--/nav-->

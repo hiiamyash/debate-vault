@@ -217,3 +217,8 @@ In modern debate, especially formats with multiple speakers like BP and WSDC, a 
 - [[Reply Speeches - WSDC and Australs]]
 - [[Final Speech Craft - Vision, Emotion, Logic]]
 - [[Prep-Time Communication]]
+
+<!--nav-->
+---
+**Reading order (32/68):** ← Previous: [[Case Architecture]] · [[Core Debate Skills MOC|Section index]] · Next: [[Building Burdens and Win Conditions]] →
+<!--/nav-->

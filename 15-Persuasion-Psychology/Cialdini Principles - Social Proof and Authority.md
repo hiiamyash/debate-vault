@@ -73,3 +73,8 @@ Ask for the evidence behind 'everyone says' and for the expert's specific data. 
 - [[Appeal to Authority]]
 - [[Appeal to Popularity]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (8/29):** ← Previous: [[Cialdini Principles - Reciprocity and Commitment]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Cialdini Principles - Liking, Scarcity, and Unity]] →
+<!--/nav-->

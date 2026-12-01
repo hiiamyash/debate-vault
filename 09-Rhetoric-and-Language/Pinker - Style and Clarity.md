@@ -139,3 +139,8 @@ The classic style directly applies to debater delivery and speech writing:
 - [[Burke and Dramatism]]
 - [[Lakoff - Framing and Metaphor]]
 - [[Pinker - Style and Clarity]] (this note)
+
+<!--nav-->
+---
+**Reading order (9/26):** ← Previous: [[Booth and the Rhetoric of Fiction]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Philosophy of Language - Wittgenstein]] →
+<!--/nav-->

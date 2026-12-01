@@ -95,3 +95,8 @@ Utilitarianism is the **default weighing framework** in policy debate because it
 - [[Rawls' Theory of Justice]]
 - [[Clash and Weighing]]
 - [[David Hume|Hume]]
+
+<!--nav-->
+---
+**Reading order (3/38):** ← Previous: [[Classic Thought Experiments]] · [[Ethics MOC|Section index]] · Next: [[Bentham and Mill]] →
+<!--/nav-->

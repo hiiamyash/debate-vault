@@ -81,3 +81,8 @@ Take a claim from the news. In 10 minutes trace its citation chain to the earlie
 - Related: [[Authority Bias]]
 - Related: [[Research Workflow]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (21/80):** ← Previous: [[Relative vs Absolute Risk Games]] · [[Dark Arts MOC|Section index]] · Next: [[Repetition and Illusory Truth Effect]] →
+<!--/nav-->

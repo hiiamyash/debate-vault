@@ -112,3 +112,8 @@ Debate rewards preparation more than almost any other competitive activity. A de
 - [[Understanding Judges]]
 - [[Strategic Thinking]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (14/53):** ← Previous: [[Monthly Review with Metrics]] · [[Training and Drills MOC|Section index]] · Next: [[Drill Library]] →
+<!--/nav-->

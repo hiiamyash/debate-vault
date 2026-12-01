@@ -103,3 +103,8 @@ To evaluate personal identity claims fairly:
 - Philosophy of Mind - How identity relates to mind-body questions
 - Ethics and Existence - How identity relates to ethical theory
 - [[Deontology]] - How philosophical framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (20/63):** ← Previous: [[Consciousness and the Hard Problem]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Personhood]] →
+<!--/nav-->

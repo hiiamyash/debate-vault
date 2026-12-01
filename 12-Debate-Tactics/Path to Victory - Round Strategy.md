@@ -84,3 +84,8 @@ Your opponent can defeat this by: (a) forcing you to extend more arguments than 
 - [[Reverse Onus]] — related tactic about burden shifting
 - [[Kill Shot Technique|Kill-Shots - One-Sentence Collapsers]] — related tactic about ending arguments
 - [[Pincer Arguments]] — related tactic about double-concession traps
+
+<!--nav-->
+---
+**Reading order (2/40):** ← Previous: [[Strategic Thinking]] · [[Debate Tactics MOC|Section index]] · Next: [[Ethical Lines - Framing vs Manipulation]] →
+<!--/nav-->

@@ -86,3 +86,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Alexis de Tocqueville'
 - Britannica, 'Alexis de Tocqueville'
 - Democracy in America vol. 1 pt. 2 ch. 7 (Gutenberg)
+
+<!--nav-->
+---
+**Reading order (18/48):** ← Previous: [[Mill]] · [[Thinkers MOC|Section index]] · Next: [[Karl Marx]] →
+<!--/nav-->

@@ -178,3 +178,8 @@ Anticipate when opponents might argue:
 - [[Choosing Arguments]]
 - [[Weighing Metrics]]
 - [[Weighing and Impact Calculation|Impact Weighing]]
+
+<!--nav-->
+---
+**Reading order (33/68):** ← Previous: [[Case Themes and Team Line]] · [[Core Debate Skills MOC|Section index]] · Next: [[Standards and Value Frameworks]] →
+<!--/nav-->

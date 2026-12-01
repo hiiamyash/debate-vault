@@ -74,3 +74,8 @@ To develop rapid, accurate identification of informal fallacies in real-time spe
 - [[Appeal to Emotion]]
 - [[Refutation and Rebuttal|Rebuttal]]
 - [[Truth-Seeking vs Victory-Seeking|Critical Thinking]]
+
+<!--nav-->
+---
+**Reading order (18/53):** ← Previous: [[Syllogism Builder]] · [[Training and Drills MOC|Section index]] · Next: [[Argument Mapping Drill]] →
+<!--/nav-->

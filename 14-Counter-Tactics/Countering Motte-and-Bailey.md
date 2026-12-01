@@ -59,3 +59,8 @@ The opponent uses the same term to mean different things in different speeches; 
 - [[Pre-emption in Debate]]
 - [[Strategic Thinking]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (7/33):** ← Previous: [[Countering Slippery Slopes]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Moving Goalposts]] →
+<!--/nav-->

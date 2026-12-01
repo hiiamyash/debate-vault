@@ -69,3 +69,8 @@ Read a 180-word passage three times: at 110 words per minute (about 1:38), at 14
 - [[Managing Adrenaline and Anxiety]]
 - [(Pause Drill)]]
 - Vocal Dynamics
+
+<!--nav-->
+---
+**Reading order (49/53):** ← Previous: [[Reconstruct Speech from Flow]] · [[Training and Drills MOC|Section index]] · Next: [[Pause Drill]] →
+<!--/nav-->

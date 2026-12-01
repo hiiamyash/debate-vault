@@ -49,3 +49,8 @@ It is rarely used deliberately, but speakers lean on it with phrases like 'we ar
 - [[Texas Sharpshooter]]
 - [[False Cause]]
 - [[Heuristics and Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (48/65):** ← Previous: [[Regression Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[Hasty Generalization]] →
+<!--/nav-->

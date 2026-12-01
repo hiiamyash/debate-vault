@@ -71,3 +71,8 @@ created: 2026-11-28
 - [[Core Debate Skills MOC]]
 - [[Appeal to Authority]]
 - [[Confirmation Bias]]
+
+<!--nav-->
+---
+**Reading order (16/65):** ← Previous: [[Appeal to Popularity]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Novelty]] →
+<!--/nav-->

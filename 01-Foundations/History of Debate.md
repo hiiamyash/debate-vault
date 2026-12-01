@@ -67,3 +67,8 @@ Knowing the lineage of your arguments connects you to a tradition of seekers aft
 - [[Burdens and Presumptions|Burden of Proof and Presumptions]] — default positions and who must prove what
 - [[Argument Types and Schemes]] — causal, analogical, authority, example, Walton schemes
 <tool_call>
+
+<!--nav-->
+---
+**Reading order (4/23):** ← Previous: [[Types of Debate]] · [[Foundations MOC|Section index]] · Next: [[The Debater's Mindset]] →
+<!--/nav-->

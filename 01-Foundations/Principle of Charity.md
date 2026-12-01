@@ -119,3 +119,8 @@ This response positions you as reasonable, addresses the core clash directly, an
 - [[Growth Mindset and Deliberate Practice]] — the philosophical stance that enables charitable interpretation
 - [[Burden of Proof and Extraordinary Claims]] — principles of evidence evaluation that apply to reconstruction
 - [[Clash and Weighing]] — comparing steelmanned arguments rather than strawmen
+
+<!--nav-->
+---
+**Reading order (9/23):** ← Previous: [[Separating Identity from Ideas]] · [[Foundations MOC|Section index]] · Next: [[Argue-Both-Sides Habit]] →
+<!--/nav-->

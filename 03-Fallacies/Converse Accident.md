@@ -79,3 +79,8 @@ This is the inverse of Hasty Generalization—instead of drawing a broad conclus
 - [[Survivorship Bias]]
 - [[Fallacies MOC]]
 - Conjunction Fallacy
+
+<!--nav-->
+---
+**Reading order (41/65):** ← Previous: [[Continuum Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[False Cause]] →
+<!--/nav-->

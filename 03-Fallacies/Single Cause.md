@@ -73,3 +73,8 @@ In a POI: **"Point of information: are you arguing that the policy alone causes 
 - [[False Cause|Causal Arguments]]
 - [[Fallacies MOC]]
 - Core Debate Skills MOC: Causal Analysis
+
+<!--nav-->
+---
+**Reading order (46/65):** ← Previous: [[Reverse Causation]] · [[Fallacies MOC|Section index]] · Next: [[Regression Fallacy]] →
+<!--/nav-->

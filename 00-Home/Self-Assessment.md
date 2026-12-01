@@ -80,3 +80,8 @@ Redo this self-assessment every two months and log your scores ([[Progress Bench
 - [[The Debate Lord Concept]]
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[Training and Drills MOC]]
+
+<!--nav-->
+---
+**Reading order (7/9):** ← Previous: [[Debater Learning Map]] · [[Home]] · Next: [[Debate Lord Code]] →
+<!--/nav-->

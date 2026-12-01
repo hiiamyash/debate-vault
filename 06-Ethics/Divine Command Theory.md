@@ -100,3 +100,8 @@ To evaluate DCT claims fairly:
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
 - [[Euthyphro Dilemma]] - The classic objection to Divine Command Theory
+
+<!--nav-->
+---
+**Reading order (30/38):** ← Previous: [[Ubuntu, Buddhist, Hindu, Islamic, Indigenous Ethics]] · [[Ethics MOC|Section index]] · Next: [[Euthyphro Dilemma]] →
+<!--/nav-->

@@ -77,3 +77,8 @@ Or in a POI: **"Point of information: even if the PM has a character flaw, how d
 - [[Ethos Pathos Logos]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (2/65):** ← Previous: [[Straw Man]] · [[Fallacies MOC|Section index]] · Next: [[False Dilemma]] →
+<!--/nav-->

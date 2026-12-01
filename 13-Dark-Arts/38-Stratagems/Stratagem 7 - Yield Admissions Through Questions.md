@@ -111,3 +111,8 @@ This is the **interrogative form of Conceal Your Game (Stratagem 4)**. Instead o
 - Thinker: [[Arthur Schopenhauer]]
 - Bias: [[Cialdini Principles - Reciprocity and Commitment|Commitment and Consistency]]
 - Concept: [[CX POIs and Questioning|Cross-Examination Rules]]
+
+<!--nav-->
+---
+**Reading order (49/80):** ← Previous: [[Stratagem 6 - Disguised Petitio Principii]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 8 - Make Opponent Angry]] →
+<!--/nav-->

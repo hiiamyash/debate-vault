@@ -99,3 +99,8 @@ To evaluate time theory claims fairly:
 - [[Scientific Realism vs Instrumentalism]] - How time theories relate to scientific methodology
 - Philosophy of Mind - How time theories relate to consciousness and experience
 - [[Deontology]] - How philosophical framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (16/63):** ← Previous: [[Nature of Reality]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Science and Values]] →
+<!--/nav-->

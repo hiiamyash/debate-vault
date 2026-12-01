@@ -72,3 +72,8 @@ See [[Biases Affecting You the Debater]] and [[Countering Anchoring]].
 - [[Biases Affecting You the Debater]]
 - Tactical Reading
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (39/44):** ← Previous: [[Biases Affecting Your Judge]] · [[Cognitive Biases MOC|Section index]] · Next: [[Debiasing - Consider the Opposite]] →
+<!--/nav-->

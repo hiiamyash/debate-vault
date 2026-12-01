@@ -14,6 +14,31 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Motion Bank: 17 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### How to use motions
+1. [[Motion Difficulty Ratings and Format Suitability]]
+2. [[Motion Analysis Sketches - 50 Key Motions]]
+
+### Themes
+3. [[Motions - Ethics and Philosophy]]
+4. [[Motions - Politics and Governance]]
+5. [[Motions - International Relations]]
+6. [[Economics Motions]]
+7. [[Law Justice Motions]]
+8. [[Environment Motions]]
+9. [[Technology AI Motions]]
+10. [[Motions - Health and Bioethics]]
+11. [[Motions - Education]]
+12. [[Motions - Gender and Identity]]
+13. [[Motions - Religion and Secularism]]
+14. [[Motions - Media and Culture]]
+15. [[Motions - Art and Culture]]
+16. [[Motions - Sport]]
+17. [[Motions - Regret, Narrative, Actor]]
+
 ## All notes (17)
 
 - [[Economics Motions]] — This theme encompasses motions about market regulation, taxation, trade, monetary policy, labor, wealth distribution, and the...

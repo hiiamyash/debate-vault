@@ -126,3 +126,8 @@ Ali consistently positioned individual/community interests against institutional
 - [[TED-Style Talks and Keynotes]] - Rhetorical patterns in public speaking
 - [[Persuasion at Scale]] - How conviction rhetoric influences mass audiences
 - [[Handling Q&A Under Pressure]] - Maintaining conviction under adversarial questioning
+
+<!--nav-->
+---
+**Reading order (43/44):** ← Previous: [[European Debating Federation]] · [[Real World Debate MOC|Section index]] · Next: [[Real-World Debate Master Synthesis]] →
+<!--/nav-->

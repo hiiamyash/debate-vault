@@ -95,3 +95,8 @@ This is the ad hominem in its technical, dialectical sense (*ex concessis*): you
 - Fallacy: [[Ad Hominem Circumstantial Tu Quoque]]
 - Bias: [[Cialdini Principles - Reciprocity and Commitment|Commitment and Consistency]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (58/80):** ← Previous: [[Stratagem 15 - Bait with Doubtful Proposition]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 17 - Escape Through Subtle Distinction]] →
+<!--/nav-->

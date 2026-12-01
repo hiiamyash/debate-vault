@@ -99,3 +99,8 @@ Stakeholder analysis enables three strategic functions:
 - [[Argument Types and Schemes]]
 - [[Motion Types and Classification]]
 - [[Fair vs Unfair Definitions]]
+
+<!--nav-->
+---
+**Reading order (39/68):** ← Previous: [[Fiat]] · [[Core Debate Skills MOC|Section index]] · Next: [[Burden of Proof vs Burden of Clash]] →
+<!--/nav-->

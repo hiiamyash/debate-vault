@@ -59,3 +59,8 @@ Opponent describes a tragic case and says, 'We must pass this law.' Reply: 'That
 - [[Countering Appeals to Emotion]]
 - [[Countering Emotional Manipulation]]
 - [[Cialdini Principles - Social Proof and Authority]]
+
+<!--nav-->
+---
+**Reading order (23/40):** ← Previous: [[Crystallization]] · [[Debate Tactics MOC|Section index]] · Next: [[Refuting Statistics Live]] →
+<!--/nav-->

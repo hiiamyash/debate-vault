@@ -71,3 +71,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Legal Reasoning and IRAC]]
 - [[Extemporaneous Moot Court]]
 - [[Case Studies MOC|Case Studies]]
+
+<!--nav-->
+---
+**Reading order (29/32):** ← Previous: [[Congressional Debate and Mock Trial]] · [[Debate Formats MOC|Section index]] · Next: [[Extemporaneous Moot Court]] →
+<!--/nav-->

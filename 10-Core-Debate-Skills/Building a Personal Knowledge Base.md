@@ -165,3 +165,8 @@ Create a consistent tag structure so `Ctrl+Shift+F` finds anything:
 - [[Building Burdens and Win Conditions]] (10-Core-Debate-Skills)
 - [[Spaced Repetition for Frameworks]] (19-Training-and-Drills)
 - [[Flowing and Note-Taking]]
+
+<!--nav-->
+---
+**Reading order (22/68):** ← Previous: [[Mechanistic Evidence]] · [[Core Debate Skills MOC|Section index]] · Next: [[Current Affairs Habit]] →
+<!--/nav-->

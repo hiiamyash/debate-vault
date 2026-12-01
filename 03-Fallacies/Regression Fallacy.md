@@ -72,3 +72,8 @@ created: 2026-11-28
 - [[Post Hoc Ergo Propter Hoc]]
 - [[Base-Rate Neglect]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (47/65):** ← Previous: [[Single Cause]] · [[Fallacies MOC|Section index]] · Next: [[Gambler's Fallacy]] →
+<!--/nav-->

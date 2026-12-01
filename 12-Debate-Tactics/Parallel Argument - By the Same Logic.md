@@ -56,3 +56,8 @@ Write parallels for twelve common fallacious arguments, then test each by asking
 - [[Appeal to Nature]]
 - [[Appeal to Popularity]]
 - [[False Dilemma]]
+
+<!--nav-->
+---
+**Reading order (18/40):** ← Previous: [[Pincer Arguments]] · [[Debate Tactics MOC|Section index]] · Next: [[Counter-Model and Counter-Proposal]] →
+<!--/nav-->

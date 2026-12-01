@@ -140,3 +140,8 @@ Use **Tricolons** and **Antithesis** to make your impacts feel larger and your c
 - [[Contrast and Call-Back]]
 - [[Metaphor and Analogy]]
 - [[Definitions - Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (26/26):** ← Previous: [[Speech-Writing Devices]] · [[Rhetoric and Language MOC|Section index]]
+<!--/nav-->

@@ -57,3 +57,8 @@ Pick ten absolute claims from news headlines. For each, find the smallest counte
 - [[Dilemma Arguments]]
 - [[Self-Undermining Arguments]]
 - Formal Logic and Validity
+
+<!--nav-->
+---
+**Reading order (13/40):** ← Previous: [[Advanced Turns - Link and Impact]] · [[Debate Tactics MOC|Section index]] · Next: [[Dilemma Arguments]] →
+<!--/nav-->

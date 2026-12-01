@@ -102,3 +102,8 @@ This glossary section covers key terms from **Xenophobia** to **X-Risk**. Each e
 - Expected Value
 - [[Glossary Master Index]]
 - [[Debate Terms Master Index]]
+
+<!--nav-->
+---
+**Reading order (29/39):** ← Previous: [[Glossary W - Whip to Whataboutism]] · [[Glossary MOC|Section index]] · Next: [[Glossary Y - Yield to Yield Admissions]] →
+<!--/nav-->

@@ -73,3 +73,8 @@ Record yourself delivering the same 90-second case three times: (1) fast and hig
 - Related: [[Halo Effect]]
 - Case: [[Kennedy Nixon Presidential Debate 1960]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (27/80):** ← Previous: [[Tempo Control - Pace, Silence, Forced Pauses]] · [[Dark Arts MOC|Section index]] · Next: [[Strategic Anger and Strategic Calm]] →
+<!--/nav-->

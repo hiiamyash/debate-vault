@@ -14,6 +14,40 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Case Studies: 22 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Ancient and classic
+1. [[Socrates Trial]]
+2. [[Cicero vs Catiline]]
+3. [[Lincoln-Douglas Debates 1858]]
+4. [[Oxford Union 1933 King and Country]]
+5. [[Gandhi-Ambedkar Debates]]
+6. [[Nehru-Patel Perspectives]]
+
+### Broadcast and public debates
+7. [[Kennedy-Nixon 1960]]
+8. [[Kennedy Nixon Presidential Debate 1960]]
+9. [[Buckley-Baldwin Cambridge 1965]]
+10. [[Buckley-Vidal 1968]]
+11. [[Muhammad Ali Oxford Speech]]
+12. [[Notable Televised PresidentialPM Debates]]
+13. [[Intelligence Squared Debates]]
+14. [[Munk Debates]]
+15. [[Oxford Union Modern Debates]]
+
+### Courtroom and workplace
+16. [[Landmark Courtroom Cross-Examinations]]
+17. [[Workplace Negotiation Case Studies]]
+18. [[Online Debate Case Studies]]
+
+### Competitive finals and capstone
+19. [[WSDC World Championships]]
+20. [[WUDC Grand Finals]]
+21. [[EUDC and Regional Championship Finals]]
+22. [[Debate Lord Capstone Case Studies]]
+
 ## All notes (22)
 
 - [[Buckley-Baldwin Cambridge 1965]] — On 18 February 1965 the Cambridge Union debated the motion "The American dream is at the expense of the American Negro." The...

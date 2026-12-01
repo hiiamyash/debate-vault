@@ -85,3 +85,8 @@ Fact-checked 2026-11-28 against:
 - Nobel Prize biography (1974)
 - Britannica, 'Friedrich Hayek'
 - Hayek, 'The Use of Knowledge in Society', AER 1945; The Fatal Conceit (1988)
+
+<!--nav-->
+---
+**Reading order (23/48):** ← Previous: [[Carl von Clausewitz]] · [[Thinkers MOC|Section index]] · Next: [[Popper]] →
+<!--/nav-->

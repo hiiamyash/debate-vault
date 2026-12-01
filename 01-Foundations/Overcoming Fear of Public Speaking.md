@@ -180,3 +180,8 @@ Instead of “I am being evaluated,” think “We are constructing meaning toge
 - [[Growth Mindset and Deliberate Practice]] — Ericsson’s feedback loops
 - [[Why People Lose Arguments]] — common failure modes in debate
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (21/23):** ← Previous: [[Speaking Fundamentals for Complete Beginners]] · [[Foundations MOC|Section index]] · Next: [[Anatomy of a Debate Round]] →
+<!--/nav-->

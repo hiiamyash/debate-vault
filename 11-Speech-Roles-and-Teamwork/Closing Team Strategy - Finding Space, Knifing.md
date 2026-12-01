@@ -148,3 +148,8 @@ Sometimes the opening half has claimed all the obvious territory. Closing teams 
 - [[Prime Minister Opening Government]]
 - [[Leader of Opposition Opening Opposition]]
 - [[Three-Clashes Model]]
+
+<!--nav-->
+---
+**Reading order (14/21):** ← Previous: [[Extensions in BP Closing Half]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Team Partnership]] →
+<!--/nav-->

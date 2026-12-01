@@ -93,3 +93,8 @@ To evaluate moral relativism claims fairly:
 - [[Moral Relativism|Moral Subjectivism]] - A related but distinct view
 - [[Relativism vs Objectivity|Cultural Relativism in Debate]] - How relativism affects debate strategy
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (34/38):** ← Previous: [[Moral Anti-Realism]] · [[Ethics MOC|Section index]] · Next: [[Error Theory]] →
+<!--/nav-->

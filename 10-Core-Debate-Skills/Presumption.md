@@ -71,3 +71,8 @@ Presumption does three jobs:
 - [[Status Quo Bias]]
 - [[Definitions and Burdens]]
 - [[Case Architecture]]
+
+<!--nav-->
+---
+**Reading order (42/68):** ← Previous: [[Burdens of Proof vs Burden of Clash]] · [[Core Debate Skills MOC|Section index]] · Next: [[What Is Clash and Why Comparative]] →
+<!--/nav-->

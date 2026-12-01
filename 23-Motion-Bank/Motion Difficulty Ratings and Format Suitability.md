@@ -133,3 +133,8 @@ When selecting motions for a tournament, aim for:
 - [[Environment Motions]]
 - [[Technology AI Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (1/17):** [[Motion Bank MOC|Section index]] · Next: [[Motion Analysis Sketches - 50 Key Motions]] →
+<!--/nav-->

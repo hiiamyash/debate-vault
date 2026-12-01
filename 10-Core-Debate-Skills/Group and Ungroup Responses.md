@@ -69,3 +69,8 @@ Efficiency. Judges and judges' flows have limited bandwidth. A debater who can g
 - [[Attacking Impacts]]
 - [[Weighing Metrics]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (52/68):** ← Previous: [[Attacking Impacts]] · [[Core Debate Skills MOC|Section index]] · Next: [[Prioritizing Responses]] →
+<!--/nav-->

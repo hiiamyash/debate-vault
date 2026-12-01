@@ -66,3 +66,8 @@ No filler words for 30 seconds, finish within five seconds of time, and have a c
 
 ## Tracking
 Keep a score card with four items: clear claim, two reasons, one example, on time. Aim for four out of four in five consecutive speeches before raising the difficulty.
+
+<!--nav-->
+---
+**Reading order (7/53):** ← Previous: [[Partner Training]] · [[Training and Drills MOC|Section index]] · Next: [[Flow Practice with Recordings]] →
+<!--/nav-->

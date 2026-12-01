@@ -101,3 +101,8 @@ This maxim (often attributed to Carl Sagan, though with roots in David Hume) for
 - [[Evidence Hierarchy]]
 - [[Testimony and Trust]]
 - [[Rationalism|Rationalism vs Empiricism]]
+
+<!--nav-->
+---
+**Reading order (19/22):** ← Previous: [[Hume's Guillotine]] · [[Epistemology MOC|Section index]] · Next: [[Misinformation and Disinformation]] →
+<!--/nav-->

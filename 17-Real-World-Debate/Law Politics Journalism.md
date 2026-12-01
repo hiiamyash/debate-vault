@@ -69,3 +69,8 @@ Understanding how these fields use argument teaches you which transferable skill
 - [[Clash and Weighing]]
 - [[CX POIs and Questioning]]
 - [[Research and Preparation]]
+
+<!--nav-->
+---
+**Reading order (17/44):** ← Previous: [[Investigative Journalism and Interviewing]] · [[Real World Debate MOC|Section index]] · Next: [[Persuasion at Scale]] →
+<!--/nav-->

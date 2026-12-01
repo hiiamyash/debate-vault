@@ -90,3 +90,8 @@ Successful debaters balance:
 - [[Humor, Humility, and Warmth]]
 - [[Persuasion Psychology MOC]]
 - [[Delivery and Style]]
+
+<!--nav-->
+---
+**Reading order (5/29):** ← Previous: [[Source Credibility and Likeability]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Cialdini Principles]] →
+<!--/nav-->

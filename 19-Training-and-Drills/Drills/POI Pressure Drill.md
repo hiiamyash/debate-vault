@@ -67,3 +67,8 @@ For each POI record: accepted or declined, response length, return to the thread
 - [[Understanding Motions]]
 - [[Refutation and Rebuttal]]
 - [[Partner and Group Training]]
+
+<!--nav-->
+---
+**Reading order (44/53):** ← Previous: [[5-Question Trap]] · [[Training and Drills MOC|Section index]] · Next: [[Heckle and Time-Cut Drills]] →
+<!--/nav-->

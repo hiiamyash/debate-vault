@@ -174,3 +174,8 @@ tags: [topic::X, arg::Y, side::Z, tier::1, status::reviewed]
 - [[Prep Time Strategy]]
 - [[Attacking Evidence]]
 - Master Framework Construction
+
+<!--nav-->
+---
+**Reading order (24/68):** ← Previous: [[Current Affairs Habit]] · [[Core Debate Skills MOC|Section index]] · Next: [[Prep Time Strategy]] →
+<!--/nav-->

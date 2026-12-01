@@ -120,3 +120,8 @@ To evaluate rule utilitarianism claims fairly:
 - [[Negative Utilitarianism]] - A variant focused on minimizing suffering
 - [[Bentham and Mill]] - Historical context; Mill leaned toward rule utilitarian considerations
 - [[Moral Uncertainty]] - How to act when uncertain between rule utilitarianism and other theories
+
+<!--nav-->
+---
+**Reading order (6/38):** ← Previous: [[Act Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Preference Utilitarianism]] →
+<!--/nav-->

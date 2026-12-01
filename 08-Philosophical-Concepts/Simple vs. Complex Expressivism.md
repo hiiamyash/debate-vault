@@ -85,3 +85,8 @@ The boldest claim of complex expressivism — quasi-realism proper — is that w
 - [[Moral Relativism]] — a different anti-realist route with different costs
 - [[Contractualism - Scanlon]] — the constructivist neighbour often confused with expressivism
 - [[Moral Realism]] — the position quasi-realism aims to outflank
+
+<!--nav-->
+---
+**Reading order (40/63):** ← Previous: [[Moral Subjectivism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Cultural Relativism in Debate]] →
+<!--/nav-->

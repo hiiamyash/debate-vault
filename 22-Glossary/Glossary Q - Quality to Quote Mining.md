@@ -79,3 +79,8 @@ This glossary section covers key terms from **Quality** to **Quote Mining**. Eac
 - [[Argumentation]]
 - [[Burden of Proof]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (22/39):** ← Previous: [[Glossary P - Paradigm to Presumption]] · [[Glossary MOC|Section index]] · Next: [[Glossary R - Rebuttal to Red Herring]] →
+<!--/nav-->

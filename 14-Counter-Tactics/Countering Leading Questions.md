@@ -59,3 +59,8 @@ The opponent's question contains language that assumes something as true that yo
 - [[Loaded Language - Euphemism and Dysphemism|Loaded Language]]
 - Tactical Deference and Concession
 - [[Evidence and Statistics|Evidence Standards]]
+
+<!--nav-->
+---
+**Reading order (10/33):** ← Previous: [[Countering Loaded Language]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Technical Jargon as Shield]] →
+<!--/nav-->

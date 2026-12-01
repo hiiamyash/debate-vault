@@ -84,3 +84,8 @@ Consider a debate round where the proposition side's case collapses due to a fac
 - Utilitarianism - Contrast consequentialist approach
 - [[Deontology]] - Kantian duty-based ethics as alternative framework
 - [[Emotional Regulation]] - Practical skills for managing debate stress
+
+<!--nav-->
+---
+**Reading order (21/38):** ← Previous: [[Aristotelian Virtue Ethics]] · [[Ethics MOC|Section index]] · Next: [[Confucian Virtue Ethics]] →
+<!--/nav-->

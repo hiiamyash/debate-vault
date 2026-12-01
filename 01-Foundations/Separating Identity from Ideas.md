@@ -119,3 +119,8 @@ During the round, the opposition presents a powerful counter-argument about algo
 - [[Overcoming Fear of Public Speaking]] — the confidence that comes from not tying self-worth to performance
 - [[Emotional Regulation]] — managing the distress that comes from identity entanglement
 - [[Anatomy of an Argument]] — building arguments you can defend without defending yourself
+
+<!--nav-->
+---
+**Reading order (8/23):** ← Previous: [[Intellectual Humility and Curiosity]] · [[Foundations MOC|Section index]] · Next: [[Principle of Charity]] →
+<!--/nav-->

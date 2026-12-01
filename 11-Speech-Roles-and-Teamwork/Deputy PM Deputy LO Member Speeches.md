@@ -192,3 +192,8 @@ The Deputy Prime Minister and Deputy Leader of Opposition are often the most str
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (8/21):** ← Previous: [[Leader of Opposition Opening Opposition]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Whip and Summary Speeches]] →
+<!--/nav-->

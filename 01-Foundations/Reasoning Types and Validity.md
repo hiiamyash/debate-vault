@@ -155,3 +155,8 @@ Each type of reasoning has different vulnerabilities and strengths. Understandin
 - [[Argument Mapping]] — visualizing the logical relationships between premises and conclusions
 - [[Burdens and Presumptions]] — who bears the burden of proving what across reasoning types
 - [[Clash and Weighing]] — comparing arguments with different reasoning structures
+
+<!--nav-->
+---
+**Reading order (15/23):** ← Previous: [[Anatomy of an Argument]] · [[Foundations MOC|Section index]] · Next: [[Argument Types and Schemes]] →
+<!--/nav-->

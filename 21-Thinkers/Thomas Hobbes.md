@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Thomas Hobbes'
 - Britannica, 'Thomas Hobbes'
 - Hobbes, Leviathan (1651), chs. 13, 17
+
+<!--nav-->
+---
+**Reading order (7/48):** ← Previous: [[Niccolò Machiavelli]] · [[Thinkers MOC|Section index]] · Next: [[John Locke]] →
+<!--/nav-->

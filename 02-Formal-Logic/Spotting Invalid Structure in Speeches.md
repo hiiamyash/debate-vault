@@ -171,3 +171,8 @@ Already covered in the "Dilemmas and False Dilemmas" note, but worth repeating: 
 - [[Dilemmas and False Dilemmas]]
 - [[Translating Natural Language to Logical Form]]
 - [[Burden of Proof and Negative Claims]]
+
+<!--nav-->
+---
+**Reading order (25/28):** ← Previous: [[Logic for Everyday Arguments]] · [[Formal Logic MOC|Section index]] · Next: [[Modal Logic Basics]] →
+<!--/nav-->

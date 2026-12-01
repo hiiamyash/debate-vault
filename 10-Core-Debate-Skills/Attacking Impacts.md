@@ -94,3 +94,8 @@ Impact attacks are the primary way judges compare arguments. Since both sides ty
 - [[Advanced Turns - Link and Impact|Turning Arguments]]
 - Non-Unique Arguments
 - Probability and Risk Assessment
+
+<!--nav-->
+---
+**Reading order (51/68):** ← Previous: [[Attacking Evidence]] · [[Core Debate Skills MOC|Section index]] · Next: [[Group and Ungroup Responses]] →
+<!--/nav-->

@@ -75,3 +75,8 @@ Take a news article and extract every weasel claim. Rewrite each into a precise,
 - Related: [[Definitions and Burdens]]
 - Related: [[Countering Motte-and-Bailey]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (12/80):** ← Previous: [[JAQing and Insinuation]] · [[Dark Arts MOC|Section index]] · Next: [[Double Binds and False Dilemmas]] →
+<!--/nav-->

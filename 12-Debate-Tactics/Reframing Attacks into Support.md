@@ -105,3 +105,8 @@ Your opponent can defeat reframing by: (a) arguing that you're not actually addr
 - [[Anticipating Opponents and Pre-Empts]] — related tactic about prediction
 - [[Refuting Statistics Live]] — related tactic about evidence response
 - [[Layered Even If|Even-If Stacking]] — related tactic about conditional arguments
+
+<!--nav-->
+---
+**Reading order (8/40):** ← Previous: [[Frame Control - Controlling the Question]] · [[Debate Tactics MOC|Section index]] · Next: [[Agenda Control in Unmoderated Debates]] →
+<!--/nav-->

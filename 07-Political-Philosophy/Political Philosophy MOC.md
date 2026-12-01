@@ -14,6 +14,53 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Political Philosophy: 35 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Foundations
+1. [[Core Questions - Legitimacy and Authority]]
+2. [[The State - Role, Limits, Federalism]]
+3. [[Liberty - Negative vs Positive]]
+4. [[Rights Theory - Negative vs Positive]]
+5. [[Human Rights and Group Rights]]
+6. [[Harm Principle]]
+7. [[Paternalism]]
+
+### Justice and equality
+8. [[Justice - Distributive]]
+9. [[Justice - Procedural and Transitional]]
+10. [[Justice - Retributive and Restorative]]
+11. [[Rawls' Theory of Justice]]
+12. [[Equality - Forms and Tensions]]
+13. [[Egalitarianism vs Sufficientarianism vs Prioritarianism]]
+
+### Major ideologies
+14. [[Liberalism]]
+15. [[Classical Liberalism]]
+16. [[Social Liberalism]]
+17. [[Libertarianism]]
+18. [[Conservatism]]
+19. [[Socialism]]
+20. [[Social Democracy]]
+21. [[Communism]]
+22. [[Anarchism]]
+23. [[Republicanism]]
+24. [[Communitarianism]]
+25. [[Nationalism]]
+26. [[Populism]]
+27. [[Feminism - Waves and Branches]]
+28. [[Environmentalism]]
+29. [[Fascism as Analytical Category]]
+30. [[Technocracy]]
+31. [[Theocracy]]
+
+### Institutions and the wider world
+32. [[Democracy - Forms and Failures]]
+33. [[Electoral Systems]]
+34. [[International Law and Sovereignty]]
+35. [[Global Political Thought]]
+
 ## All notes (35)
 
 - [[Anarchism]] — Anarchism is the political philosophy that all forms of hierarchical authority — especially the state, capitalism, and...

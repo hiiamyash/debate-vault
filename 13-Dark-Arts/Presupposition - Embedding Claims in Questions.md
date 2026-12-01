@@ -81,3 +81,8 @@ Write ten loaded questions from a news story, underline each trigger, then write
 - Related: [[Stratagem 6 - Disguised Petitio Principii]]
 - Related: [[CX POIs and Questioning]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (10/80):** ← Previous: [[Redefinition and Definitional Drift]] · [[Dark Arts MOC|Section index]] · Next: [[JAQing and Insinuation]] →
+<!--/nav-->

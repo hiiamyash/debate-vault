@@ -148,3 +148,8 @@ Lakoff's work explains why definition disputes are so contentious: the two sides
 - [[Modern Rhetoric - Toulmin and Perelman]]
 - [[Burke and Dramatism]]
 - [[Lakoff - Framing and Metaphor]] (this note)
+
+<!--nav-->
+---
+**Reading order (19/26):** ← Previous: [[Framing and Reframing]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Metaphor and Analogy]] →
+<!--/nav-->

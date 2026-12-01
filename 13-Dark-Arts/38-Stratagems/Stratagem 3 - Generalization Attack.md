@@ -96,3 +96,8 @@ Generalization Attack is the **inverse of Extension** (Stratagem 1). Where Exten
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Hasty Generalization]], [[Fallacy of Composition|Composition]], [[Fallacy of Division|Division]]
 - Concept: [[Weighing Metrics]], [[What Is Clash and Why Comparative|Comparative Worlds]]
+
+<!--nav-->
+---
+**Reading order (45/80):** ← Previous: [[Stratagem 2 - Homonymy (Equivocation)]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 4 - Conceal Your Game]] →
+<!--/nav-->

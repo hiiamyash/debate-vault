@@ -136,3 +136,8 @@ Reframe how terms are understood mid-debate:
 - [[Repetition, Rule of Three, Antithesis]]
 - [[Metaphor and Analogy]]
 - [[Definitions - Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (24/26):** ← Previous: [[Rhetorical Question, Anaphora, Tricolon]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Speech-Writing Devices]] →
+<!--/nav-->

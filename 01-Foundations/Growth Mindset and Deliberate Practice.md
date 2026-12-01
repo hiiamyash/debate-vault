@@ -124,3 +124,8 @@ Most debaters get stuck in stage 2, feeling that improvement is impossible. Reco
 - [[Evidence Ethics]] — honest preparation and citation
 - [[Refutation and Rebuttal]] — responding to opposition
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (6/23):** ← Previous: [[The Debater's Mindset]] · [[Foundations MOC|Section index]] · Next: [[Intellectual Humility and Curiosity]] →
+<!--/nav-->

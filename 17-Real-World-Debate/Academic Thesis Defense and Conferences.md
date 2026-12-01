@@ -62,3 +62,8 @@ Debate trains quick reasoning, structured answers and calm under questioning; th
 > - [[Everyday Arguments and Relationships]]
 > - [[Security and Technical Argumentation]]
 > - [[Double-Crux Technique]]
+
+<!--nav-->
+---
+**Reading order (33/44):** ← Previous: [[Legal Exposure in Real-World Debates]] · [[Real World Debate MOC|Section index]] · Next: [[Historical Precedent in Debate]] →
+<!--/nav-->

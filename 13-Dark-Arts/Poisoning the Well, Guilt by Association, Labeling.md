@@ -74,3 +74,8 @@ List five labels used in politics. For each, write a one-sentence rebuttal that 
 - Related: [[Guilt by Association]]
 - Related: [[Reputation Warfare]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (34/80):** ← Previous: [[Ad Hominem in Debate]] · [[Dark Arts MOC|Section index]] · Next: [[Reputation Warfare]] →
+<!--/nav-->

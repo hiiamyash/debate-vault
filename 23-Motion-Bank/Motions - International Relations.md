@@ -63,3 +63,8 @@ IR motions test the ability to construct coherent foreign policy arguments under
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Environment Motions]]
 - [[Law Justice Motions]]
+
+<!--nav-->
+---
+**Reading order (5/17):** ← Previous: [[Motions - Politics and Governance]] · [[Motion Bank MOC|Section index]] · Next: [[Economics Motions]] →
+<!--/nav-->

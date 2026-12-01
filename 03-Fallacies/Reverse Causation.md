@@ -71,3 +71,8 @@ In cross-examination: **"So you're arguing that the policy caused the improvemen
 - [[Single Cause]]
 - [[Texas Sharpshooter]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (45/65):** ← Previous: [[Cum Hoc Ergo Propter Hoc]] · [[Fallacies MOC|Section index]] · Next: [[Single Cause]] →
+<!--/nav-->

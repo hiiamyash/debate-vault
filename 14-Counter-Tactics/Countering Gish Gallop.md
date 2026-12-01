@@ -59,3 +59,8 @@ The opponent delivers rapid, disjointed claims; refuses to engage depth; accuses
 - [[Pre-emption in Debate]]
 - [[Strategic Thinking]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (18/33):** ← Previous: [[Countering Bandwagon Effect]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Speed and Spreading]] →
+<!--/nav-->

@@ -88,3 +88,8 @@ Rawls provides the **dominant framework for liberal social-democracy and egalita
 - [[Clash and Weighing]]
 - [[Rawls' Theory of Justice]]
 - [[Rawls' Theory of Justice]]
+
+<!--nav-->
+---
+**Reading order (11/35):** ← Previous: [[Justice - Retributive and Restorative]] · [[Political Philosophy MOC|Section index]] · Next: [[Equality - Forms and Tensions]] →
+<!--/nav-->

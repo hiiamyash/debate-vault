@@ -207,3 +207,8 @@ Before starting rebuttal, ask:
 - [[Four-Step Refutation]]
 - [[Building Burdens and Win Conditions]]
 - [[Argument Structuring]]
+
+<!--nav-->
+---
+**Reading order (53/68):** ← Previous: [[Group and Ungroup Responses]] · [[Core Debate Skills MOC|Section index]] · Next: [[Rebuttal Tone and Concessions]] →
+<!--/nav-->

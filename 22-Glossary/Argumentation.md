@@ -71,3 +71,8 @@ In competitive debate, effective argumentation means:
 - [[Core Debate Skills MOC]]
 - [[Debate Lord Code]]
 - [[Formal Logic MOC]]
+
+<!--nav-->
+---
+**Reading order (4/39):** ← Previous: [[Master Glossary Cross-Reference]] · [[Glossary MOC|Section index]] · Next: [[Burden of Proof]] →
+<!--/nav-->

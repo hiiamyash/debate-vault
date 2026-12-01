@@ -50,3 +50,8 @@ A well-supported claim of unconscious bias backed by data (for example, results 
 - [[Gish Gallop]]
 - [[DARVO]]
 - [[Countering Gaslighting and DARVO]]
+
+<!--nav-->
+---
+**Reading order (65/65):** ← Previous: [[DARVO]] · [[Fallacies MOC|Section index]]
+<!--/nav-->

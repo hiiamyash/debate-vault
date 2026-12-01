@@ -51,3 +51,8 @@ Paul Slovic's work on psychic numbing and the research by Small, Loewenstein and
 - [[Refuting Appeals to Emotion]]
 - [[Persuasion vs Manipulation]]
 - [[Moral Foundations Theory]]
+
+<!--nav-->
+---
+**Reading order (30/44):** ← Previous: [[Scarcity Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Moral Licensing]] →
+<!--/nav-->

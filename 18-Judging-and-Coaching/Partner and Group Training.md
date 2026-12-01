@@ -65,3 +65,8 @@ Solo practice cannot replicate the pressure of a live opponent, the need to list
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[Solo Training Drills]]
 - [[Tournament Preparation and Performance]]
+
+<!--nav-->
+---
+**Reading order (18/25):** ← Previous: [[Deliberate Practice for Coaches]] · [[Judging and Coaching MOC|Section index]] · Next: [[Blind Debating and Side Switching]] →
+<!--/nav-->

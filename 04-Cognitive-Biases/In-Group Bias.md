@@ -72,3 +72,8 @@ Find **shared identity** or goals early, cite sources the audience trusts, and a
 - [[Authority Bias]] - Expert status creating in-group favoritism
 - [[Status Quo Bias]] - Preference for familiar group positions
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (24/44):** ← Previous: [[Fundamental Attribution Error]] · [[Cognitive Biases MOC|Section index]] · Next: [[Out-Group Homogeneity Bias]] →
+<!--/nav-->

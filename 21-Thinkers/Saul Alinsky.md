@@ -80,3 +80,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Saul Alinsky'
 - Industrial Areas Foundation history
 - Alinsky, Rules for Radicals (1971), 'Of Means and Ends' and tactics rules
+
+<!--nav-->
+---
+**Reading order (37/48):** ← Previous: [[Nelson Mandela]] · [[Thinkers MOC|Section index]] · Next: [[Amartya Sen]] →
+<!--/nav-->

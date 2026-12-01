@@ -64,3 +64,8 @@ Political speech tolerates exaggeration that would lose a formal round. Still, t
 > - [[Everyday Arguments and Relationships]]
 > - [[Investigative Journalism and Interviewing]]
 > - [[Legal Reasoning and IRAC]]
+
+<!--nav-->
+---
+**Reading order (15/44):** ← Previous: [[Handling Q&A Under Pressure]] · [[Real World Debate MOC|Section index]] · Next: [[Investigative Journalism and Interviewing]] →
+<!--/nav-->

@@ -82,3 +82,8 @@ created: 2026-11-28
 - [[Sealioning]]
 - [[Counter Poisoning the Well]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (63/65):** ← Previous: [[Sealioning]] · [[Fallacies MOC|Section index]] · Next: [[DARVO]] →
+<!--/nav-->

@@ -95,3 +95,8 @@ Debaters often frame policy questions through the difference principle: "Does th
 - [[Contractualism - Scanlon]] - Moral contractualism (what we owe to each other)
 - [[Libertarianism]] - Rawls's main opponent
 - [[Egalitarianism vs Sufficientarianism vs Prioritarianism]] - Competing distributive principles
+
+<!--nav-->
+---
+**Reading order (27/38):** ← Previous: [[Contractualism - Hobbes]] · [[Ethics MOC|Section index]] · Next: [[Contractualism - Scanlon]] →
+<!--/nav-->

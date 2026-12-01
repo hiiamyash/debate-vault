@@ -99,3 +99,8 @@ To evaluate legitimacy and authority claims fairly:
 - [[The State - Role, Limits, Federalism|The State: Role, Limits, Federalism]] - How legitimacy affects questions of state scope
 - [[Running Principled vs Consequentialist Arguments]] - How meta-political frameworks affect debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
+
+<!--nav-->
+---
+**Reading order (1/35):** [[Political Philosophy MOC|Section index]] · Next: [[The State - Role, Limits, Federalism]] →
+<!--/nav-->

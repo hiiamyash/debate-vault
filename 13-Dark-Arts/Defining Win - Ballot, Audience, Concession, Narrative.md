@@ -79,3 +79,8 @@ For five scenarios (school final, family dinner, workplace meeting, Twitter thre
 - Next: [[Tactic Ladder - Clean to Rule-Breaking]]
 - Case: [[Kennedy Nixon Presidential Debate 1960]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (6/80):** ← Previous: [[Eristic - Art of Winning Regardless of Truth]] · [[Dark Arts MOC|Section index]] · Next: [[Loaded Language - Euphemism and Dysphemism]] →
+<!--/nav-->

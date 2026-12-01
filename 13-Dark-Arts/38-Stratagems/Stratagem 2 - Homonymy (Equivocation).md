@@ -95,3 +95,8 @@ Homonymy exploits the gap between **denotation** (literal meaning) and **connota
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Equivocation]], [[Ambiguity]]
 - Tactic: [[Redefinition and Definitional Drift]]
+
+<!--nav-->
+---
+**Reading order (44/80):** ← Previous: [[Stratagem 1 - Extension (Exaggeration)]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 3 - Generalization Attack]] →
+<!--/nav-->

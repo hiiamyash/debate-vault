@@ -74,3 +74,8 @@ In cross-ex: **"How many statistical models did you test on this data before fin
 - [[Evidence and Statistics|Statistics MOC]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC|Core Debate Skills MOC: Evidence Analysis]]
+
+<!--nav-->
+---
+**Reading order (60/65):** ← Previous: [[Misleading Axes]] · [[Fallacies MOC|Section index]] · Next: [[Gish Gallop]] →
+<!--/nav-->

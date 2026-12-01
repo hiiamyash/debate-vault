@@ -60,3 +60,8 @@ This note is general information, not legal advice; laws change by country and o
 > - [[Everyday Arguments and Relationships]]
 > - [[Enforcers and Penalties]]
 > - [[Legal Reasoning and IRAC]]
+
+<!--nav-->
+---
+**Reading order (32/44):** ← Previous: [[Topicality]] · [[Real World Debate MOC|Section index]] · Next: [[Academic Thesis Defense and Conferences]] →
+<!--/nav-->

@@ -56,3 +56,8 @@ For five policies, write a counter-model in 60 seconds, then state in one senten
 - [[Parliamentary Strategy]]
 - [[Policy Debate Specifics]]
 - [[Counterfactual and Status Quo]]
+
+<!--nav-->
+---
+**Reading order (19/40):** ← Previous: [[Parallel Argument - By the Same Logic]] · [[Debate Tactics MOC|Section index]] · Next: [[Layered Even If]] →
+<!--/nav-->

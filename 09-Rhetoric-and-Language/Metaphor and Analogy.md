@@ -126,3 +126,8 @@ Strong analogies provide powerful argumentative support by transferring evidence
 - [[Ethos Pathos Logos]]
 - [[Stasis Theory]]
 - [[Definitions - Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (20/26):** ← Previous: [[Lakoff - Framing and Metaphor]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Narrative and Imagery]] →
+<!--/nav-->

@@ -59,3 +59,8 @@ Claim: 'A new study shows coffee prevents memory loss.' Source A is a press rele
 - [[Evidence and Statistics]]
 - [[Find the Best Counter-Evidence]]
 - [[Genetic Fallacy]]
+
+<!--nav-->
+---
+**Reading order (29/53):** ← Previous: [[Find the Best Counter-Evidence]] · [[Training and Drills MOC|Section index]] · Next: [[Four-Step Rebuttal]] →
+<!--/nav-->

@@ -62,3 +62,8 @@ Forms include:
 - Skill: [[Refutation and Rebuttal]]
 - Concept: [[Steelmanning]]
 - Counter: [[Countering Straw Man|Refuting Straw Man]]
+
+<!--nav-->
+---
+**Reading order (3/33):** ← Previous: [[When to Walk Away]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Red Herrings]] →
+<!--/nav-->

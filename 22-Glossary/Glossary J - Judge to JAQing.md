@@ -55,3 +55,8 @@ Key terms in this range, each with a short definition and a note on how it matte
 - [[Glossary A-Z]]
 - [[Glossary MOC]]
 - [[Glossary Master Index]]
+
+<!--nav-->
+---
+**Reading order (15/39):** ← Previous: [[Glossary I - Impact to Inoculation]] · [[Glossary MOC|Section index]] · Next: [[Glossary K - Kant to Knifing]] →
+<!--/nav-->

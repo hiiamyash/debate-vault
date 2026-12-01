@@ -59,3 +59,8 @@ Topic: school uniforms. A (against) states: 'Uniforms cost families money and su
 - [[Counter Steelmanning]]
 - [[Argue Both Sides Drill]]
 - [[Find the Best Counter-Evidence]]
+
+<!--nav-->
+---
+**Reading order (22/53):** ← Previous: [[Both-Sides Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Counterfactual Drill]] →
+<!--/nav-->

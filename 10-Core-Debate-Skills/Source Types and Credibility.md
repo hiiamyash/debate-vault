@@ -114,3 +114,8 @@ created: 2026-11-28
 - [[Fair vs Unfair Definitions]] (for defining "credible source" in-round)
 - [[Attacking Evidence]] (10-Core-Debate-Skills/Attacking Evidence.md)
 - [[Source Credibility and Likeability]] (15-Persuasion-Psychology/Source Credibility and Likeability.md)
+
+<!--nav-->
+---
+**Reading order (16/68):** ← Previous: [[Search Skills and Databases]] · [[Core Debate Skills MOC|Section index]] · Next: [[AI Tools in Research]] →
+<!--/nav-->

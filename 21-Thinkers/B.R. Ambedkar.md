@@ -82,3 +82,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'B.R. Ambedkar'
 - Constituent Assembly Debates, 25 November 1949 (Lok Sabha Secretariat)
 - Ambedkar, Annihilation of Caste (1936)
+
+<!--nav-->
+---
+**Reading order (35/48):** ← Previous: [[Mahatma Gandhi]] · [[Thinkers MOC|Section index]] · Next: [[Nelson Mandela]] →
+<!--/nav-->

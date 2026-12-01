@@ -75,3 +75,8 @@ In a traditional round, the judge picks the stronger framework, then asks which 
 - [[Immanuel Kant]]
 - [[John Rawls]]
 - [[Lincoln-Douglas Debates 1858]]
+
+<!--nav-->
+---
+**Reading order (20/32):** ← Previous: [[Lincoln Douglas Debate]] · [[Debate Formats MOC|Section index]] · Next: [[Public Forum Debate]] →
+<!--/nav-->

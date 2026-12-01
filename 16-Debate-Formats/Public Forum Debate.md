@@ -72,3 +72,8 @@ Judges award the win (and in many circuits speaker points) according to who made
 - [[Impromptu and Extemporaneous Speaking|Impromptu Speaking]]
 - [[Online and Hybrid Debates|Online Hybrid Formats]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (21/32):** ← Previous: [[LD Framework Construction]] · [[Debate Formats MOC|Section index]] · Next: [[Public Forum Evidence Standards]] →
+<!--/nav-->

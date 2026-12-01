@@ -77,3 +77,8 @@ created: 2026-11-28
 - [[Power and Bias in Circuits]]
 - [[Fallacies MOC]]
 - [[Countering Emotional Manipulation]]
+
+<!--nav-->
+---
+**Reading order (22/65):** ← Previous: [[Appeal to Pity]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Consequences]] →
+<!--/nav-->

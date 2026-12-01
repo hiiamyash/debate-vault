@@ -107,3 +107,8 @@ Psychological research (Duckworth, 2016; Southwick & Charney, 2018) shows that r
 - [[Debate Lord Code]]
 - [[Persuasion Psychology MOC]]
 - [[Training for Peak Performance]]
+
+<!--nav-->
+---
+**Reading order (29/29):** ← Previous: [[Training for Peak Performance]] · [[Persuasion Psychology MOC|Section index]]
+<!--/nav-->

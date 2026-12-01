@@ -63,3 +63,8 @@ created: 2026-11-29
 - [[Straw Man]]
 - [[Red Herring]]
 - [[Debate Terms Master Index]]
+
+<!--nav-->
+---
+**Reading order (33/39):** ← Previous: [[Debate Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Philosophy Terms Master Index]] →
+<!--/nav-->

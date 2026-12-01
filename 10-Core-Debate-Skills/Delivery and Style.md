@@ -75,3 +75,8 @@ Delivery builds **ethos** (your credibility) and affects how **pathos** (emotion
 - [[Refutation and Rebuttal]]
 - [[Constructing a Case]]
 - [[World Schools Debating Championships]]
+
+<!--nav-->
+---
+**Reading order (67/68):** ← Previous: [[CX POIs and Questioning]] · [[Core Debate Skills MOC|Section index]] · Next: [[Delivery and Performance]] →
+<!--/nav-->

@@ -78,3 +78,8 @@ created: 2026-11-28
 - [[False Dilemma]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (25/65):** ← Previous: [[Begging the Question]] · [[Fallacies MOC|Section index]] · Next: [[Loaded Question]] →
+<!--/nav-->

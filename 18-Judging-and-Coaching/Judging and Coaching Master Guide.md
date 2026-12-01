@@ -69,3 +69,8 @@ created: 2026-11-28
 > - [[Everyday Arguments and Relationships]]
 > - [[Running Tournaments and Tabulation]]
 > - [[Equity Policies and Safe Spaces]]
+
+<!--nav-->
+---
+**Reading order (12/25):** ← Previous: [[Adjudication Core and Judge Recruitment]] · [[Judging and Coaching MOC|Section index]] · Next: [[Coaching and Training Others]] →
+<!--/nav-->

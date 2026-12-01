@@ -163,3 +163,8 @@ Existing institutions  New institutions (or absence)
 - [[Counterfactual and Status Quo]]
 - [[Evidence Ethics]]
 - [[Motion Types and Classification]]
+
+<!--nav-->
+---
+**Reading order (37/68):** ← Previous: [[The Model and Mechanism]] · [[Core Debate Skills MOC|Section index]] · Next: [[Fiat]] →
+<!--/nav-->

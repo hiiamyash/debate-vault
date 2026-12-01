@@ -58,3 +58,8 @@ Use pre-mortems ([[Debiasing - Pre-Mortems]]), set exit criteria in advance, and
 - [[Framing Effects|Framing Effect]]
 - [[Cognitive Biases MOC]]
 - [[Constructing a Case]]
+
+<!--nav-->
+---
+**Reading order (13/44):** ← Previous: [[Choice Supportive Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Status Quo Bias]] →
+<!--/nav-->

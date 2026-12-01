@@ -129,3 +129,8 @@ To prevent delivery from introducing or relying on biased reasoning:
 - [[Framing and Language]] - How vocal delivery interacts with framing choices
 - [[Flowing and Line-by-Line]] - How delivery affects what gets flowed and how
 - [[Evidence Cards and Tagging]] - How vocal delivery affects evidence comprehension
+
+<!--nav-->
+---
+**Reading order (68/68):** ← Previous: [[Delivery and Style]] · [[Core Debate Skills MOC|Section index]]
+<!--/nav-->

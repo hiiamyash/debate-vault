@@ -97,3 +97,8 @@ created: 2026-11-29
 - [[Fallacies MOC|Logical Fallacies]]
 - [[Master Glossary Cross-Reference]]
 - [[Rhetorical Terms Master Index]]
+
+<!--nav-->
+---
+**Reading order (38/39):** ← Previous: [[Format Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Bias and Fallacy Quick Reference]] →
+<!--/nav-->

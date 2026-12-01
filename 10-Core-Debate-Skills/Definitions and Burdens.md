@@ -80,3 +80,8 @@ Poor definitions lead to "squirrel" debates where teams argue about different to
 - [[Refutation and Rebuttal]]
 - [[Burden of Proof]]
 - [[Definitions and Burdens]]
+
+<!--nav-->
+---
+**Reading order (7/68):** ← Previous: [[Definitions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Fair vs Unfair Definitions]] →
+<!--/nav-->

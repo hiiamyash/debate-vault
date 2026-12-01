@@ -138,3 +138,8 @@ When you read about, say, the latest IMF debt restructuring in Zambia:
 - [[Prep Time Strategy]]
 - [[Spaced Repetition for Frameworks]]
 - [[Audience Adaptation by Setting|Audience Adaptation]] (15-Persuasion-Psychology)
+
+<!--nav-->
+---
+**Reading order (23/68):** ← Previous: [[Building a Personal Knowledge Base]] · [[Core Debate Skills MOC|Section index]] · Next: [[Case Files for Common Topics]] →
+<!--/nav-->

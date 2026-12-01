@@ -138,3 +138,8 @@ Care ethics provides a powerful counter-narrative to traditional frameworks and 
 - [[Social Contract Tradition]]
 - [[Feminism - Waves and Branches]]
 - Ubuntu - Buddhist Hindu Islamic Indigenous Ethics
+
+<!--nav-->
+---
+**Reading order (24/38):** ← Previous: [[MacIntyre and Narrative Virtue]] · [[Ethics MOC|Section index]] · Next: [[Social Contract Tradition]] →
+<!--/nav-->

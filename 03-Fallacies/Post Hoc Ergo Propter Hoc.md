@@ -72,3 +72,8 @@ created: 2026-11-28
 - [[Texas Sharpshooter]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (43/65):** ← Previous: [[False Cause]] · [[Fallacies MOC|Section index]] · Next: [[Cum Hoc Ergo Propter Hoc]] →
+<!--/nav-->

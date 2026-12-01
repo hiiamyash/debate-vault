@@ -159,3 +159,8 @@ V.  WEIGHING (Why the quo/counter-model wins)
 - [[Refutation and Rebuttal]]
 - [[Fair vs Unfair Definitions]]
 - [[Standards and Value Frameworks]]
+
+<!--nav-->
+---
+**Reading order (12/68):** ← Previous: [[Ambiguity]] · [[Core Debate Skills MOC|Section index]] · Next: [[Research and Preparation]] →
+<!--/nav-->

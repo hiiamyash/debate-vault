@@ -66,3 +66,8 @@ Before any real-world argument ask: What do I want? Who is listening? What is my
 > - [[Everyday Arguments and Relationships]]
 > - [[Persuasion at Scale]]
 > - [[When Not to Debate]]
+
+<!--nav-->
+---
+**Reading order (44/44):** ← Previous: [[Muhammad Ali Oxford Speech Debate Motions]] · [[Real World Debate MOC|Section index]]
+<!--/nav-->

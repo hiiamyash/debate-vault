@@ -80,3 +80,8 @@ created: 2026-11-28
 - [[Anchoring Bias]]
 - [[Slippery Slope]]
 - [[Sunk Cost Fallacy]]
+
+<!--nav-->
+---
+**Reading order (5/65):** ← Previous: [[False Dichotomy]] · [[Fallacies MOC|Section index]] · Next: [[Ad Hominem Circumstantial]] →
+<!--/nav-->

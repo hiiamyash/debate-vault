@@ -67,3 +67,8 @@ Your entire preparation is determined by the motion type. Policy motions require
 - [[Value Debate Specifics]]
 - [[British Parliamentary]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (1/68):** [[Core Debate Skills MOC|Section index]] · Next: [[Motion Types and Classification]] →
+<!--/nav-->

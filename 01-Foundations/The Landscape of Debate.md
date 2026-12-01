@@ -66,3 +66,8 @@ A debater who understands the wider landscape is never blindsided by foreign con
 - [[Anatomy of an Argument]]
 - [[Understanding Motions]]
 - [[Research and Preparation]]
+
+<!--nav-->
+---
+**Reading order (2/23):** ← Previous: [[What Is Debate]] · [[Foundations MOC|Section index]] · Next: [[Types of Debate]] →
+<!--/nav-->

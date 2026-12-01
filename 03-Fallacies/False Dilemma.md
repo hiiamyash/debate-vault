@@ -77,3 +77,8 @@ created: 2026-11-28
 - [[False Dilemma]]
 - [[Frame Control]]
 - [[Advanced Refutation]]
+
+<!--nav-->
+---
+**Reading order (3/65):** ← Previous: [[Ad Hominem Abusive]] · [[Fallacies MOC|Section index]] · Next: [[False Dichotomy]] →
+<!--/nav-->

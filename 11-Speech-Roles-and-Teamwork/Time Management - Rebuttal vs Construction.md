@@ -159,3 +159,8 @@ The final speeches (summary, final focus, reply) require careful time management
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (3/21):** ← Previous: [[Setting the Frame Early]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Extensions and Rebuttals]] →
+<!--/nav-->

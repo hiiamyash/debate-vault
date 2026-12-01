@@ -73,3 +73,8 @@ This technique draws from **Moral Foundations Theory** (Haidt, 2012) and **Value
 - [[Moral Foundations Theory]]
 - [[Cialdini Principles - Liking, Scarcity, and Unity]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (20/29):** ← Previous: [[Moral Foundations Theory]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Deep Canvassing and Street Epistemology]] →
+<!--/nav-->

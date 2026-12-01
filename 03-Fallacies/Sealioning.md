@@ -84,3 +84,8 @@ created: 2026-11-28
 - [[Single Cause]]
 - [[Guilt by Association]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (62/65):** ← Previous: [[Gish Gallop]] · [[Fallacies MOC|Section index]] · Next: [[Concern Trolling]] →
+<!--/nav-->

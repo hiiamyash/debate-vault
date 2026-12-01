@@ -133,3 +133,8 @@ To prevent argumentation and structure from introducing or relying on biased rea
 - [[Flowing and Line-by-Line]] - How flowed arguments inform structural decisions
 - [[Debate Application - Designing Bias-Resistant Arguments|Debate Application: Designing Bias-Resistant Arguments]] - Countering argument manipulation
 - [[Evidence Cards and Tagging]] - How evidence tracking supports argument structure
+
+<!--nav-->
+---
+**Reading order (26/68):** ← Previous: [[Prep Time Strategy]] · [[Core Debate Skills MOC|Section index]] · Next: [[Argument Construction]] →
+<!--/nav-->

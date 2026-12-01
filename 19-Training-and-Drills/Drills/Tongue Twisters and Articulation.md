@@ -64,3 +64,8 @@ To improve articulation, clarity of speech, and vocal presence by systematically
 - [[Public Speaking|Public Speaking Basics]]
 - [[Emotional Regulation]]
 - [[Authority Without Arrogance|Presence]]
+
+<!--nav-->
+---
+**Reading order (52/53):** ← Previous: [[Gesture Isolation]] · [[Training and Drills MOC|Section index]] · Next: [[Record and Review]] →
+<!--/nav-->

@@ -87,3 +87,8 @@ When you encounter an expert claim, ask:
 - [[Source Types and Credibility|Source Credibility]] - General principles of establishing authority
 - [[Investigative Journalism and Interviewing]] - Researching expert credentials
 - [[Evidence and Statistics|Evidence Standards]] - Evaluating different types of evidence
+
+<!--nav-->
+---
+**Reading order (27/44):** ← Previous: [[When Not to Debate]] · [[Real World Debate MOC|Section index]] · Next: [[Appeal to Expertise]] →
+<!--/nav-->

@@ -63,3 +63,8 @@ Penalties protect fairness. Debaters who test the rules ([[Countering Rule-Lawye
 > - [[Everyday Arguments and Relationships]]
 > - [[Legal Exposure in Real-World Debates]]
 > - [[Power and Bias in Circuits]]
+
+<!--nav-->
+---
+**Reading order (41/44):** ← Previous: [[Power and Bias in Circuits]] · [[Real World Debate MOC|Section index]] · Next: [[European Debating Federation]] →
+<!--/nav-->

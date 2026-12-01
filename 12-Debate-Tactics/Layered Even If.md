@@ -56,3 +56,8 @@ Numbered "Even if" constructions in later speeches. Phrases: "First... Second...
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
 - [[Whip and Reply]]
+
+<!--nav-->
+---
+**Reading order (20/40):** ← Previous: [[Counter-Model and Counter-Proposal]] · [[Debate Tactics MOC|Section index]] · Next: [[Kill Shot Technique]] →
+<!--/nav-->

@@ -187,3 +187,8 @@ A common debate dynamic:
 - [[Dilemmas and False Dilemmas]]
 - [[Translating Natural Language to Logical Form|Translation of Natural Language to Logical Form]]
 - [[Burden of Proof and Negative Claims]]
+
+<!--nav-->
+---
+**Reading order (16/28):** ← Previous: [[Quantifiers and Predicate Logic Basics]] · [[Formal Logic MOC|Section index]] · Next: [[Existential Instantiation and Generalization]] →
+<!--/nav-->

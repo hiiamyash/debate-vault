@@ -96,3 +96,8 @@ This theme encompasses motions about athletic competition, doping policies, comm
 - [[Economics Motions]]
 - [[Technology AI Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (16/17):** ← Previous: [[Motions - Art and Culture]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Regret, Narrative, Actor]] →
+<!--/nav-->

@@ -110,3 +110,8 @@ This framework helps debaters categorize arguments based on their epistemic weig
 - [[Bayesian Reasoning]]
 - Problem of Induction
 - [[Epistemology MOC]]
+
+<!--nav-->
+---
+**Reading order (7/22):** ← Previous: [[Rationalism]] · [[Epistemology MOC|Section index]] · Next: [[Constructivism]] →
+<!--/nav-->

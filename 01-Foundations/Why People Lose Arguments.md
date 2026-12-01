@@ -96,3 +96,8 @@ Losing arguments often starts before the first speaker even rises. When people *
 - [[Principle of Charity]] — interpreting opponents charitably
 - Rebuttal and Rebuttal Tone — responding effectively without aggression
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (12/23):** ← Previous: [[Emotional Regulation]] · [[Foundations MOC|Section index]] · Next: [[Adversarial vs Cooperative Argumentation]] →
+<!--/nav-->

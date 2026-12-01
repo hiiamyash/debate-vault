@@ -123,3 +123,8 @@ Syllogistic reasoning underpins **case construction** and **impact calculus**. A
 - [[Modus Tollens]]
 - [[Disjunctive Syllogism]]
 - [[Validity vs Soundness]]
+
+<!--nav-->
+---
+**Reading order (13/28):** ← Previous: [[Biconditional Introduction and Elimination]] · [[Formal Logic MOC|Section index]] · Next: [[Categorical Syllogisms]] →
+<!--/nav-->

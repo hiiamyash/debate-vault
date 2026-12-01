@@ -118,3 +118,8 @@ To evaluate negative utilitarianism claims fairly:
 - [[Bentham and Mill]] - Classical utilitarians who focused on happiness maximization; negative utilitarianism was developed partly in reaction
 - Karl Popper - A key early proponent of negative utilitarianism
 - [[Moral Uncertainty]] - How to act when uncertain between negative utilitarianism and other theories
+
+<!--nav-->
+---
+**Reading order (8/38):** ← Previous: [[Preference Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Aggregation Problems]] →
+<!--/nav-->

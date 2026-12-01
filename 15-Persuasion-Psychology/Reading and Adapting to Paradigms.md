@@ -51,3 +51,8 @@ A debater who reads and adapts to a judge's paradigm effectively speaks the judg
 - [[Reading and Adapting to Paradigms]]
 - [[Cultural Adaptation]]
 - [[Persuasion Psychology Master Framework]]
+
+<!--nav-->
+---
+**Reading order (16/29):** ← Previous: [[Judge Types - Lay, Parent, and Flow]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Adjusting Register and Evidence Density]] →
+<!--/nav-->

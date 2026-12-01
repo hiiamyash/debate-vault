@@ -68,3 +68,8 @@ Judges rank teams on the whole round, not on individual speakers. Strong teams s
 - [[WUDC Grand Finals]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (4/32):** ← Previous: [[Format Comparison]] · [[Debate Formats MOC|Section index]] · Next: [[BP Opening Half Strategy]] →
+<!--/nav-->

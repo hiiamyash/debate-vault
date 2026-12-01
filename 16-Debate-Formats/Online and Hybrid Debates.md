@@ -72,3 +72,8 @@ Online debate lowers travel costs and lets teams from different countries meet, 
 - [[Speaking Fundamentals for Complete Beginners]]
 - [[Understanding Judges]]
 - [[Delivery and Performance]]
+
+<!--nav-->
+---
+**Reading order (26/32):** ← Previous: [[Political and Televised Debates]] · [[Debate Formats MOC|Section index]] · Next: [[Impromptu and Extemporaneous Speaking]] →
+<!--/nav-->

@@ -96,3 +96,8 @@ Liberalism supplies the **default framework for human-rights and free-speech deb
 - [[Rawls' Theory of Justice]]
 - [[Mill]]
 - [[Popper]]
+
+<!--nav-->
+---
+**Reading order (14/35):** ← Previous: [[Egalitarianism vs Sufficientarianism vs Prioritarianism]] · [[Political Philosophy MOC|Section index]] · Next: [[Classical Liberalism]] →
+<!--/nav-->

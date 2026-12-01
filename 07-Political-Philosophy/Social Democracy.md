@@ -158,3 +158,8 @@ Social democracy advocates for a "mixed economy" where:
 - Welfare State - The institutional mechanism
 - Utilitarianism - The consequentialist underpinning
 - [[Democracy - Forms and Failures]] - The political context
+
+<!--nav-->
+---
+**Reading order (20/35):** ← Previous: [[Socialism]] · [[Political Philosophy MOC|Section index]] · Next: [[Communism]] →
+<!--/nav-->

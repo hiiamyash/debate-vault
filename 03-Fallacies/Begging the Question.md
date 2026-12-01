@@ -82,3 +82,8 @@ Or more simply:
 - [[Definitions and Burdens]]
 - Circular Reasoning
 - [[Definitions and Burdens]]
+
+<!--nav-->
+---
+**Reading order (24/65):** ← Previous: [[Appeal to Consequences]] · [[Fallacies MOC|Section index]] · Next: [[Complex Question]] →
+<!--/nav-->

@@ -102,3 +102,8 @@ Evasion is data. A direct question has a short honest answer; a long or off-topi
 - Similar: [[Stratagem 27 - Exploit Their Anger|Stratagem 27: Exploit Their Anger]], [[Stratagem 29 - Diversion - Change Subject Smoothly|Stratagem 29: Diversion]]
 - Skill: [[CX POIs and Questioning]], [[Advanced Questioning]]
 - Fallacy: [[Loaded Question]]
+
+<!--nav-->
+---
+**Reading order (76/80):** ← Previous: [[Stratagem 33 - True in Theory, False in Practice]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 35 - Appeal to InterestWill Not Intellect]] →
+<!--/nav-->

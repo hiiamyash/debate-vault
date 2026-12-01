@@ -61,3 +61,8 @@ Translate to impact: money, time, reputation, legal duty. Avoid jargon ([[Persua
 > - [[Everyday Arguments and Relationships]]
 > - [[Academic Thesis Defense and Conferences]]
 > - [[Political Communication]]
+
+<!--nav-->
+---
+**Reading order (36/44):** ← Previous: [[Historical Precedents]] · [[Real World Debate MOC|Section index]] · Next: [[Repeated vs One-Shot Games]] →
+<!--/nav-->

@@ -81,3 +81,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Adam Smith'
 - Britannica, 'Adam Smith'
 - Wealth of Nations I.2, I.10, IV.2 (Glasgow Edition / Project Gutenberg)
+
+<!--nav-->
+---
+**Reading order (11/48):** ← Previous: [[Jean-Jacques Rousseau]] · [[Thinkers MOC|Section index]] · Next: [[Edmund Burke]] →
+<!--/nav-->

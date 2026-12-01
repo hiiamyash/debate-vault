@@ -64,3 +64,8 @@ Opening Government argues a sugar tax reduces obesity (health). Opening Oppositi
 - [[British Parliamentary]]
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
+
+<!--nav-->
+---
+**Reading order (39/53):** ← Previous: [[Meta-Weighing Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Kill-Shot Writing]] →
+<!--/nav-->

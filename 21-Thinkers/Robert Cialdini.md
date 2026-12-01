@@ -122,3 +122,8 @@ Fact-checked 2026-11-28 against:
 - Wikipedia/ASU profile of Robert Cialdini and publisher pages for Pre-Suasion (Simon & Schuster, 2016)
 - Cialdini, Influence (Harper Business, 1984; 2021 edition)
 - Annual Review of Psychology 55 (2004), Cialdini & Goldstein
+
+<!--nav-->
+---
+**Reading order (46/48):** ← Previous: [[Amos Tversky]] · [[Thinkers MOC|Section index]] · Next: [[Philip Tetlock]] →
+<!--/nav-->

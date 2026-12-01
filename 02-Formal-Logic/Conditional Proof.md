@@ -200,3 +200,8 @@ Conditional proof can be used to shift the burden of proof:
 - [[Proof by Cases]]
 - [[Reductio ad Absurdum]]
 - [[Dilemmas and False Dilemmas]]
+
+<!--nav-->
+---
+**Reading order (19/28):** ← Previous: [[Proof by Cases]] · [[Formal Logic MOC|Section index]] · Next: [[Reductio ad Absurdum]] →
+<!--/nav-->

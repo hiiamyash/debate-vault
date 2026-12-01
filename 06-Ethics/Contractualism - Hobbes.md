@@ -79,3 +79,8 @@ In **ethics debates**, Hobbes challenges natural law and divine command theories
 - [[Social Contract Tradition]] - Overview of the tradition
 - [[The State - Role, Limits, Federalism]] - Hobbes on state authority
 - [[Thomas Hobbes|Hobbes]] - Thinker profile
+
+<!--nav-->
+---
+**Reading order (26/38):** ← Previous: [[Social Contract Tradition]] · [[Ethics MOC|Section index]] · Next: [[Contractualism - Rawls]] →
+<!--/nav-->

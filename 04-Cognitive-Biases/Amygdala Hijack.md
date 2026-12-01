@@ -56,3 +56,8 @@ The judge usually watches how you handle a provocation. A steady reply earns cre
 - [[Appeal to Fear]]
 - [[Resilience After a Bad Round]]
 - [[Mindfulness and Pre-Round Routines]]
+
+<!--nav-->
+---
+**Reading order (34/44):** ← Previous: [[Backfire Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Hot-Cold Empathy Gap]] →
+<!--/nav-->

@@ -71,3 +71,8 @@ The Wager provides a powerful template for arguing that *action should be guided
 - [[Existential Risk]]
 - [[Risk Management - High vs Low Variance]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (32/63):** ← Previous: [[Problem of Evil]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Secularism]] →
+<!--/nav-->

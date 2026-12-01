@@ -122,3 +122,8 @@ To evaluate Singer's utilitarianism claims fairly:
 - [[Negative Utilitarianism]] - A variant focusing on suffering reduction; Singer engages with this view
 - [[Longtermism|Effective Altruism]] - The movement Singer co-founded that applies his utilitarianism programmatically
 - [[Moral Uncertainty]] - How to act when uncertain between Singer's view and other moral theories
+
+<!--nav-->
+---
+**Reading order (10/38):** ← Previous: [[Aggregation Problems]] · [[Ethics MOC|Section index]] · Next: [[Longtermism]] →
+<!--/nav-->

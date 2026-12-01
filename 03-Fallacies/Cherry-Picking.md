@@ -101,3 +101,8 @@ Cherry-picking works because:
 - [[Source Types and Credibility]]
 - [[Debate Application - Language as Strategic Tool]]
 - [[Cialdini Principles - Social Proof and Authority]]
+
+<!--nav-->
+---
+**Reading order (50/65):** ← Previous: [[Hasty Generalization]] · [[Fallacies MOC|Section index]] · Next: [[Suppressed Evidence]] →
+<!--/nav-->

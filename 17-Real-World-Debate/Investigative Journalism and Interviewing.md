@@ -62,3 +62,8 @@ Hostile interviewing teaches you to ask short questions, one at a time, and to l
 > - [[Everyday Arguments and Relationships]]
 > - [[Political Communication]]
 > - [[Legal Reasoning and IRAC]]
+
+<!--nav-->
+---
+**Reading order (16/44):** ← Previous: [[Political Communication]] · [[Real World Debate MOC|Section index]] · Next: [[Law Politics Journalism]] →
+<!--/nav-->

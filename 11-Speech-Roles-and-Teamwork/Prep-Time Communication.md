@@ -139,3 +139,8 @@ Before prep ends, the team runs a 60-second alignment check:
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (18/21):** ← Previous: [[Case Split and Team Preparation]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Team-Line Consistency]] →
+<!--/nav-->

@@ -130,3 +130,8 @@ Daoism offers tools for strategic patience, underdog advantage, and reframing co
 - [[Utilitarianism]]
 - [[Existentialism]]
 - [[Communitarianism]]
+
+<!--nav-->
+---
+**Reading order (54/63):** ← Previous: [[Confucianism as Framework]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Critical Theory]] →
+<!--/nav-->

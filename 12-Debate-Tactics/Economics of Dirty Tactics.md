@@ -87,3 +87,8 @@ The Debate Lord **does not need dirty tactics** because:
 - Tactic: [[Psychological Warfare]]
 - Chapter: [[Judge Adaptation]]
 - Appendix: [[Debate Tactics MOC]]
+
+<!--nav-->
+---
+**Reading order (40/40):** ← Previous: [[Value Debate Specifics]] · [[Debate Tactics MOC|Section index]]
+<!--/nav-->

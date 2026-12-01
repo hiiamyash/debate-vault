@@ -65,3 +65,8 @@ Ideas win when the right people have been consulted and have a stake. Credit oth
 > - [[Everyday Arguments and Relationships]]
 > - [[Persuasive Business Writing]]
 > - [[Arguing Up, Across, and Down]]
+
+<!--nav-->
+---
+**Reading order (4/44):** ← Previous: [[Debate at Work]] · [[Real World Debate MOC|Section index]] · Next: [[Persuasive Business Writing]] →
+<!--/nav-->

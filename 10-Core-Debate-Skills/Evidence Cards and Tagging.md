@@ -173,3 +173,8 @@ META: topic=climate; arg=carbon-tax-effectiveness; tier=1; year=2023; method=met
 - [[Evidence and Statistics]]
 - [[Attacking Evidence]]
 - [[Evidence Ethics]]
+
+<!--nav-->
+---
+**Reading order (19/68):** ← Previous: [[Evidence and Statistics]] · [[Core Debate Skills MOC|Section index]] · Next: [[Evidence Ethics]] →
+<!--/nav-->

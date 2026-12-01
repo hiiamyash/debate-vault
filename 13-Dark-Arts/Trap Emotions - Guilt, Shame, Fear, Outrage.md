@@ -79,3 +79,8 @@ Take a motion. Write a 60-second emotional lead using guilt, then rewrite the sa
 - Related: [[Appeal to Pity]]
 - Related: [[Strategic Anger and Strategic Calm]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (24/80):** ← Previous: [[Exploiting Ego - Flattery, Baiting, Provoking]] · [[Dark Arts MOC|Section index]] · Next: [[Tilt Engineering - Disrupting Focus and Tempo]] →
+<!--/nav-->

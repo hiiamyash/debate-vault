@@ -60,3 +60,8 @@ In a close relationship you meet the other person again tomorrow. This is a repe
 > - [[Everyday Arguments]]
 > - [[Double-Crux Technique]]
 > - [[Workplace Meetings and Pitches]]
+
+<!--nav-->
+---
+**Reading order (2/44):** ← Previous: [[Everyday Arguments]] · [[Real World Debate MOC|Section index]] · Next: [[Debate at Work]] →
+<!--/nav-->

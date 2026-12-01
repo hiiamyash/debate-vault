@@ -94,3 +94,8 @@ Schopenhauer's observation is psychological. Most people hold opinions less beca
 - Similar: [[Stratagem 30 - Appeal to Authority Over Reason|Stratagem 30: Appeal to Authority]], [[Stratagem 28 - Address Audience Not Opponent|Stratagem 28: Address Audience]]
 - Fallacy: [[Appeal to Motive]], [[Appeal to Force]]
 - Bias: [[Loss Aversion]], [[Motivated Reasoning]]
+
+<!--nav-->
+---
+**Reading order (77/80):** ← Previous: [[Stratagem 34 - Press Point When They Dodge]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 36 - Bewilder with BombastJargon]] →
+<!--/nav-->

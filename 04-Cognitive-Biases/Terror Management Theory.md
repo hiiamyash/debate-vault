@@ -52,3 +52,8 @@ Uncertainty-identity theory, system justification and the **meaning maintenance 
 - [[Moral Foundations Theory]]
 - [[In-Group Bias]]
 - [[Persuading Hostile Crowds]]
+
+<!--nav-->
+---
+**Reading order (36/44):** ← Previous: [[Hot-Cold Empathy Gap]] · [[Cognitive Biases MOC|Section index]] · Next: [[Biases Affecting You the Debater]] →
+<!--/nav-->

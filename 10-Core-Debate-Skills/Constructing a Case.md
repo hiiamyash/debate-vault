@@ -72,3 +72,8 @@ A well-constructed case is easy to follow, difficult to dismantle, and strategic
 - [[British Parliamentary]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (30/68):** ← Previous: [[Choosing Arguments]] · [[Core Debate Skills MOC|Section index]] · Next: [[Case Architecture]] →
+<!--/nav-->

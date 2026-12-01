@@ -95,3 +95,8 @@ A Request for Decision (RFD) should contain:
 - [[Confirmation Bias]]
 - [[Confirmation Bias]]
 - [[Running Tournaments and Tabulation|Running Tournaments]]
+
+<!--nav-->
+---
+**Reading order (1/25):** [[Judging and Coaching MOC|Section index]] · Next: [[Understanding Judges]] →
+<!--/nav-->

@@ -14,6 +14,50 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Formal Logic: 28 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Building blocks
+1. [[Propositions and Truth Values]]
+2. [[Validity vs Soundness]]
+3. [[Truth Tables and Logical Equivalences]]
+4. [[Translating Natural Language to Logical Form]]
+
+### Core inference rules
+5. [[Modus Ponens]]
+6. [[Modus Tollens]]
+7. [[Hypothetical Syllogism]]
+8. [[Disjunctive Syllogism]]
+9. [[Conjunction and Simplification]]
+10. [[Addition and Disjunctive Addition]]
+11. [[Constructive Dilemma]]
+12. [[Biconditional Introduction and Elimination]]
+
+### Syllogisms and quantifiers
+13. [[Syllogism]]
+14. [[Categorical Syllogisms]]
+15. [[Quantifiers and Predicate Logic Basics]]
+16. [[Universal Instantiation and Generalization]]
+17. [[Existential Instantiation and Generalization]]
+
+### Proof methods
+18. [[Proof by Cases]]
+19. [[Conditional Proof]]
+20. [[Reductio ad Absurdum]]
+
+### Errors and use in debate
+21. [[Converse and Inverse Errors]]
+22. [[Dilemmas and False Dilemmas]]
+23. [[Burden of Proof and Negative Claims]]
+24. [[Logic for Everyday Arguments]]
+25. [[Spotting Invalid Structure in Speeches]]
+
+### Advanced
+26. [[Modal Logic Basics]]
+27. [[Paradoxes - Liar and Sorites]]
+28. [[Paradoxes - Russell and Newcomb]]
+
 ## All notes (28)
 
 - [[Addition and Disjunctive Addition]] — Addition (also called *disjunctive addition*) is a valid inference rule that introduces a disjunct into a proposition: if $P$...

@@ -112,3 +112,8 @@ The Principle of Alternate Possibilities (PAP): *A person is morally responsible
 - [[Kantian Deontology]]
 - Consequentialism vs Deontology
 - Hard Determinism vs Soft Determinism
+
+<!--nav-->
+---
+**Reading order (25/63):** ← Previous: [[Free Will and Determinism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Moral Responsibility]] →
+<!--/nav-->

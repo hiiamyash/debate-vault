@@ -70,3 +70,8 @@ Write a 90-second speech for a motion in which one 6-word claim appears three ti
 - Related: [[Social Media Debate Dynamics]]
 - Related: [[Backfire Effect]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (22/80):** ← Previous: [[Source Laundering]] · [[Dark Arts MOC|Section index]] · Next: [[Exploiting Ego - Flattery, Baiting, Provoking]] →
+<!--/nav-->

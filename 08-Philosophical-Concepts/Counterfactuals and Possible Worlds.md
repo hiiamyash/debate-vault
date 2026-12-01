@@ -85,3 +85,8 @@ Practical uses:
 - [[Validity vs Soundness]] — a counterfactual argument can be formally valid yet rest on contestable similarity judgments
 - [[Free Will and Determinism]] — "could have done otherwise" is a counterfactual claim at the centre of the free will debate
 - [[Bayesian Reasoning]] — updating beliefs about hypothetical worlds quantitatively
+
+<!--nav-->
+---
+**Reading order (7/63):** ← Previous: [[Causation]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Probabilistic Reasoning]] →
+<!--/nav-->

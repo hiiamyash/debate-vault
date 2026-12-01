@@ -78,3 +78,8 @@ This distinction appears in debates about scientific consensus, policy based on 
 - [[Consciousness and the Hard Problem]]
 - [[Causation]]
 - Problem of Induction
+
+<!--nav-->
+---
+**Reading order (13/63):** ← Previous: [[Scientific Method]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Reductionism and Emergence]] →
+<!--/nav-->

@@ -103,3 +103,8 @@ A debater who demonstrates intellectual humility often wins the **sympathy point
 - [[Adversarial vs Cooperative Argumentation]] — why adversarial testing produces better ideas
 - [[Steelmanning|Steelmanning vs Strawmanning]] — defending the strongest case
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (7/23):** ← Previous: [[Growth Mindset and Deliberate Practice]] · [[Foundations MOC|Section index]] · Next: [[Separating Identity from Ideas]] →
+<!--/nav-->

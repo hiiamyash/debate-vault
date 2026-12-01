@@ -66,3 +66,8 @@ A bad definition can make your prepared case irrelevant. Knowing how to challeng
 - [[Framing and Language]]
 - [[Definitions and Burdens]]
 - [[Types of Response]]
+
+<!--nav-->
+---
+**Reading order (9/68):** ← Previous: [[Fair vs Unfair Definitions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Setting the Stage - Framing and Definitions]] →
+<!--/nav-->

@@ -128,3 +128,8 @@ Bring your speech full circle:
 - [[Contrast and Call-Back]]
 - [[Winning Definitional Debates Fairly]]
 - [[Rhetorical Question, Anaphora, Tricolon]]
+
+<!--nav-->
+---
+**Reading order (25/26):** ← Previous: [[Contrast and Call-Back]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Debate Application - Language as Strategic Tool]] →
+<!--/nav-->

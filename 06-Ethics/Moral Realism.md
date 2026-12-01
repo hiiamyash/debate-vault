@@ -83,3 +83,8 @@ To evaluate moral realism claims fairly:
 - [[Divine Command Theory]] - Another realist foundation
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
+
+<!--nav-->
+---
+**Reading order (32/38):** ← Previous: [[Euthyphro Dilemma]] · [[Ethics MOC|Section index]] · Next: [[Moral Anti-Realism]] →
+<!--/nav-->

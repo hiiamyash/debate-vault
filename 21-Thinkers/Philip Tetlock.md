@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Tetlock, Expert Political Judgment (Princeton UP, 2005)
 - Tetlock and Gardner, Superforecasting (2015)
 - Chronicle of Higher Education profile, 2017
+
+<!--nav-->
+---
+**Reading order (47/48):** ← Previous: [[Robert Cialdini]] · [[Thinkers MOC|Section index]] · Next: [[Julia Galef]] →
+<!--/nav-->

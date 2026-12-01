@@ -92,3 +92,8 @@ Make expertise accessible:
 - [[Authority Bias]] - Leveraging expertise effectively
 - [[Confirmation Bias]] - The bias this technique addresses
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (43/44):** ← Previous: [[Debiasing - Red Teams]] · [[Cognitive Biases MOC|Section index]] · Next: [[Bias and Heuristic Entry Template]] →
+<!--/nav-->

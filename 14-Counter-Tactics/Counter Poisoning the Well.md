@@ -59,3 +59,8 @@ The opponent's first substantive engagement is an attack on your source, funding
 - [[Pre-emption in Debate]]
 - [[Evidence and Statistics]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (23/33):** ← Previous: [[Countering Ad Hominem]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Whataboutism]] →
+<!--/nav-->

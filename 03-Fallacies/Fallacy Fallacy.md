@@ -74,3 +74,8 @@ In a POI: **"Point of information: have you actually refuted their claim, or jus
 - [[Appeal to Authority]]
 - [[Fallacies MOC]]
 - Core Debate Skills MOC: Refutation
+
+<!--nav-->
+---
+**Reading order (34/65):** ← Previous: [[Motte and Bailey]] · [[Fallacies MOC|Section index]] · Next: [[Equivocation]] →
+<!--/nav-->

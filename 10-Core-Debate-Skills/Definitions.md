@@ -211,3 +211,8 @@ In BP, WSDC, and Australs, the opening speaker defines the frame. Structure:
 - [[Definitions]]
 - [[Framing and Language]]
 - [[Contesting a Frame]]
+
+<!--nav-->
+---
+**Reading order (6/68):** ← Previous: [[Spotting Hidden Premises in Motions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Definitions and Burdens]] →
+<!--/nav-->

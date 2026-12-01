@@ -73,3 +73,8 @@ created: 2026-11-28
 - [[Moving Goalposts]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (40/65):** ← Previous: [[Fallacy of Division]] · [[Fallacies MOC|Section index]] · Next: [[Converse Accident]] →
+<!--/nav-->

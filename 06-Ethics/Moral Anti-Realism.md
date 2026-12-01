@@ -91,3 +91,8 @@ To evaluate moral anti-realism claims fairly:
 - [[Divine Command Theory]] - Another metaethical framework worth contrasting
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
+
+<!--nav-->
+---
+**Reading order (33/38):** ← Previous: [[Moral Realism]] · [[Ethics MOC|Section index]] · Next: [[Moral Relativism]] →
+<!--/nav-->

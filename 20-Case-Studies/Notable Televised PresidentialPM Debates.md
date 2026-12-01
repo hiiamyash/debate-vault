@@ -67,3 +67,8 @@ Good lines worked because they were prepared, short, and delivered with an appar
 - [[Buckley-Vidal 1968]]
 - [[Social Media Debate Dynamics]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (12/22):** ← Previous: [[Muhammad Ali Oxford Speech]] · [[Case Studies MOC|Section index]] · Next: [[Intelligence Squared Debates]] →
+<!--/nav-->

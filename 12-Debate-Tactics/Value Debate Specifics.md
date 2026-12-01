@@ -94,3 +94,8 @@ created: 2026-11-28
 - Thinker: [[John Stuart Mill]]
 - Tactic: [[Frame Control]]
 - Tactic: [[Advanced Refutation]]
+
+<!--nav-->
+---
+**Reading order (39/40):** ← Previous: [[Policy Debate Specifics]] · [[Debate Tactics MOC|Section index]] · Next: [[Economics of Dirty Tactics]] →
+<!--/nav-->

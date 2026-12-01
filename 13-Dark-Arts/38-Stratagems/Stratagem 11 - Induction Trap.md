@@ -102,3 +102,8 @@ The Induction Trap weaponizes **valid inductive reasoning** by stripping away th
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Hasty Generalization]], [[Hasty Generalization|Induction Fallacy]], [[Cherry-Picking]]
 - Concept: [[Weighing Metrics]], [[What Is Clash and Why Comparative|Comparative Worlds]], [[Evidence Ethics]]
+
+<!--nav-->
+---
+**Reading order (53/80):** ← Previous: [[Stratagem 10 - Exploit the No]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 12 - Favorable Metaphors and Labels]] →
+<!--/nav-->

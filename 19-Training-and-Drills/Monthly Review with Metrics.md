@@ -65,3 +65,8 @@ Date | Rounds | Win rate | Weighing rate | Top comment | Target for next month. 
 > - [[Everyday Arguments and Relationships]]
 > - [[Weekly Routine]]
 > - [[Progress Benchmarks]]
+
+<!--nav-->
+---
+**Reading order (13/53):** ← Previous: [[Progress Benchmarks]] · [[Training and Drills MOC|Section index]] · Next: [[Tournament Preparation and Performance]] →
+<!--/nav-->

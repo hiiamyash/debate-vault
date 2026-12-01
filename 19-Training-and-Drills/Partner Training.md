@@ -112,3 +112,8 @@ In BP, WSDC, APDA, and Policy, the team score is the sum of two speakers' contri
 - [[Whip and Reply]]
 - [[Strategic Thinking]]
 - [[Frame Control]]
+
+<!--nav-->
+---
+**Reading order (6/53):** ← Previous: [[Solo Training Drills]] · [[Training and Drills MOC|Section index]] · Next: [[Impromptu Speaking Drills]] →
+<!--/nav-->

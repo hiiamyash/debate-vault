@@ -83,3 +83,8 @@ Plato's text is a *literary reconstruction*, not a transcript — written some y
 - [[Multi-Step Socratic Traps|Countering Socratic Traps]] — how to survive the method used on Meletus
 - [[Attacking Moral Frameworks Without Ad Hominem]] — the meta-level critique style Socrates embodies
 - [[Classical Rhetoric - Sophists to Aristotle]] — the rhetorical world the trial stands inside
+
+<!--nav-->
+---
+**Reading order (49/63):** ← Previous: [[Aesthetics - Art and Morality]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Stoicism as Practical Framework]] →
+<!--/nav-->

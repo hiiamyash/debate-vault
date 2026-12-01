@@ -77,3 +77,8 @@ To ensure framing enhances rather than distorts debate:
 - [[Framing Effects]] (04-Cognitive-Biases) - The cognitive bias underlying framing impact
 - [[Debate Application - Designing Bias-Resistant Arguments|Debate Application: Designing Bias-Resistant Arguments]] - Countering framing manipulation
 - [[Evidence Cards and Tagging]] - How evidence selection interacts with framing
+
+<!--nav-->
+---
+**Reading order (58/68):** ← Previous: [[Contesting a Frame]] · [[Core Debate Skills MOC|Section index]] · Next: [[Weighing and Impact Calculation]] →
+<!--/nav-->

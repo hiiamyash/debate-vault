@@ -55,3 +55,8 @@ Key terms in this range, each with a short definition and a note on how it matte
 - [[Glossary A-Z]]
 - [[Glossary MOC]]
 - [[Glossary Master Index]]
+
+<!--nav-->
+---
+**Reading order (9/39):** ← Previous: [[Glossary C - Case to Crux]] · [[Glossary MOC|Section index]] · Next: [[Glossary E - Evidence to Extension]] →
+<!--/nav-->

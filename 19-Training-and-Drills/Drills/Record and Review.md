@@ -83,3 +83,8 @@ To build accurate self-perception of your speaking style and argument structure 
 - [[Delivery and Style|Delivery]]
 - [[Managing Adrenaline and Anxiety]]
 - [[Progress Benchmarks]]
+
+<!--nav-->
+---
+**Reading order (53/53):** ← Previous: [[Tongue Twisters and Articulation]] · [[Training and Drills MOC|Section index]]
+<!--/nav-->

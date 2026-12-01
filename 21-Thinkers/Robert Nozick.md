@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Robert Nozick'
 - Britannica, 'Robert Nozick'
 - Nozick, Anarchy, State, and Utopia (1974); National Book Award 1975
+
+<!--nav-->
+---
+**Reading order (28/48):** ← Previous: [[John Rawls]] · [[Thinkers MOC|Section index]] · Next: [[Jürgen Habermas]] →
+<!--/nav-->

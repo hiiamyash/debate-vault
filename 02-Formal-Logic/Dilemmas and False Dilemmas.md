@@ -118,3 +118,8 @@ In policy debate, this is often called "expand the plan" or "turn the case" by s
 - [[Biconditional Introduction and Elimination]]
 - [[Universal Instantiation and Generalization]]
 - [[Existential Instantiation and Generalization]]
+
+<!--nav-->
+---
+**Reading order (22/28):** ← Previous: [[Converse and Inverse Errors]] · [[Formal Logic MOC|Section index]] · Next: [[Burden of Proof and Negative Claims]] →
+<!--/nav-->

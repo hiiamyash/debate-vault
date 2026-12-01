@@ -97,3 +97,8 @@ Petitio principii (begging the question) is the fallacy of assuming your conclus
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Begging the Question]], [[Begging the Question|Circular Reasoning]]
 - Concept: [[Attacking Warrants]], [[Argument Structuring]]
+
+<!--nav-->
+---
+**Reading order (48/80):** ← Previous: [[Stratagem 5 - Use Opponent's Beliefs (Ad Hominem)]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 7 - Yield Admissions Through Questions]] →
+<!--/nav-->

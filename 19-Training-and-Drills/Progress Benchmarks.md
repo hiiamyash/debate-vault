@@ -61,3 +61,8 @@ In month one: speak for the full time without notes, with a clear claim. In mont
 > - [[Everyday Arguments and Relationships]]
 > - [[Monthly Review with Metrics]]
 > - [[Spaced Repetition for Frameworks]]
+
+<!--nav-->
+---
+**Reading order (12/53):** ← Previous: [[Spaced Repetition for Frameworks]] · [[Training and Drills MOC|Section index]] · Next: [[Monthly Review with Metrics]] →
+<!--/nav-->

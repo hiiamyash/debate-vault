@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'John Locke'
 - Britannica, 'John Locke'
 - Locke, Second Treatise (1689), sections 6 and 202
+
+<!--nav-->
+---
+**Reading order (8/48):** ← Previous: [[Thomas Hobbes]] · [[Thinkers MOC|Section index]] · Next: [[David Hume]] →
+<!--/nav-->

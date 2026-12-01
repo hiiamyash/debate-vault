@@ -59,3 +59,8 @@ The opponent compares your proposal to an extreme worst-case scenario without ev
 - [[Weighing and Impact Calculation|Impact Calculus]]
 - [[Strategic Thinking]]
 - [[Evidence and Statistics|Evidence Standards]]
+
+<!--nav-->
+---
+**Reading order (16/33):** ← Previous: [[Countering Authority Fallacies]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Bandwagon Effect]] →
+<!--/nav-->

@@ -175,3 +175,8 @@ Some debaters advance "permutation" arguments that rely on showing two things ca
 - [[Conjunction and Simplification]]
 - Contrapositive
 - [[Definitions|Definition Analysis]]
+
+<!--nav-->
+---
+**Reading order (12/28):** ← Previous: [[Constructive Dilemma]] · [[Formal Logic MOC|Section index]] · Next: [[Syllogism]] →
+<!--/nav-->

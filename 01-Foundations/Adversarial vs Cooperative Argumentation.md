@@ -93,3 +93,8 @@ The adversarial model is not inherently "better" or "worse" than cooperation—i
 - [[Burdens and Presumptions]]
 - [[Principle of Charity]]
 - [[Types of Debate]]
+
+<!--nav-->
+---
+**Reading order (13/23):** ← Previous: [[Why People Lose Arguments]] · [[Foundations MOC|Section index]] · Next: [[Anatomy of an Argument]] →
+<!--/nav-->

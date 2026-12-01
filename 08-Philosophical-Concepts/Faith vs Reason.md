@@ -76,3 +76,8 @@ This distinction appears whenever debaters invoke religious arguments in public 
 - [[Burden of Proof and Extraordinary Claims]]
 - [[Foundationalism vs Coherentism]]
 - [[Pragmatism]]
+
+<!--nav-->
+---
+**Reading order (27/63):** ← Previous: [[Moral Responsibility]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Existence of God - Cosmological Argument]] →
+<!--/nav-->

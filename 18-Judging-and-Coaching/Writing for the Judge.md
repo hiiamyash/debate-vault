@@ -62,3 +62,8 @@ Could a judge who stopped listening at the start of it still find your three rea
 > - [[Everyday Arguments and Relationships]]
 > - [[Judge Decision Process and Ballots]]
 > - [[What Judges Actually Remember]]
+
+<!--nav-->
+---
+**Reading order (10/25):** ← Previous: [[Writing Useful Feedback]] · [[Judging and Coaching MOC|Section index]] · Next: [[Adjudication Core and Judge Recruitment]] →
+<!--/nav-->

@@ -68,3 +68,8 @@ WSDC is a two-team, three-speaker format with replies. [[British Parliamentary]]
 - [[Asian Parliamentary and Australs|Asian Parliamentary]]
 - [[Whip and Reply]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (7/32):** ← Previous: [[BP Closing Half Strategy]] · [[Debate Formats MOC|Section index]] · Next: [[WSDC Style Content Strategy]] →
+<!--/nav-->

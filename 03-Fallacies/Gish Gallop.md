@@ -82,3 +82,8 @@ created: 2026-11-28
 - [[Hasty Generalization]]
 - [[Cherry-Picking]]
 - [[Post Hoc Ergo Propter Hoc]]
+
+<!--nav-->
+---
+**Reading order (61/65):** ← Previous: [[P-Hacking]] · [[Fallacies MOC|Section index]] · Next: [[Sealioning]] →
+<!--/nav-->

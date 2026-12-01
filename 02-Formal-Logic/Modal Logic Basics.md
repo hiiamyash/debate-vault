@@ -170,3 +170,8 @@ Debate is fundamentally **counterfactual**: "If the plan passes, $X$ happens."
 - [[Spotting Invalid Structure in Speeches]]
 - Fiat
 - [[Standards and Value Frameworks|Framework Debate]]
+
+<!--nav-->
+---
+**Reading order (26/28):** ← Previous: [[Spotting Invalid Structure in Speeches]] · [[Formal Logic MOC|Section index]] · Next: [[Paradoxes - Liar and Sorites]] →
+<!--/nav-->

@@ -153,3 +153,8 @@ Thought experiments are powerful tools for structuring ethical debate:
 - [[Utilitarianism]]
 - [[Deontology]]
 - [[Utilitarianism|Consequentialism]]
+
+<!--nav-->
+---
+**Reading order (2/38):** ← Previous: [[Running Principled vs Consequentialist Arguments]] · [[Ethics MOC|Section index]] · Next: [[Utilitarianism]] →
+<!--/nav-->

@@ -57,3 +57,8 @@ Cover the right-hand column and try to give the response for each row in ten sec
 - [[Countering Straw Man]]
 - [[Countering Moving Goalposts]]
 - [[Economics of Dirty Tactics]]
+
+<!--nav-->
+---
+**Reading order (1/33):** [[Counter Tactics MOC|Section index]] · Next: [[When to Walk Away]] →
+<!--/nav-->

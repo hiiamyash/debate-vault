@@ -81,3 +81,8 @@ A claim without evidence is merely an assertion. Proper evidence citation allows
 - [[Refutation and Rebuttal]]
 - [[Constructing a Case]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (18/68):** ← Previous: [[AI Tools in Research]] · [[Core Debate Skills MOC|Section index]] · Next: [[Evidence Cards and Tagging]] →
+<!--/nav-->

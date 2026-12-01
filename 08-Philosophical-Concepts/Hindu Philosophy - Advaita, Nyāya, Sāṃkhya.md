@@ -151,3 +151,8 @@ Hindu philosophical traditions offer several tools often absent from Western phi
 - [[Buddhism - Core Philosophy]]
 - [[Existentialism]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (52/63):** ← Previous: [[Buddhism - Core Philosophy]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Confucianism as Framework]] →
+<!--/nav-->

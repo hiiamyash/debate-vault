@@ -80,3 +80,8 @@ Surveillance arguments structure debates about privacy rights, national security
 - [[Technocracy]]
 - [[Science and Values]]
 - [[Human Rights and Group Rights]]
+
+<!--nav-->
+---
+**Reading order (61/63):** ← Previous: [[Philosophy of Technology - Autonomy]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Transhumanism]] →
+<!--/nav-->

@@ -108,3 +108,8 @@ Your opponent can defeat strategic side choice by: (a) arguing that your positio
 - [[Side Choice and Side-Bias Myth]] — foundational strategic decision
 - [[Value Debate Specifics]] — format-specific considerations
 - [[Policy Debate Specifics]] — format-specific considerations
+
+<!--nav-->
+---
+**Reading order (4/40):** ← Previous: [[Ethical Lines - Framing vs Manipulation]] · [[Debate Tactics MOC|Section index]] · Next: [[Risk Management - High vs Low Variance]] →
+<!--/nav-->

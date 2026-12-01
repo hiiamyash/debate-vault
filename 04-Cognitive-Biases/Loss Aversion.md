@@ -68,3 +68,8 @@ See [[Daniel Kahneman]] and [[Amos Tversky]].
 - [[Scarcity Effect]]
 - [[Anchoring Bias]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (20/44):** ← Previous: [[Contrast Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Negativity Bias]] →
+<!--/nav-->

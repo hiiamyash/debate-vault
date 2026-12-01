@@ -163,3 +163,8 @@ The "vagueness" is actually a feature — moral reality is complex, and virtue e
 - [[Utilitarianism|Consequentialism]]
 - [[Deontology]]
 - [[Doctrine of Double Effect]]
+
+<!--nav-->
+---
+**Reading order (20/38):** ← Previous: [[Virtue Ethics]] · [[Ethics MOC|Section index]] · Next: [[Stoic Ethics]] →
+<!--/nav-->

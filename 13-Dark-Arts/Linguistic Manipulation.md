@@ -80,3 +80,8 @@ Detect, unpack, restate, answer: see [[Counter - Unpacking and Re-Framing Live]]
 - Counter: [[Counter - Unpacking and Re-Framing Live]]
 - Related: [[Loaded Language - Euphemism and Dysphemism]]
 - Related: [[Presupposition - Embedding Claims in Questions]]
+
+<!--nav-->
+---
+**Reading order (8/80):** ← Previous: [[Loaded Language - Euphemism and Dysphemism]] · [[Dark Arts MOC|Section index]] · Next: [[Redefinition and Definitional Drift]] →
+<!--/nav-->

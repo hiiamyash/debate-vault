@@ -59,3 +59,8 @@ The series succeeded because it paired a clear, measurable outcome with high-qua
 - [[Political and Televised Debates|Political Televised Debates]]
 - [[Social Media Debate Dynamics]]
 - [[Audience Analysis]]
+
+<!--nav-->
+---
+**Reading order (13/22):** ← Previous: [[Notable Televised PresidentialPM Debates]] · [[Case Studies MOC|Section index]] · Next: [[Munk Debates]] →
+<!--/nav-->

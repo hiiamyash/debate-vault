@@ -70,3 +70,8 @@ Be confident but not pushy. Avoid hedges that drain the message ('I just wanted 
 > - [[Everyday Arguments and Relationships]]
 > - [[Workplace Meetings and Pitches]]
 > - [[Arguing Up, Across, and Down]]
+
+<!--nav-->
+---
+**Reading order (5/44):** ← Previous: [[Workplace Meetings and Pitches]] · [[Real World Debate MOC|Section index]] · Next: [[Principled Negotiation]] →
+<!--/nav-->

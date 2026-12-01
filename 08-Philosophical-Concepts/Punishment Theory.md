@@ -77,3 +77,8 @@ Punishment theory arguments structure debates about criminal justice reform, the
 - [[Utilitarianism]]
 - [[Justice - Retributive and Restorative]]
 - [[Kantian Deontology]]
+
+<!--nav-->
+---
+**Reading order (45/63):** ← Previous: [[Rule of Law]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Political Ideology Spectrum]] →
+<!--/nav-->

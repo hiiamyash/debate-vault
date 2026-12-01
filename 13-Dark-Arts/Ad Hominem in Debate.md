@@ -63,3 +63,8 @@ Any attack on the person's character, background, or motives when the issue is s
 - [[Gaslighting]]
 - [[Pre-emption in Debate]]
 - [[Motte and Bailey]]
+
+<!--nav-->
+---
+**Reading order (33/80):** ← Previous: [[Ridicule and Mockery as Weapons]] · [[Dark Arts MOC|Section index]] · Next: [[Poisoning the Well, Guilt by Association, Labeling]] →
+<!--/nav-->

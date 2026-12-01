@@ -110,3 +110,8 @@ ARGUMENT 3 (Strongest): _______________________________________
 - [[Time Management - Rebuttal vs Construction|Time Management]]
 - [[Burden of Proof]]
 - [[Definitions]]
+
+<!--nav-->
+---
+**Reading order (24/53):** ← Previous: [[Counterfactual Drill]] · [[Training and Drills MOC|Section index]] · Next: [[20-Minute Topic Sprint]] →
+<!--/nav-->

@@ -85,3 +85,8 @@ Three categories of expert witnesses common in debate:
 - [[Evidence and Statistics|Evidence Standards]] - Different types of evidence and their relative weight
 - [[Investigative Journalism and Interviewing]] - How to research and verify expert credentials
 - [[Evidence Cards and Tagging]] - Managing expert witness information in debate prep
+
+<!--nav-->
+---
+**Reading order (29/44):** ← Previous: [[Appeal to Expertise]] · [[Real World Debate MOC|Section index]] · Next: [[Legal Reasoning and IRAC]] →
+<!--/nav-->

@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Aristotle' (https://plato.stanford.edu/entries/aristotle/)
 - Perseus Digital Library, Aristotle, Politics 1287a
 - Quote Investigator / Aristotle Society notes on the Durant attribution
+
+<!--nav-->
+---
+**Reading order (3/48):** ← Previous: [[Plato]] · [[Thinkers MOC|Section index]] · Next: [[Cicero]] →
+<!--/nav-->

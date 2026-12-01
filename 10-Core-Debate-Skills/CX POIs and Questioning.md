@@ -82,3 +82,8 @@ POIs are not just interruptions; they are tactical weapons. They can:
 - [[Constructing a Case]]
 - [[Constructing a Case]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (66/68):** ← Previous: [[Flowing and Line-by-Line]] · [[Core Debate Skills MOC|Section index]] · Next: [[Delivery and Style]] →
+<!--/nav-->

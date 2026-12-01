@@ -103,3 +103,8 @@ Your opponent can defeat legitimate burden shifts by: (a) arguing that you shoul
 - [[Strategic Thinking]] — related tactic about case strategy
 - [[Reverse Onus]] — related tactic about burden inversion
 - [[Master Counter-Strategy Matrix]] — related tactic about defense catalog
+
+<!--nav-->
+---
+**Reading order (30/40):** ← Previous: [[Concession Judo]] · [[Debate Tactics MOC|Section index]] · Next: [[Anticipating Opponents and Pre-Empts]] →
+<!--/nav-->

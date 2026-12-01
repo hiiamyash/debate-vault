@@ -92,3 +92,8 @@ This theme encompasses motions about market regulation, taxation, trade, monetar
 - [[Motions - International Relations|International Relations Motions]]
 - [[Environment Motions]]
 - [[Format Comparison]]
+
+<!--nav-->
+---
+**Reading order (6/17):** ← Previous: [[Motions - International Relations]] · [[Motion Bank MOC|Section index]] · Next: [[Law Justice Motions]] →
+<!--/nav-->

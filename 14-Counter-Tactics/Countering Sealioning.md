@@ -108,3 +108,8 @@ The sealioner can defeat your boundary by: (a) arguing you're avoiding legitimat
 - [[Countering Technical Jargon as Shield]] — related counter for obscurantism
 - [[When to Walk Away]] — related counter for unwinnable situations
 - [[Master Counter-Strategy Matrix]] — unified defense catalog
+
+<!--nav-->
+---
+**Reading order (25/33):** ← Previous: [[Countering Whataboutism]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Concern Trolling]] →
+<!--/nav-->

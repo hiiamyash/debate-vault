@@ -80,3 +80,8 @@ Heckle-proofing (10 min): partner interrupts every 15 seconds with loaded questi
 - Related: [[Strategic Anger and Strategic Calm]]
 - Case: [[Buckley-Vidal 1968]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (25/80):** ← Previous: [[Trap Emotions - Guilt, Shame, Fear, Outrage]] · [[Dark Arts MOC|Section index]] · Next: [[Tempo Control - Pace, Silence, Forced Pauses]] →
+<!--/nav-->

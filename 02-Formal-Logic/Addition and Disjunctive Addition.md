@@ -172,3 +172,8 @@ Addition is the gateway to more complex disjunctive reasoning. Once you have $P 
 - [[Existential Instantiation and Generalization]]
 - [[Universal Instantiation and Generalization]]
 - [[Dilemmas and False Dilemmas]]
+
+<!--nav-->
+---
+**Reading order (10/28):** ← Previous: [[Conjunction and Simplification]] · [[Formal Logic MOC|Section index]] · Next: [[Constructive Dilemma]] →
+<!--/nav-->

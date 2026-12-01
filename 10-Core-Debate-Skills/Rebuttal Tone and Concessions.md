@@ -106,3 +106,8 @@ Tone particularly matters in **final speeches**, where judges are weighing how p
 - [[Rebuttal Tennis]]
 - [[Humor, Humility, and Warmth]]
 - [[Authority Without Arrogance]]
+
+<!--nav-->
+---
+**Reading order (54/68):** ← Previous: [[Prioritizing Responses]] · [[Core Debate Skills MOC|Section index]] · Next: [[Dropped Arguments]] →
+<!--/nav-->

@@ -97,3 +97,8 @@ The counter-instance is the fairest tool in the box. A universal statement ("all
 - Fallacy: [[Hasty Generalization]]
 - Skill: [[Refutation and Rebuttal]]
 - Thinker: [[Popper]]
+
+<!--nav-->
+---
+**Reading order (67/80):** ← Previous: [[Stratagem 24 - Force False Consequence]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 26 - Retorsio Argumenti]] →
+<!--/nav-->

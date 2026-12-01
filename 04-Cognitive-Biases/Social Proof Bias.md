@@ -56,3 +56,8 @@ The bias is amplified by three psychological factors:
 - [[Cialdini Principles - Social Proof and Authority|Cialdini Principles: Social Proof and Authority]]
 - [[Persuasion Psychology Master Framework]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (27/44):** ← Previous: [[Bandwagon Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Authority Bias]] →
+<!--/nav-->

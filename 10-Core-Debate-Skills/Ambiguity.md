@@ -62,3 +62,8 @@ A heap of sand stays a heap when one grain is removed, yet repeated removal leav
 - [[Motte and Bailey]]
 - [[Parsing a Motion]]
 - [[Amphiboly]]
+
+<!--nav-->
+---
+**Reading order (11/68):** ← Previous: [[Setting the Stage - Framing and Definitions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Proposition vs Opposition Cases]] →
+<!--/nav-->

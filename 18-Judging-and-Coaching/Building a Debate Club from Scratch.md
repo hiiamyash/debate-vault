@@ -67,3 +67,8 @@ Low attendance (fix with a regular schedule and snacks), no judges (ask teachers
 > - [[Everyday Arguments and Relationships]]
 > - [[Practice Session Design]]
 > - [[Coaching Frameworks]]
+
+<!--nav-->
+---
+**Reading order (22/25):** ← Previous: [[Finding Practice Partners and Communities]] · [[Judging and Coaching MOC|Section index]] · Next: [[Club Culture and Burnout Prevention]] →
+<!--/nav-->

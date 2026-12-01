@@ -58,3 +58,8 @@ The opponent shifts to: new topics not in the motion, personal attacks, unrelate
 - Flow and Extension Management
 - [[Definitions|Definition Analysis]]
 - [[Pre-emption in Debate]]
+
+<!--nav-->
+---
+**Reading order (4/33):** ← Previous: [[Countering Straw Man]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering False Dilemmas]] →
+<!--/nav-->

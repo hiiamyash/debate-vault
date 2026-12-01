@@ -137,3 +137,8 @@ In debate, identifying which element is dominant in the opponent's framing—and
 - [[Stasis Theory]]
 - [[Modern Rhetoric - Toulmin and Perelman]]
 - [[Burke and Dramatism]] (this note)
+
+<!--nav-->
+---
+**Reading order (7/26):** ← Previous: [[Modern Rhetoric - Toulmin and Perelman]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Booth and the Rhetoric of Fiction]] →
+<!--/nav-->

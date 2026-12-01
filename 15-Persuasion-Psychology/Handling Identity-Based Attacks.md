@@ -51,3 +51,8 @@ Identity-based attacks are corrosive to the educational mission of debate and cr
 - [[Persuading Hostile Crowds]]
 - [[Winning the Ballot vs Winning the Audience]]
 - [[Persuasion Psychology Master Framework]]
+
+<!--nav-->
+---
+**Reading order (23/29):** ← Previous: [[Persuading Hostile Crowds]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Humor, Humility, and Warmth]] →
+<!--/nav-->

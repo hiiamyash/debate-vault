@@ -71,3 +71,8 @@ Pick a motion. Design a 5-question trap chain for the *opponent's* best argument
 - Tactic: [[Concession Judo]]
 - Concept: [[Advanced Questioning]]
 - Tactic: [[Advanced Questioning]]
+
+<!--nav-->
+---
+**Reading order (26/40):** ← Previous: [[Steelmanning]] · [[Debate Tactics MOC|Section index]] · Next: [[Multi-Step Socratic Traps]] →
+<!--/nav-->

@@ -53,3 +53,8 @@ Lincoln lost the Senate seat but won the larger contest. Newspaper transcripts, 
 - [[Kennedy-Nixon 1960]]
 - [[Motions - Ethics and Philosophy|Ethics and Philosophy Motions]]
 - [[Concession Judo]]
+
+<!--nav-->
+---
+**Reading order (3/22):** ← Previous: [[Cicero vs Catiline]] · [[Case Studies MOC|Section index]] · Next: [[Oxford Union 1933 King and Country]] →
+<!--/nav-->

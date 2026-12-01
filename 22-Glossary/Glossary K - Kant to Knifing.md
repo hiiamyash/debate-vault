@@ -61,3 +61,8 @@ This glossary section covers key terms from **Kant** to **Knifing**. Each entry 
 - [[Debate Terms Master Index]]
 - [[Immanuel Kant]]
 - Utilitarianism vs Deontology
+
+<!--nav-->
+---
+**Reading order (16/39):** ← Previous: [[Glossary J - Judge to JAQing]] · [[Glossary MOC|Section index]] · Next: [[Glossary L - Link to Longtermism]] →
+<!--/nav-->

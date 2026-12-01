@@ -74,3 +74,8 @@ Take a public dataset (any, such as annual unemployment). Produce three short cl
 - Related: [[Confirmation Bias]]
 - Related: [[Hasty Generalization]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (18/80):** ← Previous: [[Out-of-Context Quoting]] · [[Dark Arts MOC|Section index]] · Next: [[Anchoring Numbers and Framing Statistics]] →
+<!--/nav-->

@@ -81,3 +81,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Whip and Reply]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (9/32):** ← Previous: [[WSDC Style Content Strategy]] · [[Debate Formats MOC|Section index]] · Next: [[American Parliamentary APDA and NPDA]] →
+<!--/nav-->

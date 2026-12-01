@@ -134,3 +134,8 @@ This glossary section covers key terms from **Signpost** to **Straw Man**. Each 
 - [[Flowing and Line-by-Line|Signposting Structure]]
 - [[Red Herring]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (24/39):** ← Previous: [[Glossary R - Rebuttal to Red Herring]] · [[Glossary MOC|Section index]] · Next: [[Glossary T - Tab to Turn]] →
+<!--/nav-->

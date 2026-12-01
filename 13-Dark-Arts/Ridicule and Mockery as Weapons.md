@@ -78,3 +78,8 @@ Write five one-line satirical reductios of five different motions that target ar
 - Related: [[Strategic Anger and Strategic Calm]]
 - Related: [[Straw Man]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (32/80):** ← Previous: [[Isolating the Target]] · [[Dark Arts MOC|Section index]] · Next: [[Ad Hominem in Debate]] →
+<!--/nav-->

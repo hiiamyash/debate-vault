@@ -80,3 +80,8 @@ created: 2026-11-28
 - [[Fallacies MOC]]
 - [[Burden of Proof]]
 - [[Red Herring]]
+
+<!--nav-->
+---
+**Reading order (23/65):** ← Previous: [[Appeal to Force]] · [[Fallacies MOC|Section index]] · Next: [[Begging the Question]] →
+<!--/nav-->

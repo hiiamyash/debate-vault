@@ -62,3 +62,8 @@ See [[Building a Personal Knowledge Base]] and [[Daily 30-Minute Routine]].
 > - [[Everyday Arguments and Relationships]]
 > - [[Progress Benchmarks]]
 > - [[Deliberate Practice Handbook]]
+
+<!--nav-->
+---
+**Reading order (11/53):** ← Previous: [[Writing Practice - 300-Word Essays]] · [[Training and Drills MOC|Section index]] · Next: [[Progress Benchmarks]] →
+<!--/nav-->

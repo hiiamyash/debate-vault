@@ -70,3 +70,8 @@ Take one statistic and write four sentences: gain frame, loss frame, high anchor
 - Related: [[Framing Effects]]
 - Related: [[Evidence and Statistics]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (19/80):** ← Previous: [[Cherry-Picking and Selective Baselines]] · [[Dark Arts MOC|Section index]] · Next: [[Relative vs Absolute Risk Games]] →
+<!--/nav-->

@@ -96,3 +96,8 @@ Bayesian reasoning is the **gold standard for rational belief revision** in deba
 - [[David Hume|Hume]]
 - [[Bayesian Reasoning]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (14/22):** ← Previous: [[Evidence Hierarchy]] · [[Epistemology MOC|Section index]] · Next: [[Paradigms and Research Programs]] →
+<!--/nav-->

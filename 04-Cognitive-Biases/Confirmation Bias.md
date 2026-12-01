@@ -62,3 +62,8 @@ See [[Motivated Reasoning]] and [[Heuristics and Biases Overview]].
 - [[System 1 vs System 2 Thinking]]
 - [[Debiasing - Consider the Opposite|Debiasing: Consider the Opponent]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (5/44):** ← Previous: [[Ten Key Cognitive Biases for Debaters]] · [[Cognitive Biases MOC|Section index]] · Next: [[Motivated Reasoning]] →
+<!--/nav-->

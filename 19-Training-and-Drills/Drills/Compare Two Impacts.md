@@ -72,3 +72,8 @@ created: 2026-11-28
 > - [[3-Argument Case in 5 Minutes]]
 > - [[Both-Sides Drill]]
 > - [[Counterfactual Drill]]
+
+<!--nav-->
+---
+**Reading order (35/53):** ← Previous: [[Why So What Ladder]] · [[Training and Drills MOC|Section index]] · Next: [[Impact Weighing Drill]] →
+<!--/nav-->

@@ -149,3 +149,8 @@ The most common mistake is assuming you must choose one or the other:
 - [[Burden of Proof vs Burden of Clash]]
 - [[Evidence Ethics]]
 - [[Motion Types and Classification]]
+
+<!--nav-->
+---
+**Reading order (35/68):** ← Previous: [[Standards and Value Frameworks]] · [[Core Debate Skills MOC|Section index]] · Next: [[The Model and Mechanism]] →
+<!--/nav-->

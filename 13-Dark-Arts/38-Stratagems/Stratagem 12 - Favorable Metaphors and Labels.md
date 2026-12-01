@@ -95,3 +95,8 @@ Metaphors are not decorative—they are **cognitive frames** (Lakoff). A metapho
 - Similar: [[Stratagem 32 - Put Thesis in Hated Category|Stratagem 32: Put Thesis in Hated Category]], [[Stratagem 29 - Diversion - Change Subject Smoothly|Stratagem 29: Diversion]], [[Loaded Language - Euphemism and Dysphemism|Loaded Language: Euphemism and Dysphemism]], [[Framing and Reframing]]
 - Thinker: [[Arthur Schopenhauer]], [[George Lakoff]]
 - Concept: [[Metaphor and Analogy]], [[Framing and Reframing]], [[Definitions - Types and Fights|Definitions: Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (54/80):** ← Previous: [[Stratagem 11 - Induction Trap]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 13 - Contrast Pair]] →
+<!--/nav-->

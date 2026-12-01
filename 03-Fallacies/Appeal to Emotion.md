@@ -82,3 +82,8 @@ created: 2026-11-28
 - [[Ethos Pathos Logos]]
 - [[Availability Heuristic]]
 - [[Appeal to Emotion]]
+
+<!--nav-->
+---
+**Reading order (19/65):** ← Previous: [[Appeal to Nature]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Fear]] →
+<!--/nav-->

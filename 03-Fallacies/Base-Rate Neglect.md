@@ -106,3 +106,8 @@ Base-rate neglect works because:
 - Probability and Statistics for Debaters
 - [[Cialdini Principles - Social Proof and Authority]]
 - Judging and the Debate Process
+
+<!--nav-->
+---
+**Reading order (55/65):** ← Previous: [[Texas Sharpshooter]] · [[Fallacies MOC|Section index]] · Next: [[Misuse of Averages]] →
+<!--/nav-->

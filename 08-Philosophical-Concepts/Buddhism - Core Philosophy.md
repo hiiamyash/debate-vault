@@ -115,3 +115,8 @@ Buddhism offers several tools for debate practice and argumentation:
 - [[Personhood]]
 - [[Consciousness and the Hard Problem]]
 - [[Stoicism as Practical Framework]]
+
+<!--nav-->
+---
+**Reading order (51/63):** ← Previous: [[Stoicism as Practical Framework]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Hindu Philosophy - Advaita, Nyāya, Sāṃkhya]] →
+<!--/nav-->

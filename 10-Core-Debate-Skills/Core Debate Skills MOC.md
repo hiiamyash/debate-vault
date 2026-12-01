@@ -14,6 +14,90 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Core Debate Skills: 68 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Understand the motion
+1. [[Understanding Motions]]
+2. [[Motion Types and Classification]]
+3. [[Parsing a Motion]]
+4. [[Motion Analysis in 5 Minutes]]
+5. [[Spotting Hidden Premises in Motions]]
+6. [[Definitions]]
+7. [[Definitions and Burdens]]
+8. [[Fair vs Unfair Definitions]]
+9. [[Rebutting Unfair Definitions]]
+10. [[Setting the Stage - Framing and Definitions]]
+11. [[Ambiguity]]
+12. [[Proposition vs Opposition Cases]]
+
+### Research and evidence
+13. [[Research and Preparation]]
+14. [[Research Workflow]]
+15. [[Search Skills and Databases]]
+16. [[Source Types and Credibility]]
+17. [[AI Tools in Research]]
+18. [[Evidence and Statistics]]
+19. [[Evidence Cards and Tagging]]
+20. [[Evidence Ethics]]
+21. [[Mechanistic Evidence]]
+22. [[Building a Personal Knowledge Base]]
+23. [[Current Affairs Habit]]
+24. [[Case Files for Common Topics]]
+25. [[Prep Time Strategy]]
+
+### Build your case
+26. [[Argumentation and Structure]]
+27. [[Argument Construction]]
+28. [[Argument Structuring]]
+29. [[Choosing Arguments]]
+30. [[Constructing a Case]]
+31. [[Case Architecture]]
+32. [[Case Themes and Team Line]]
+33. [[Building Burdens and Win Conditions]]
+34. [[Standards and Value Frameworks]]
+35. [[Principled vs Practical Arguments]]
+36. [[The Model and Mechanism]]
+37. [[Counterfactual and Status Quo]]
+38. [[Fiat]]
+39. [[Stakeholder Analysis]]
+40. [[Burden of Proof vs Burden of Clash]]
+41. [[Burdens of Proof vs Burden of Clash]]
+42. [[Presumption]]
+
+### Clash and rebuttal
+43. [[What Is Clash and Why Comparative]]
+44. [[Identifying the Core Clash]]
+45. [[Engagement - Meeting Best Argument]]
+46. [[Types of Response]]
+47. [[Refutation and Rebuttal]]
+48. [[Four-Step Refutation]]
+49. [[Attacking Warrants]]
+50. [[Attacking Evidence]]
+51. [[Attacking Impacts]]
+52. [[Group and Ungroup Responses]]
+53. [[Prioritizing Responses]]
+54. [[Rebuttal Tone and Concessions]]
+55. [[Dropped Arguments]]
+56. [[Pre-Emption and New Arguments]]
+57. [[Contesting a Frame]]
+58. [[Framing and Language]]
+
+### Weighing
+59. [[Weighing and Impact Calculation]]
+60. [[Weighing Metrics]]
+61. [[Choosing a Weighing Mechanism]]
+62. [[Clash and Weighing]]
+63. [[The So What Test and Why Ladder]]
+
+### Round mechanics and delivery
+64. [[Flowing and Note-Taking]]
+65. [[Flowing and Line-by-Line]]
+66. [[CX POIs and Questioning]]
+67. [[Delivery and Style]]
+68. [[Delivery and Performance]]
+
 ## All notes (68)
 
 - [[AI Tools in Research]] — AI can accelerate evidence gathering, synthesis, and card cutting—but every claim must be verified against the original source

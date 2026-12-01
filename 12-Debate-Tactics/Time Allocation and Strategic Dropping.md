@@ -94,3 +94,8 @@ Your opponent can defeat strategic dropping by: (a) framing your drops as conces
 - [[Self-Undermining Arguments]] — related tactic about case architecture
 - [[Frame Control - Controlling the Question]] — related tactic about debate framing
 - [[Advanced Turns - Link and Impact]] — related tactic about extending arguments
+
+<!--nav-->
+---
+**Reading order (33/40):** ← Previous: [[Pre-emption in Debate]] · [[Debate Tactics MOC|Section index]] · Next: [[Game-Theoretic Framing]] →
+<!--/nav-->

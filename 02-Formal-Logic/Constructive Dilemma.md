@@ -143,3 +143,8 @@ The classic double bind ("Damned if you do, damned if you don't") is often a **C
 - [[Dilemmas and False Dilemmas]]
 - [[Clash and Weighing]]
 - [[Standards and Value Frameworks|Framework Debate]]
+
+<!--nav-->
+---
+**Reading order (11/28):** ← Previous: [[Addition and Disjunctive Addition]] · [[Formal Logic MOC|Section index]] · Next: [[Biconditional Introduction and Elimination]] →
+<!--/nav-->

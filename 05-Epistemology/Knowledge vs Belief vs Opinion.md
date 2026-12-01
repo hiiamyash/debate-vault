@@ -118,3 +118,8 @@ The Gettier problem spawned decades of attempted fixes: **No False Premises**, *
 - [[Immanuel Kant]]
 - [[David Hume]]
 - [[Aristotle]]
+
+<!--nav-->
+---
+**Reading order (1/22):** [[Epistemology MOC|Section index]] · Next: [[Justified True Belief and Gettier]] →
+<!--/nav-->

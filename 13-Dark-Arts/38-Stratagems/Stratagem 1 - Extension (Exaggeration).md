@@ -99,3 +99,8 @@ This is distinct from [[Straw Man]] (which misrepresents the *structure* of an a
 - Thinker: [[Arthur Schopenhauer]]
 - Fallacy: [[Continuum Fallacy]], [[Slippery Slope]]
 - Concept: [[Framing and Reframing]], [[Burden of Proof and Negative Claims]]
+
+<!--nav-->
+---
+**Reading order (43/80):** ← Previous: [[Self-Armor - Immunity to Psychological Attacks]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 2 - Homonymy (Equivocation)]] →
+<!--/nav-->

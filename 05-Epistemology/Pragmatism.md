@@ -105,3 +105,8 @@ Pragmatism is the **anti-dogma approach** that keeps debate grounded in real-wor
 - [[Scientific Method and Falsifiability|Popper's Falsifiability]]
 - [[Skepticism]]
 - [[Bayesian Reasoning]]
+
+<!--nav-->
+---
+**Reading order (9/22):** ← Previous: [[Constructivism]] · [[Epistemology MOC|Section index]] · Next: [[Testimony and Trust]] →
+<!--/nav-->

@@ -141,3 +141,8 @@ Understanding speech acts helps debaters construct more intentional and effectiv
 - [[Pinker - Style and Clarity]]
 - [[Philosophy of Language - Wittgenstein]]
 - [[Speech Acts - Austin]] (this note)
+
+<!--nav-->
+---
+**Reading order (13/26):** ← Previous: [[Grice - Conversational Implicature]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Vagueness and Ambiguity]] →
+<!--/nav-->

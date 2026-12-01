@@ -71,3 +71,8 @@ created: 2026-11-28
 - [[Texas Sharpshooter]]
 - [[Base-Rate Neglect]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (44/65):** ← Previous: [[Post Hoc Ergo Propter Hoc]] · [[Fallacies MOC|Section index]] · Next: [[Reverse Causation]] →
+<!--/nav-->

@@ -116,3 +116,8 @@ Reliabilists respond with:
 - [[Justified True Belief and Gettier|Gettier Problem]]
 - [[Justified True Belief and Gettier]]
 - [[David Hume|Hume]]
+
+<!--nav-->
+---
+**Reading order (4/22):** ← Previous: [[Foundationalism vs Coherentism]] · [[Epistemology MOC|Section index]] · Next: [[Skepticism]] →
+<!--/nav-->

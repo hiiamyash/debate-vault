@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Mahatma Gandhi'
 - Stanford Encyclopedia of Philosophy / Gandhi, Hind Swaraj (1909)
 - Quote Investigator on 'an eye for an eye' and 'be the change'
+
+<!--nav-->
+---
+**Reading order (34/48):** ← Previous: [[Edward Said]] · [[Thinkers MOC|Section index]] · Next: [[B.R. Ambedkar]] →
+<!--/nav-->

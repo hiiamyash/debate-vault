@@ -97,3 +97,8 @@ To evaluate fascism-as-analytical-category claims fairly:
 - Political Ideology Spectrum - Where fascism fits (or doesn't) on ideological maps
 - [[Running Principled vs Consequentialist Arguments]] - How political framework affects debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
+
+<!--nav-->
+---
+**Reading order (29/35):** ← Previous: [[Environmentalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Technocracy]] →
+<!--/nav-->

@@ -115,3 +115,8 @@ Confucianism offers distinctive frameworks for argumentation and ethical reasoni
 - [[Aristotelian Virtue Ethics]]
 - [[Utilitarianism]]
 - [[Communitarianism]]
+
+<!--nav-->
+---
+**Reading order (53/63):** ← Previous: [[Hindu Philosophy - Advaita, Nyāya, Sāṃkhya]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Daoism as Framework]] →
+<!--/nav-->

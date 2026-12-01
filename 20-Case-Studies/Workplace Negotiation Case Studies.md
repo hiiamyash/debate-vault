@@ -75,3 +75,8 @@ List your interests, the other side's likely interests, your alternatives if the
 - [[Persuasive Business Writing]]
 - [[Handling Identity-Based Attacks]]
 - [[Persuasion at Scale]]
+
+<!--nav-->
+---
+**Reading order (17/22):** ← Previous: [[Landmark Courtroom Cross-Examinations]] · [[Case Studies MOC|Section index]] · Next: [[Online Debate Case Studies]] →
+<!--/nav-->

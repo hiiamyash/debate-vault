@@ -59,3 +59,8 @@ A debate speech must refute; a talk must inspire and explain. A talk has no oppo
 > - [[Everyday Arguments and Relationships]]
 > - [[Public Speaking]]
 > - [[Handling Q&A Under Pressure]]
+
+<!--nav-->
+---
+**Reading order (12/44):** ← Previous: [[Public Speaking Beyond Debate]] · [[Real World Debate MOC|Section index]] · Next: [[Media Training Basics]] →
+<!--/nav-->

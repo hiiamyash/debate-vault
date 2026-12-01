@@ -78,3 +78,8 @@ created: 2026-11-28
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
 - Emergence
+
+<!--nav-->
+---
+**Reading order (38/65):** ← Previous: [[Accent]] · [[Fallacies MOC|Section index]] · Next: [[Fallacy of Division]] →
+<!--/nav-->

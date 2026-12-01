@@ -70,3 +70,8 @@ created: 2026-11-28
 > - [[3-Argument Case in 5 Minutes]]
 > - [[Both-Sides Drill]]
 > - [[Counterfactual Drill]]
+
+<!--nav-->
+---
+**Reading order (47/53):** ← Previous: [[Flow a Podcast]] · [[Training and Drills MOC|Section index]] · Next: [[Reconstruct Speech from Flow]] →
+<!--/nav-->

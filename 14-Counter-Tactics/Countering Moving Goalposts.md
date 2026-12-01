@@ -59,3 +59,8 @@ The opponent introduces new criteria in later speeches without acknowledging the
 - [[Definitions and Burdens]]
 - [[Strategic Thinking]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (8/33):** ← Previous: [[Countering Motte-and-Bailey]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Loaded Language]] →
+<!--/nav-->

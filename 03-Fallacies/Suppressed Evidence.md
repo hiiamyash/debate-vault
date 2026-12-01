@@ -72,3 +72,8 @@ created: 2026-11-28
 - [[Moving Goalposts]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (51/65):** ← Previous: [[Cherry-Picking]] · [[Fallacies MOC|Section index]] · Next: [[Quote Mining]] →
+<!--/nav-->

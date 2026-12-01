@@ -122,3 +122,8 @@ The bias literature catalogs 100+ effects. Debaters don't need all of them — t
 - [[Cognitive Biases MOC]]
 - [[Inoculation Theory]]
 - [[Audience Analysis]]
+
+<!--nav-->
+---
+**Reading order (4/44):** ← Previous: [[Cognitive Load]] · [[Cognitive Biases MOC|Section index]] · Next: [[Confirmation Bias]] →
+<!--/nav-->

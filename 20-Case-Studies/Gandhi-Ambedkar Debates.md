@@ -60,3 +60,8 @@ In the short term, Gandhi's fast changed the terms: the separate electorate was 
 - [[Motions - Ethics and Philosophy|Ethics and Philosophy Motions]]
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (5/22):** ← Previous: [[Oxford Union 1933 King and Country]] · [[Case Studies MOC|Section index]] · Next: [[Nehru-Patel Perspectives]] →
+<!--/nav-->

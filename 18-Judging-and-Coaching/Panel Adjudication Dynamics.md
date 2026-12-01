@@ -61,3 +61,8 @@ Use a checklist, rotate chairs, and review decisions afterwards. See [[Judge Dec
 > - [[Everyday Arguments and Relationships]]
 > - [[Flowing as a Judge]]
 > - [[Judge Decision Process and Ballots]]
+
+<!--nav-->
+---
+**Reading order (8/25):** ← Previous: [[Judge Ethics and Neutrality]] · [[Judging and Coaching MOC|Section index]] · Next: [[Writing Useful Feedback]] →
+<!--/nav-->

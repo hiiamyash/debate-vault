@@ -118,3 +118,8 @@ A table or list of **near neighbors** — biases, fallacies, or concepts that ge
 - [[Ten Key Cognitive Biases for Debaters]]
 - [[Fallacies MOC]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (44/44):** ← Previous: [[Debate Application - Designing Bias-Resistant Arguments]] · [[Cognitive Biases MOC|Section index]]
+<!--/nav-->

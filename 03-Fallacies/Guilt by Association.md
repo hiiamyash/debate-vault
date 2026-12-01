@@ -90,3 +90,8 @@ created: 2026-11-28
 - Out-Group Homogeneity Bias
 - [[Fallacies MOC]]
 - [[Source Credibility and Likeability]]
+
+<!--nav-->
+---
+**Reading order (10/65):** ← Previous: [[Poisoning the Well]] · [[Fallacies MOC|Section index]] · Next: [[Genetic Fallacy]] →
+<!--/nav-->

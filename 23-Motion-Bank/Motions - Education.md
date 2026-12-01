@@ -88,3 +88,8 @@ This theme encompasses motions about school systems, curriculum design, teaching
 - [[Environment Motions]]
 - [[Technology AI Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (11/17):** ← Previous: [[Motions - Health and Bioethics]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Gender and Identity]] →
+<!--/nav-->

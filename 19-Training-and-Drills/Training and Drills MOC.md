@@ -14,6 +14,75 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Training and Drills: 53 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Training system
+1. [[Solo Training Overview]]
+2. [[Daily 30-Minute Routine]]
+3. [[Weekly Routine]]
+4. [[Deliberate Practice Handbook]]
+5. [[Solo Training Drills]]
+6. [[Partner Training]]
+7. [[Impromptu Speaking Drills]]
+8. [[Flow Practice with Recordings]]
+9. [[Mirror and Video Self-Critique]]
+10. [[Writing Practice - 300-Word Essays]]
+11. [[Spaced Repetition for Frameworks]]
+12. [[Progress Benchmarks]]
+13. [[Monthly Review with Metrics]]
+14. [[Tournament Preparation and Performance]]
+15. [[Drill Library]]
+
+### Drills: thinking and argument
+16. [[Conditional Reasoning Puzzles]]
+17. [[Syllogism Builder]]
+18. [[Fallacy Spotting]]
+19. [[Argument Mapping Drill]]
+20. [[Argue Both Sides Drill]]
+21. [[Both-Sides Drill]]
+22. [[Steelman Swap]]
+23. [[Counterfactual Drill]]
+24. [[3-Argument Case in 5 Minutes]]
+25. [[20-Minute Topic Sprint]]
+26. [[Impromptu Motion Drill]]
+27. [[60-Second Impromptu]]
+28. [[Find the Best Counter-Evidence]]
+29. [[Source Evaluation]]
+
+### Drills: rebuttal and weighing
+30. [[Four-Step Rebuttal]]
+31. [[Five Ways to Answer This Claim]]
+32. [[Rebuttal Tennis]]
+33. [[Rebuttal Reconstruction Drill]]
+34. [[Why So What Ladder]]
+35. [[Compare Two Impacts]]
+36. [[Impact Weighing Drill]]
+37. [[30-Second Weighing Drill]]
+38. [[Meta-Weighing Drill]]
+39. [[Extension Finding Drill]]
+40. [[Kill-Shot Writing]]
+
+### Drills: questioning and pressure
+41. [[Clarify Then Challenge]]
+42. [[Answer Without Evading]]
+43. [[5-Question Trap]]
+44. [[POI Pressure Drill]]
+45. [[Heckle and Time-Cut Drills]]
+
+### Drills: flowing and listening
+46. [[Flow a Podcast]]
+47. [[Flow a Political Debate]]
+48. [[Reconstruct Speech from Flow]]
+
+### Drills: delivery
+49. [[Pace Control Drill]]
+50. [[Pause Drill]]
+51. [[Gesture Isolation]]
+52. [[Tongue Twisters and Articulation]]
+53. [[Record and Review]]
+
 ## All notes (15)
 
 - [[Daily 30-Minute Routine]] — A daily 30-minute routine is a compact, repeatable practice session that covers warm-up, skill-building, and reflection in a...

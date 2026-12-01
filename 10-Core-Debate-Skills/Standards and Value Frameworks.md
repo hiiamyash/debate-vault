@@ -111,3 +111,8 @@ Frameworks rarely exist in isolation. Judges often weigh multiple:
 - [[Case Architecture]]
 - [[Argument Structuring]]
 - [[The So What Test and Why Ladder]]
+
+<!--nav-->
+---
+**Reading order (34/68):** ← Previous: [[Building Burdens and Win Conditions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Principled vs Practical Arguments]] →
+<!--/nav-->

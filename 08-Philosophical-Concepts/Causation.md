@@ -105,3 +105,8 @@ To evaluate causal claims fairly:
 - [[Scientific Method and Falsifiability|Scientific Method]] - How causal reasoning fits into broader methodology
 - [[Deontology]] - How philosophical framework affects debate strategy
 - [[Burden of Proof and Extraordinary Claims]] - How causal claims affect burden allocation
+
+<!--nav-->
+---
+**Reading order (6/63):** ← Previous: [[Skepticism on Doubt and Knowledge]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Counterfactuals and Possible Worlds]] →
+<!--/nav-->

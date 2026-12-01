@@ -154,3 +154,8 @@ The act-omission distinction is a **critical pivot point** in many ethical argum
 - [[Rule Utilitarianism]]
 - [[Moral Realism]]
 - [[Stoic Ethics]]
+
+<!--nav-->
+---
+**Reading order (17/38):** ← Previous: [[Rights-Based Theories]] · [[Ethics MOC|Section index]] · Next: [[Doctrine of Double Effect]] →
+<!--/nav-->

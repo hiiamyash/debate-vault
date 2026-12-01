@@ -159,3 +159,8 @@ State design determines which level of government addresses which problems, crea
 - [[International Law and Sovereignty]] - State sovereignty in international order
 - [[Rights Theory - Negative vs Positive]] - State's obligations to different rights
 - [[Attacking Moral Frameworks Without Ad Hominem]] - Fair critique of state role claims
+
+<!--nav-->
+---
+**Reading order (2/35):** ← Previous: [[Core Questions - Legitimacy and Authority]] · [[Political Philosophy MOC|Section index]] · Next: [[Liberty - Negative vs Positive]] →
+<!--/nav-->

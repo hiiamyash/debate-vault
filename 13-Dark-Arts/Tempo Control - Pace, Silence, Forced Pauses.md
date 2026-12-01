@@ -71,3 +71,8 @@ Paired drill (8 min): one partner asks a rapid five-question chain; the other re
 - Related: [[Advanced Questioning]]
 - Related: [[Delivery and Style]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (26/80):** ← Previous: [[Tilt Engineering - Disrupting Focus and Tempo]] · [[Dark Arts MOC|Section index]] · Next: [[Status and Dominance - Voice, Posture, Space]] →
+<!--/nav-->

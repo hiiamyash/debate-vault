@@ -14,6 +14,39 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Speech Roles and Teamwork: 21 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Speech basics
+1. [[Constructive Speeches]]
+2. [[Setting the Frame Early]]
+3. [[Time Management - Rebuttal vs Construction]]
+4. [[Extensions and Rebuttals]]
+5. [[Rebuilding Your Case]]
+
+### Roles in a round
+6. [[Prime Minister Opening Government]]
+7. [[Leader of Opposition Opening Opposition]]
+8. [[Deputy PM Deputy LO Member Speeches]]
+9. [[Whip and Summary Speeches]]
+10. [[Whip and Reply]]
+11. [[Reply Speeches - WSDC and Australs]]
+12. [[Final Speech Craft - Vision, Emotion, Logic]]
+
+### Closing half (BP)
+13. [[Extensions in BP Closing Half]]
+14. [[Closing Team Strategy - Finding Space, Knifing]]
+
+### Teamwork
+15. [[Team Partnership]]
+16. [[Three-Clashes Model]]
+17. [[Case Split and Team Preparation]]
+18. [[Prep-Time Communication]]
+19. [[Team-Line Consistency]]
+20. [[Trust and Disagreement Within Team]]
+21. [[Handling Weak or Dominant Teammates]]
+
 ## All notes (21)
 
 - [[Case Split and Team Preparation]] — Case split and team preparation involves dividing the arguments, evidence, and strategic responsibilities among team members...

@@ -78,3 +78,8 @@ Refutation wins debates. An unrefuted argument is considered conceded (accepted 
 - [[Steelmanning]]
 - [[Straw Man]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (47/68):** ← Previous: [[Types of Response]] · [[Core Debate Skills MOC|Section index]] · Next: [[Four-Step Refutation]] →
+<!--/nav-->

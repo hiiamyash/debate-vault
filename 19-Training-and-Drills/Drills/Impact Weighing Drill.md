@@ -65,3 +65,8 @@ Pair: 'Economic growth saves a million lives' versus 'environmental protection p
 - [[Clash and Weighing]]
 - [[Refutation and Rebuttal]]
 - [[Deliberate Practice Handbook|Deliberate Practice]]
+
+<!--nav-->
+---
+**Reading order (36/53):** ← Previous: [[Compare Two Impacts]] · [[Training and Drills MOC|Section index]] · Next: [[30-Second Weighing Drill]] →
+<!--/nav-->

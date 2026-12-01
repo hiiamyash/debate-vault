@@ -89,3 +89,8 @@ created: 2026-11-28
 - [[Counter Poisoning the Well|Countering Poisoning the Well]]
 - [[Inoculation Theory]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (9/65):** ← Previous: [[Ad Hominem Circumstantial Tu Quoque]] · [[Fallacies MOC|Section index]] · Next: [[Guilt by Association]] →
+<!--/nav-->

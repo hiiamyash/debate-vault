@@ -78,3 +78,8 @@ Personhood arguments structure debates from abortion rights to AI ethics, animal
 - [[AI Consciousness]]
 - [[Peter Singer and Modern Utilitarianism]]
 - [[Rights Theory - Negative vs Positive]]
+
+<!--nav-->
+---
+**Reading order (21/63):** ← Previous: [[Personal Identity]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Animal Minds]] →
+<!--/nav-->

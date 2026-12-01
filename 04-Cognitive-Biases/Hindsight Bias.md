@@ -75,3 +75,8 @@ Key moves:
 - [[Confirmation Bias]]
 - [[Fundamental Attribution Error]]
 - [[Anatomy of an Argument]]
+
+<!--nav-->
+---
+**Reading order (10/44):** ← Previous: [[Optimism Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Belief Perseverance]] →
+<!--/nav-->

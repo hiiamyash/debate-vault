@@ -83,3 +83,8 @@ Both methods operate on the principle that **direct confrontation triggers defen
 - [[Elaboration Likelihood Model]]
 - [[Multi-Step Socratic Traps|Socratic Questioning]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (21/29):** ← Previous: [[Arguing Across Moral Lines]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Persuading Hostile Crowds]] →
+<!--/nav-->

@@ -77,3 +77,8 @@ The constructive speech is the "skeleton" of the round. Every subsequent speech 
 - [[British Parliamentary]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[Extensions and Rebuttals]]
+
+<!--nav-->
+---
+**Reading order (1/21):** [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Setting the Frame Early]] →
+<!--/nav-->

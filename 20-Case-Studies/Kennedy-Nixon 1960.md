@@ -64,3 +64,8 @@ Kennedy succeeded because he fitted the medium and met the audience's main quest
 - [[Buckley-Vidal 1968]]
 - [[Audience Analysis]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (7/22):** ← Previous: [[Nehru-Patel Perspectives]] · [[Case Studies MOC|Section index]] · Next: [[Kennedy Nixon Presidential Debate 1960]] →
+<!--/nav-->

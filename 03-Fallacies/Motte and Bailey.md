@@ -82,3 +82,8 @@ created: 2026-11-28
 - [[Ad Hominem in Debate]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (33/65):** ← Previous: [[Moving Goalposts]] · [[Fallacies MOC|Section index]] · Next: [[Fallacy Fallacy]] →
+<!--/nav-->

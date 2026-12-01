@@ -108,3 +108,8 @@ Track these indicators over time:
 - [[Bayesian Intuition and Belief Updating]] — updating beliefs with evidence
 - [[Steelmanning|Steelmanning vs Strawmanning]] — defending the strongest case
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (10/23):** ← Previous: [[Principle of Charity]] · [[Foundations MOC|Section index]] · Next: [[Emotional Regulation]] →
+<!--/nav-->

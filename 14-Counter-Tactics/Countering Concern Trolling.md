@@ -59,3 +59,8 @@ The opponent uses phrases like "I worry that..." or "My concern is..." without o
 - Mitigation Arguments
 - [[Strategic Thinking]]
 - Troll and Bad Actor Handling
+
+<!--nav-->
+---
+**Reading order (26/33):** ← Previous: [[Countering Sealioning]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Appeals to Emotion]] →
+<!--/nav-->

@@ -88,3 +88,8 @@ created: 2026-11-28
 - [[Cialdini Principles]]
 - [[Availability Heuristic]]
 - [[Burden of Proof]]
+
+<!--nav-->
+---
+**Reading order (14/65):** ← Previous: [[Godwin Reductio Ad Hitlerum]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Popularity]] →
+<!--/nav-->

@@ -74,3 +74,8 @@ Take three headlines using relative risk. For each find or invent the base rate,
 - Related: [[Refuting Statistics Live]]
 - Related: [[Availability Heuristic]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (20/80):** ← Previous: [[Anchoring Numbers and Framing Statistics]] · [[Dark Arts MOC|Section index]] · Next: [[Source Laundering]] →
+<!--/nav-->

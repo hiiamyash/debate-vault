@@ -60,3 +60,8 @@ The opponent leads with a specific, vivid story; uses emotionally charged langua
 - [[Appeal to Emotion]]
 - [[Refutation and Rebuttal]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (27/33):** ← Previous: [[Countering Concern Trolling]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Emotional Manipulation]] →
+<!--/nav-->

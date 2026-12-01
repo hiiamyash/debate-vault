@@ -69,3 +69,8 @@ Attributions beyond these two should be checked against the printed texts before
 - [[Loaded Language - Euphemism and Dysphemism|Loaded Language]] — euphemism and dysphemism as frame weapons
 - [[Political Ideology Spectrum]] — how strict-father and nurturant-parent models map onto ideologies
 - [[Moral Foundations Theory]] — Haidt's moral-psychology cousin of Lakoff's family models
+
+<!--nav-->
+---
+**Reading order (59/63):** ← Previous: [[Post-Structuralism - Foucault and Derrida]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Philosophy of Technology - Autonomy]] →
+<!--/nav-->

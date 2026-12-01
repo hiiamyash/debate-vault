@@ -14,6 +14,68 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Thinkers: 48 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Ancient and classical
+1. [[Socrates]]
+2. [[Plato]]
+3. [[Aristotle]]
+4. [[Cicero]]
+5. [[Sun Tzu]]
+
+### Early modern
+6. [[Niccolò Machiavelli]]
+7. [[Thomas Hobbes]]
+8. [[John Locke]]
+9. [[David Hume]]
+10. [[Jean-Jacques Rousseau]]
+11. [[Adam Smith]]
+12. [[Edmund Burke]]
+13. [[Immanuel Kant]]
+14. [[Kant]]
+15. [[Jeremy Bentham]]
+16. [[John Stuart Mill]]
+17. [[Mill]]
+
+### 19th century
+18. [[Alexis de Tocqueville]]
+19. [[Karl Marx]]
+20. [[Arthur Schopenhauer]]
+21. [[Nietzsche]]
+22. [[Carl von Clausewitz]]
+
+### 20th century
+23. [[Friedrich Hayek]]
+24. [[Popper]]
+25. [[Hannah Arendt]]
+26. [[Isaiah Berlin]]
+27. [[John Rawls]]
+28. [[Robert Nozick]]
+29. [[Jürgen Habermas]]
+30. [[Michel Foucault]]
+31. [[Jacques Derrida]]
+32. [[Frantz Fanon]]
+33. [[Edward Said]]
+34. [[Mahatma Gandhi]]
+35. [[B.R. Ambedkar]]
+36. [[Nelson Mandela]]
+37. [[Saul Alinsky]]
+
+### Contemporary
+38. [[Amartya Sen]]
+39. [[Martha Nussbaum]]
+40. [[Peter Singer]]
+41. [[Judith Butler]]
+42. [[Kimberlé Crenshaw]]
+43. [[Jonathan Haidt]]
+44. [[Daniel Kahneman]]
+45. [[Amos Tversky]]
+46. [[Robert Cialdini]]
+47. [[Philip Tetlock]]
+48. [[Julia Galef]]
+
 ## All notes (48)
 
 - [[Adam Smith]] — Smith is quoted by both free-market and welfare-state advocates, and often misquoted

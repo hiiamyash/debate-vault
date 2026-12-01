@@ -102,3 +102,8 @@ Strategic applications include:
 - [[Validity vs Soundness]]
 - [[Propositions and Truth Values]]
 - [[Reductio ad Absurdum|Reductio Ad Absurdum]]
+
+<!--nav-->
+---
+**Reading order (6/28):** ← Previous: [[Modus Ponens]] · [[Formal Logic MOC|Section index]] · Next: [[Hypothetical Syllogism]] →
+<!--/nav-->

@@ -50,3 +50,8 @@ Recent replication attempts (e.g., Gignac & Zajenkowski, 2020; McIntosh et al., 
 - [[Confirmation Bias]]
 - [[Cognitive Biases MOC]]
 - [[The Debater's Mindset]]
+
+<!--nav-->
+---
+**Reading order (8/44):** ← Previous: [[Overconfidence Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Optimism Bias]] →
+<!--/nav-->

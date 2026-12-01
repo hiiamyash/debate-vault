@@ -60,3 +60,8 @@ Read [[Anatomy of an Argument]] to learn the parts of a single argument, then [[
 - [[Refutation and Rebuttal]]
 - [[Clash and Weighing]]
 - [[The Debater's Mindset]]
+
+<!--nav-->
+---
+**Reading order (1/23):** [[Foundations MOC|Section index]] · Next: [[The Landscape of Debate]] →
+<!--/nav-->

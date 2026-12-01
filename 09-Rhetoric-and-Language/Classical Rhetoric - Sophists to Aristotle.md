@@ -78,3 +78,8 @@ Every modern debate format implicitly draws on classical rhetoric. Recognizing t
 - [[Philosophy of Language - Wittgenstein]]
 - [[Definitions - Types and Fights]]
 - [[Classical Rhetoric - Sophists to Aristotle]] (this note)
+
+<!--nav-->
+---
+**Reading order (1/26):** [[Rhetoric and Language MOC|Section index]] · Next: [[Ethos Pathos Logos]] →
+<!--/nav-->

@@ -63,3 +63,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[BP Closing Half Strategy]]
 - [[WSDC World Championships]]
 - [[EUDC and Regional Championship Finals]]
+
+<!--nav-->
+---
+**Reading order (20/22):** ← Previous: [[WSDC World Championships]] · [[Case Studies MOC|Section index]] · Next: [[EUDC and Regional Championship Finals]] →
+<!--/nav-->

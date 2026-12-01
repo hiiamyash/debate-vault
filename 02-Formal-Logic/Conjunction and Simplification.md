@@ -172,3 +172,8 @@ In longer logical sequences, conjunction and simplification are building blocks:
 - [[Biconditional Introduction and Elimination]]
 - [[Existential Instantiation and Generalization]]
 - [[Universal Instantiation and Generalization]]
+
+<!--nav-->
+---
+**Reading order (9/28):** ← Previous: [[Disjunctive Syllogism]] · [[Formal Logic MOC|Section index]] · Next: [[Addition and Disjunctive Addition]] →
+<!--/nav-->

@@ -70,3 +70,8 @@ With six debaters you can still run a round-robin of short rounds. Use rotating 
 - [[Becoming a Good Judge]]
 - [[Finding Practice Partners and Communities]]
 - [[Tournament Preparation and Performance]]
+
+<!--nav-->
+---
+**Reading order (20/25):** ← Previous: [[Blind Debating and Side Switching]] · [[Judging and Coaching MOC|Section index]] · Next: [[Finding Practice Partners and Communities]] →
+<!--/nav-->

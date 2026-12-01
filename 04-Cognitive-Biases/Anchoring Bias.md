@@ -58,3 +58,8 @@ Generate your own estimate before hearing others', consider the opposite, and us
 - [[Loss Aversion]]
 - [[Cognitive Biases MOC]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (16/44):** ← Previous: [[Ostrich Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Framing Effects]] →
+<!--/nav-->

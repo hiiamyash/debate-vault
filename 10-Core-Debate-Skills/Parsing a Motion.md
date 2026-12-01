@@ -107,3 +107,8 @@ To evaluate motion parsing fairly:
 - Motions MOC - Map of motion types and examples
 - [[Identifying the Core Clash]] - How parsing enables clash identification
 - [[Debate Application - Language as Strategic Tool|Debate Application: Language as Strategic Tool]] - How motion parsing integrates with rhetoric
+
+<!--nav-->
+---
+**Reading order (3/68):** ← Previous: [[Motion Types and Classification]] · [[Core Debate Skills MOC|Section index]] · Next: [[Motion Analysis in 5 Minutes]] →
+<!--/nav-->

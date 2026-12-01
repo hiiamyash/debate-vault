@@ -64,3 +64,8 @@ Technology motions test a debater's ability to bridge technical literacy and nor
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Economics Motions]]
 - [[Law Justice Motions]]
+
+<!--nav-->
+---
+**Reading order (9/17):** ← Previous: [[Environment Motions]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Health and Bioethics]] →
+<!--/nav-->

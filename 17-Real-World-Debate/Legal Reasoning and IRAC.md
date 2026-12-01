@@ -64,3 +64,8 @@ Legal training sharpens definition and element-by-element analysis. Differences:
 > - [[Everyday Arguments and Relationships]]
 > - [[Political Communication]]
 > - [[Investigative Journalism and Interviewing]]
+
+<!--nav-->
+---
+**Reading order (30/44):** ← Previous: [[Expert Witnesses in Debate]] · [[Real World Debate MOC|Section index]] · Next: [[Topicality]] →
+<!--/nav-->

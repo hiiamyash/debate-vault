@@ -82,3 +82,8 @@ Judges rarely find that one side is 100% right and the other 100% wrong. Most ro
 - [[Refutation and Rebuttal]]
 - [[Clash and Weighing]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (62/68):** ← Previous: [[Choosing a Weighing Mechanism]] · [[Core Debate Skills MOC|Section index]] · Next: [[The So What Test and Why Ladder]] →
+<!--/nav-->

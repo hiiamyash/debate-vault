@@ -74,3 +74,8 @@ Notice the pull and ask whether you would agree without the earlier favour or st
 - Commitment and Consistency Bias
 - Reciprocity Norm
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (7/29):** ← Previous: [[Cialdini Principles]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Cialdini Principles - Social Proof and Authority]] →
+<!--/nav-->

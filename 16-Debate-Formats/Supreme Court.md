@@ -69,3 +69,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[Legal Reasoning and IRAC]]
 - [[Case Studies MOC|Case Studies]]
+
+<!--nav-->
+---
+**Reading order (31/32):** ← Previous: [[Extemporaneous Moot Court]] · [[Debate Formats MOC|Section index]] · Next: [[Ladies' Debate]] →
+<!--/nav-->

@@ -260,3 +260,8 @@ Link: [This outweighs their solvency on [metric]]
 - [[Argument Construction]]
 - [[Definitions]]
 - [[Burden of Proof vs Burden of Clash]]
+
+<!--nav-->
+---
+**Reading order (27/68):** ← Previous: [[Argumentation and Structure]] · [[Core Debate Skills MOC|Section index]] · Next: [[Argument Structuring]] →
+<!--/nav-->

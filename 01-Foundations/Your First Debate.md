@@ -62,3 +62,8 @@ The goal of your first round is to build "muscle memory." Once you have experien
 - [[Refutation and Rebuttal|Rebuttal]]
 - [[Constructing a Case]]
 - [[Judging and Coaching MOC]]
+
+<!--nav-->
+---
+**Reading order (23/23):** ← Previous: [[Anatomy of a Debate Round]] · [[Foundations MOC|Section index]]
+<!--/nav-->

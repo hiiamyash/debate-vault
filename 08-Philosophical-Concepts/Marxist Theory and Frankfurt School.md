@@ -113,3 +113,8 @@ Marxist and Frankfurt School frameworks power **structural critiques** in debate
 - [[Science and Values]]
 - [[Surveillance]]
 - [[Philosophy of Technology - Autonomy]]
+
+<!--nav-->
+---
+**Reading order (57/63):** ← Previous: [[Critical Theory Applications - Kritiks in Debate]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Post-Structuralism - Foucault and Derrida]] →
+<!--/nav-->

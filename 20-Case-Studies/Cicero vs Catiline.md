@@ -54,3 +54,8 @@ Lucius Sergius Catilina (Catiline), a patrician in debt, lost the consular elect
 - [[Rhetoric and Language MOC|Rhetoric-and-Language MOC]]
 - [[Debate Formats MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (2/22):** ← Previous: [[Socrates Trial]] · [[Case Studies MOC|Section index]] · Next: [[Lincoln-Douglas Debates 1858]] →
+<!--/nav-->

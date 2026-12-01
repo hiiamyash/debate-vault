@@ -77,3 +77,8 @@ Or in a POI: **Point of information: even if you have a history of pro-fossil fu
 - [[Appeal to Motive]]
 - [[Fallacy Fallacy]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (7/65):** ← Previous: [[Ad Hominem Circumstantial]] · [[Fallacies MOC|Section index]] · Next: [[Ad Hominem Circumstantial Tu Quoque]] →
+<!--/nav-->

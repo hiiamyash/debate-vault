@@ -80,3 +80,8 @@ The error occurs when the dichotomy is artificially narrowed—options beyond P 
 - [[Burden of Proof]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (4/65):** ← Previous: [[False Dilemma]] · [[Fallacies MOC|Section index]] · Next: [[Slippery Slope]] →
+<!--/nav-->

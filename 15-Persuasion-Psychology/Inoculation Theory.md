@@ -77,3 +77,8 @@ This creates **counterarguing capacity**—the audience's ability to resist pers
 - [[Backfire Effect]]
 - [[Persuasion vs Manipulation]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (10/29):** ← Previous: [[Cialdini Principles - Liking, Scarcity, and Unity]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Backfire Effect in Persuasion]] →
+<!--/nav-->

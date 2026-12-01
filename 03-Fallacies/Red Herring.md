@@ -83,3 +83,8 @@ created: 2026-11-28
 - [[Fallacies MOC]]
 - [[Countering Red Herrings]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (27/65):** ← Previous: [[Loaded Question]] · [[Fallacies MOC|Section index]] · Next: [[Whataboutism]] →
+<!--/nav-->

@@ -58,3 +58,8 @@ Against a proposal for mandatory disclosure of all donations: 'If the threshold 
 - [[Counter-Model and Counter-Proposal]]
 - [[Risk Management - High vs Low Variance]]
 - [[Advanced Refutation]]
+
+<!--nav-->
+---
+**Reading order (17/40):** ← Previous: [[Reverse Onus]] · [[Debate Tactics MOC|Section index]] · Next: [[Parallel Argument - By the Same Logic]] →
+<!--/nav-->

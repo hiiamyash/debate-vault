@@ -54,3 +54,8 @@ Choose a motion on a topic the group knows little about. Give 15 minutes of prep
 - [[Coaching Frameworks]]
 - [[Motivated Reasoning]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (19/25):** ← Previous: [[Partner and Group Training]] · [[Judging and Coaching MOC|Section index]] · Next: [[Mock Tournaments and Scrimmages]] →
+<!--/nav-->

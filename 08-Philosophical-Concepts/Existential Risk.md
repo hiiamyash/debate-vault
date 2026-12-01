@@ -82,3 +82,8 @@ X-risk arguments structure debates about military policy, biotechnology regulati
 - [[Utilitarianism]]
 - [[AI Consciousness]]
 - [[Transhumanism]]
+
+<!--nav-->
+---
+**Reading order (63/63):** ← Previous: [[Transhumanism]] · [[Philosophical Concepts MOC|Section index]]
+<!--/nav-->

@@ -135,3 +135,8 @@ Debaters operate under similar stakes—your reputation as a researcher and thin
 - [[Search Skills and Databases]]
 - [[Fair vs Unfair Definitions]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (20/68):** ← Previous: [[Evidence Cards and Tagging]] · [[Core Debate Skills MOC|Section index]] · Next: [[Mechanistic Evidence]] →
+<!--/nav-->

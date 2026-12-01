@@ -88,3 +88,8 @@ Key moves:
 - [[Overconfidence Effect]]
 - [[The Debater's Mindset]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (7/44):** ← Previous: [[Motivated Reasoning]] · [[Cognitive Biases MOC|Section index]] · Next: [[Dunning-Kruger Effect]] →
+<!--/nav-->

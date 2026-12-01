@@ -109,3 +109,8 @@ Your opponent can defeat game-theoretic framing by: (a) arguing that your payoff
 - [[Strategic Thinking]] — related tactic about case strategy
 - [[Anticipating Opponents and Pre-Empts]] — related tactic about foresight
 - [[Path to Victory - Round Strategy]] — related tactic about focus
+
+<!--nav-->
+---
+**Reading order (34/40):** ← Previous: [[Time Allocation and Strategic Dropping]] · [[Debate Tactics MOC|Section index]] · Next: [[Judge Adaptation]] →
+<!--/nav-->

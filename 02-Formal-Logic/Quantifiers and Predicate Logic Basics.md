@@ -163,3 +163,8 @@ This allows formalizing **causal mechanisms** with multiple actors:
 - [[Spotting Invalid Structure in Speeches]]
 - [[Burden of Proof and Negative Claims]]
 - [[Topicality]]
+
+<!--nav-->
+---
+**Reading order (15/28):** ← Previous: [[Categorical Syllogisms]] · [[Formal Logic MOC|Section index]] · Next: [[Universal Instantiation and Generalization]] →
+<!--/nav-->

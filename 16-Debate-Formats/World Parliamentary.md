@@ -73,3 +73,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Asian Parliamentary and Australs|Asian Parliamentary]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (14/32):** ← Previous: [[Indian and Regional Formats]] · [[Debate Formats MOC|Section index]] · Next: [[Parliamentary Impromptu Mechanics]] →
+<!--/nav-->

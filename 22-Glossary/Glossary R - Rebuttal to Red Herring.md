@@ -140,3 +140,8 @@ This glossary section covers key terms from **Rebuttal** to **Red Herring**. Eac
 - [[Four-Step Refutation]]
 - [[Weighing Metrics]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (23/39):** ← Previous: [[Glossary Q - Quality to Quote Mining]] · [[Glossary MOC|Section index]] · Next: [[Glossary S - Signpost to Straw Man]] →
+<!--/nav-->

@@ -69,3 +69,8 @@ Learn the main biases so that you can both guard against them and expect them in
 - [[Anchoring Bias]]
 - [[Availability Heuristic]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (1/44):** [[Cognitive Biases MOC|Section index]] · Next: [[System 1 vs System 2 Thinking]] →
+<!--/nav-->

@@ -141,3 +141,8 @@ Especially for impacts, use confidence intervals: “There’s a 50–70% chance
 - [[Intellectual Humility and Curiosity]] — growth mindset for debaters
 - [[Evidence Ethics]] — honest preparation and citation
 - [[What Is Debate]] — distinguishing debate from argument, discussion, dialogue, negotiation
+
+<!--nav-->
+---
+**Reading order (19/23):** ← Previous: [[Argument Mapping]] · [[Foundations MOC|Section index]] · Next: [[Speaking Fundamentals for Complete Beginners]] →
+<!--/nav-->

@@ -56,3 +56,8 @@ When you must build the other side you see which of your own arguments is weakes
 
 ## Worked variation: switching mid-way
 After the 30 minutes, pick the argument from the case you like least and deliver it aloud for 90 seconds as if you believed it. Ask a partner to rate how persuasive you were. The result shows how well you understand the other view, and often reveals an argument you would add to your own case.
+
+<!--nav-->
+---
+**Reading order (20/53):** ← Previous: [[Argument Mapping Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Both-Sides Drill]] →
+<!--/nav-->

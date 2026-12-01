@@ -84,3 +84,8 @@ In a two-on-two round each partner carries half of the case, so division of labo
 - [[Parliamentary Impromptu Mechanics]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (11/32):** ← Previous: [[American Parliamentary APDA and NPDA]] · [[Debate Formats MOC|Section index]] · Next: [[Indian Parliamentary Debate]] →
+<!--/nav-->

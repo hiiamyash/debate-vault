@@ -63,3 +63,8 @@ The same lesson applies to coaches: summarise feedback into three points. See [[
 > - [[Everyday Arguments and Relationships]]
 > - [[Judge Decision Process and Ballots]]
 > - [[Public Speaking]]
+
+<!--nav-->
+---
+**Reading order (5/25):** ← Previous: [[Flowing as a Judge]] · [[Judging and Coaching MOC|Section index]] · Next: [[Common Judging Biases]] →
+<!--/nav-->

@@ -59,3 +59,8 @@ The opponent raises objections based on narrow interpretations of debate rules, 
 - [[Refutation and Rebuttal]]
 - [[Frame Control - Controlling the Question]]
 - [[Legitimate Burden Shifts]]
+
+<!--nav-->
+---
+**Reading order (21/33):** ← Previous: [[Countering Extension Abuses]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Ad Hominem]] →
+<!--/nav-->

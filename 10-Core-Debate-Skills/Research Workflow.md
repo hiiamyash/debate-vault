@@ -105,3 +105,8 @@ Debaters who research haphazardly build cases on cherry-picked studies that coll
 - [[Case Files for Common Topics]]
 - [[AI Tools in Research]]
 - [[Current Affairs Habit]]
+
+<!--nav-->
+---
+**Reading order (14/68):** ← Previous: [[Research and Preparation]] · [[Core Debate Skills MOC|Section index]] · Next: [[Search Skills and Databases]] →
+<!--/nav-->

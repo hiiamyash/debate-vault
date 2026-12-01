@@ -65,3 +65,8 @@ Beginners need structure; advanced debaters need autonomy. Review progress each 
 > - [[Everyday Arguments and Relationships]]
 > - [[Practice Session Design]]
 > - [[Building a Debate Club from Scratch]]
+
+<!--nav-->
+---
+**Reading order (14/25):** ← Previous: [[Coaching and Training Others]] · [[Judging and Coaching MOC|Section index]] · Next: [[Coaching Frameworks]] →
+<!--/nav-->

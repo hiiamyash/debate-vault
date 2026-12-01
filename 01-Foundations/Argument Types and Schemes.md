@@ -206,3 +206,8 @@ The debate becomes more substantive because both sides are engaging with the log
 - [[Burdens and Presumptions]] — who bears the burden of proof across different argument types
 - [[Clash and Weighing]] — comparing arguments based on their scheme-type strengths
 - [[Fallacy Spotting]] — how argument schemes overlap with common fallacies
+
+<!--nav-->
+---
+**Reading order (16/23):** ← Previous: [[Reasoning Types and Validity]] · [[Foundations MOC|Section index]] · Next: [[Burdens and Presumptions]] →
+<!--/nav-->

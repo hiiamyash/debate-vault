@@ -104,3 +104,8 @@ To evaluate teleological argument claims fairly:
 - [[Problem of Evil]] - The main objection to theistic conclusions
 - [[Faith vs Reason]] - How teleological arguments interact with religious epistemology
 - [[Deontology]] - How philosophical framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (29/63):** ← Previous: [[Existence of God - Cosmological Argument]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Existence of God - Ontological Argument]] →
+<!--/nav-->

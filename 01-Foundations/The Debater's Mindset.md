@@ -61,3 +61,8 @@ In a high-pressure competitive environment, ego is the greatest enemy of growth.
 - [[Judging and Coaching MOC]]
 - [[Cognitive Biases MOC]]
 - [[Your First Debate]]
+
+<!--nav-->
+---
+**Reading order (5/23):** ← Previous: [[History of Debate]] · [[Foundations MOC|Section index]] · Next: [[Growth Mindset and Deliberate Practice]] →
+<!--/nav-->

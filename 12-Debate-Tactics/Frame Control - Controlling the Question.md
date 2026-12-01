@@ -96,3 +96,8 @@ Your opponent can defeat frame control by: (a) arguing that your frame is arbitr
 - [[Redefinition and Definitional Drift]] — similar concept from Dark Arts
 - [[Path to Victory - Round Strategy]] — related tactic about focus
 - [[Reading the Room - Judge and Audience]] — related tactic about adaptation
+
+<!--nav-->
+---
+**Reading order (7/40):** ← Previous: [[Frame Control]] · [[Debate Tactics MOC|Section index]] · Next: [[Reframing Attacks into Support]] →
+<!--/nav-->

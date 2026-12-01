@@ -108,3 +108,8 @@ To evaluate motion type classification fairly:
 - Motions MOC - Map of motion types and examples
 - [[Debate Application - Language as Strategic Tool|Debate Application: Language as Strategic Tool]] - How motion analysis integrates with rhetoric
 - [[Motion Types and Classification]] (this note)
+
+<!--nav-->
+---
+**Reading order (2/68):** ← Previous: [[Understanding Motions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Parsing a Motion]] →
+<!--/nav-->

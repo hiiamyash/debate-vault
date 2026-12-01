@@ -64,3 +64,8 @@ Solo practice can make mistakes permanent if you never get feedback. Aim to get 
 > - [[Everyday Arguments and Relationships]]
 > - [[Daily 30-Minute Routine]]
 > - [[Impromptu Speaking Drills]]
+
+<!--nav-->
+---
+**Reading order (1/53):** [[Training and Drills MOC|Section index]] · Next: [[Daily 30-Minute Routine]] →
+<!--/nav-->

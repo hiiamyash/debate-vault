@@ -81,3 +81,8 @@ Key moves:
 - [[Inoculation Theory]]
 - [[Refutation and Rebuttal]]
 - [[The Debater's Mindset]]
+
+<!--nav-->
+---
+**Reading order (11/44):** ← Previous: [[Hindsight Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Choice Supportive Bias]] →
+<!--/nav-->

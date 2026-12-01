@@ -77,3 +77,8 @@ AI consciousness arguments structure contemporary debates about artificial moral
 - [[Existential Risk]]
 - [[Longtermism]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (23/63):** ← Previous: [[Animal Minds]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Free Will and Determinism]] →
+<!--/nav-->

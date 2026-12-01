@@ -56,3 +56,8 @@ Sudden agreement after extended conflict. Phrases like "We don't dispute that...
 - [[Kill Shot Technique]]
 - [[Crystallization]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (29/40):** ← Previous: [[Getting Concessions - Small Safe Agreements]] · [[Debate Tactics MOC|Section index]] · Next: [[Legitimate Burden Shifts]] →
+<!--/nav-->

@@ -145,3 +145,8 @@ created: 2026-11-28
 - [[Evidence Cards and Tagging]]
 - [[Building a Personal Knowledge Base]]
 - [[Motion Analysis in 5 Minutes]]
+
+<!--nav-->
+---
+**Reading order (25/68):** ← Previous: [[Case Files for Common Topics]] · [[Core Debate Skills MOC|Section index]] · Next: [[Argumentation and Structure]] →
+<!--/nav-->

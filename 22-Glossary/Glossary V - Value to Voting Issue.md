@@ -143,3 +143,8 @@ This glossary section covers key terms from **Value** to **Voting Issue**. Each 
 - [[Value Debate Specifics|Value Debate MOC]]
 - [[Weighing and Impact Calculation|Voting Standards]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (27/39):** ← Previous: [[Glossary U - Uniqueness to Utilitarianism]] · [[Glossary MOC|Section index]] · Next: [[Glossary W - Whip to Whataboutism]] →
+<!--/nav-->

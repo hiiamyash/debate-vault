@@ -84,3 +84,8 @@ This applies to judges, opponents, and public audiences alike. In competitive de
 - [[Moral Foundations Theory]]
 - [[Source Credibility and Likeability]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (12/29):** ← Previous: [[Backfire Effect in Persuasion]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Audience Adaptation by Setting]] →
+<!--/nav-->

@@ -107,3 +107,8 @@ Understanding propositions and truth values allows debaters to:
 - [[Truth Tables and Logical Equivalences|Truth Tables]]
 - [[Modus Ponens]]
 - [[Aristotle]]
+
+<!--nav-->
+---
+**Reading order (1/28):** [[Formal Logic MOC|Section index]] · Next: [[Validity vs Soundness]] →
+<!--/nav-->

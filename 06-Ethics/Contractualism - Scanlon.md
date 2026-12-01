@@ -85,3 +85,8 @@ In **ethical debates**, Scanlon shifts the question from "What produces the best
 - [[Kantian Deontology]] - Formal universalizability vs substantive rejectability
 - [[Doctrine of Double Effect]] - Scanlon's account differs from traditional DDE
 - [[Rights-Based Theories]] - Contractualism grounds rights in non-rejectability
+
+<!--nav-->
+---
+**Reading order (28/38):** ← Previous: [[Contractualism - Rawls]] · [[Ethics MOC|Section index]] · Next: [[Ubuntu, Buddhist, Hindu, Islamic, Indigenous Ethics]] →
+<!--/nav-->

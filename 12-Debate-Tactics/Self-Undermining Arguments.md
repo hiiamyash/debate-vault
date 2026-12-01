@@ -56,3 +56,8 @@ Write twelve sweeping claims (for example 'nothing is certain'). Test each again
 - [[Moral Relativism]]
 - [[Special Pleading]]
 - [[Parallel Argument - By the Same Logic]]
+
+<!--nav-->
+---
+**Reading order (15/40):** ← Previous: [[Dilemma Arguments]] · [[Debate Tactics MOC|Section index]] · Next: [[Reverse Onus]] →
+<!--/nav-->

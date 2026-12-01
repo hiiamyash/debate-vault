@@ -66,3 +66,8 @@ To resist halo effects in debate judgment:
 - [[Dunning-Kruger Effect]] - Incompetence creating unexpected halos
 - [[Anchoring Bias]] - Initial impression anchoring later evaluation
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (22/44):** ← Previous: [[Negativity Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Fundamental Attribution Error]] →
+<!--/nav-->

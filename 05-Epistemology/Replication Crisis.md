@@ -102,3 +102,8 @@ Replication failures stem from multiple, interacting sources:
 - [[Scientific Method and Falsifiability]]
 - [[Scientific Method and Falsifiability|Popper's Falsifiability]]
 - [[Hume's Guillotine]]
+
+<!--nav-->
+---
+**Reading order (16/22):** ← Previous: [[Paradigms and Research Programs]] · [[Epistemology MOC|Section index]] · Next: [[Relativism vs Objectivity]] →
+<!--/nav-->

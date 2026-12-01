@@ -62,3 +62,8 @@ The bias operates through three cues:
 - [[In-Group Bias]]
 - [[Social Proof Bias]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (28/44):** ← Previous: [[Social Proof Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Scarcity Effect]] →
+<!--/nav-->

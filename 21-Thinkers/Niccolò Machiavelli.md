@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Niccolò Machiavelli'
 - Britannica, 'Niccolò Machiavelli'
 - Machiavelli, The Prince (Gutenberg), chs. 15, 17, 18
+
+<!--nav-->
+---
+**Reading order (6/48):** ← Previous: [[Sun Tzu]] · [[Thinkers MOC|Section index]] · Next: [[Thomas Hobbes]] →
+<!--/nav-->

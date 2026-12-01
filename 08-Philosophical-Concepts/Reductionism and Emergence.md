@@ -78,3 +78,8 @@ Emergence arguments structure debates about collective agency, institutional pow
 - [[Consciousness and the Hard Problem]]
 - [[Nature of Reality]]
 - [[AI Consciousness]]
+
+<!--nav-->
+---
+**Reading order (14/63):** ← Previous: [[Scientific Realism vs Instrumentalism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Nature of Reality]] →
+<!--/nav-->

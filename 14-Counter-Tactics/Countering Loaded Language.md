@@ -59,3 +59,8 @@ The opponent consistently uses emotionally loaded terms, euphemisms, or framing 
 - [[Framing and Reframing]]
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
+
+<!--nav-->
+---
+**Reading order (9/33):** ← Previous: [[Countering Moving Goalposts]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Leading Questions]] →
+<!--/nav-->

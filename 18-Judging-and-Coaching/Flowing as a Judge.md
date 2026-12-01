@@ -68,3 +68,8 @@ Spreadsheets and flowing apps work, but you must be able to type as fast as spea
 > - [[Judge Decision Process and Ballots]]
 > [[]]
 > - [[Panel Adjudication Dynamics]]
+
+<!--nav-->
+---
+**Reading order (4/25):** ← Previous: [[Judge Decision Process and Ballots]] · [[Judging and Coaching MOC|Section index]] · Next: [[What Judges Actually Remember]] →
+<!--/nav-->

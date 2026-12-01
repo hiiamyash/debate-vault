@@ -57,3 +57,8 @@ Claim: 'Cutting taxes on investment raises wages.' Attack the mechanism: 'It req
 - [[Attacking Warrants]]
 - [[Evidence and Statistics]]
 - [[Argument Construction]]
+
+<!--nav-->
+---
+**Reading order (21/68):** ← Previous: [[Evidence Ethics]] · [[Core Debate Skills MOC|Section index]] · Next: [[Building a Personal Knowledge Base]] →
+<!--/nav-->

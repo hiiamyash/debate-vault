@@ -96,3 +96,8 @@ A question is begging when its answer is the very thing the debate is about. The
 - Similar: [[Stratagem 6 - Disguised Petitio Principii|Stratagem 6: Disguised Petitio Principii]], [[Stratagem 10 - Exploit the No|Stratagem 10: Exploit the No]]
 - Fallacy: [[Begging the Question]]
 - Concept: [[Burden of Proof]]
+
+<!--nav-->
+---
+**Reading order (64/80):** ← Previous: [[Stratagem 21 - Meet Sophistry with Sophistry]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 23 - Provoke Contradiction and Exaggeration]] →
+<!--/nav-->

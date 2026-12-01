@@ -126,3 +126,8 @@ created: 2026-11-29
 - [[Logic Terms Master Index]]
 - [[Master Glossary Cross-Reference]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (35/39):** ← Previous: [[Philosophy Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Economic Terms Master Index]] →
+<!--/nav-->

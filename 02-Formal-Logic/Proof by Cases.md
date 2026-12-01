@@ -132,3 +132,8 @@ Since these cases are exhaustive (assuming the trichotomy holds), the strategy i
 - [[Translating Natural Language to Logical Form]]
 - [[Spotting Invalid Structure in Speeches]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (18/28):** ← Previous: [[Existential Instantiation and Generalization]] · [[Formal Logic MOC|Section index]] · Next: [[Conditional Proof]] →
+<!--/nav-->

@@ -122,3 +122,8 @@ A middle ground: testifying is default-justified unless defeaters are present, b
 - [[Evidence Hierarchy]]
 - [[Scientific Method and Falsifiability]]
 - [[Hume's Guillotine]]
+
+<!--nav-->
+---
+**Reading order (10/22):** ← Previous: [[Pragmatism]] · [[Epistemology MOC|Section index]] · Next: [[Scientific Method and Falsifiability]] →
+<!--/nav-->

@@ -123,3 +123,8 @@ Debaters, judges, and audiences constantly confuse "this argument makes sense" (
 - [[Syllogism]]
 - [[Propositions and Truth Values]]
 - [[Reductio ad Absurdum|Reductio Ad Absurdum]]
+
+<!--nav-->
+---
+**Reading order (2/28):** ← Previous: [[Propositions and Truth Values]] · [[Formal Logic MOC|Section index]] · Next: [[Truth Tables and Logical Equivalences]] →
+<!--/nav-->

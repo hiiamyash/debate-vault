@@ -72,3 +72,8 @@ Deliver the same 60-second speech three times: neutral, one beat of cold anger, 
 - Related: [[Self-Armor - Immunity to Psychological Attacks]]
 - Related: [[Moral Foundations Theory]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (28/80):** ← Previous: [[Status and Dominance - Voice, Posture, Space]] · [[Dark Arts MOC|Section index]] · Next: [[Psychological Warfare]] →
+<!--/nav-->

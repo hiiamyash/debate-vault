@@ -98,3 +98,8 @@ Skepticism is the **philosopher's weapon** for defending intellectual humility a
 - [[Pragmatism]]
 - [[Hume's Guillotine]]
 - [[Skepticism|Skepticism on Doubt and Knowledge]]
+
+<!--nav-->
+---
+**Reading order (5/22):** ← Previous: [[Reliabilism]] · [[Epistemology MOC|Section index]] · Next: [[Rationalism]] →
+<!--/nav-->

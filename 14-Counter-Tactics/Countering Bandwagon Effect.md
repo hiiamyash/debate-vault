@@ -58,3 +58,8 @@ The opponent cites polls, popularity metrics, "everyone agrees," "the public wan
 - Mechanistic Evidence
 - [[Pre-emption in Debate]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (17/33):** ← Previous: [[Countering Anchoring]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Gish Gallop]] →
+<!--/nav-->

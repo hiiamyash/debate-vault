@@ -56,3 +56,8 @@ The bias operates through three linked mechanisms:
 - Endowment Effect
 - [[Confirmation Bias]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (14/44):** ← Previous: [[Sunk Cost Fallacy]] · [[Cognitive Biases MOC|Section index]] · Next: [[Ostrich Effect]] →
+<!--/nav-->

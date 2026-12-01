@@ -72,3 +72,8 @@ In any judged format with competent adjudication, this is an **auto-loss tactic*
 - Stratagem: [[Stratagem 18 - Interrupt, Break, Divert|Stratagem 18 - Interrupt and Divert]]
 - Concept: [[Rules-Based Exploitation]]
 - Skill: [[Advanced Questioning]]
+
+<!--nav-->
+---
+**Reading order (60/80):** ← Previous: [[Stratagem 17 - Escape Through Subtle Distinction]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 19 - Make It General When Asked Specific]] →
+<!--/nav-->

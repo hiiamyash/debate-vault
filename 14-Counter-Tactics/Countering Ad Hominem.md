@@ -58,3 +58,8 @@ The opponent shifts from argument to biography; uses phrases like "You can't tru
 - [[Refutation and Rebuttal]]
 - [[Pre-emption in Debate]]
 - [[Ethos Pathos Logos]]
+
+<!--nav-->
+---
+**Reading order (22/33):** ← Previous: [[Countering Rule-Lawyering]] · [[Counter Tactics MOC|Section index]] · Next: [[Counter Poisoning the Well]] →
+<!--/nav-->

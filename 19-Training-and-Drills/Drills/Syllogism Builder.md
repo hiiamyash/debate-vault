@@ -81,3 +81,8 @@ To master the construction of valid categorical syllogisms, ensuring your core a
 - [[Formal Logic MOC|Formal Logic]]
 - [[Argument Construction]]
 - [[Validity vs Soundness]]
+
+<!--nav-->
+---
+**Reading order (17/53):** ← Previous: [[Conditional Reasoning Puzzles]] · [[Training and Drills MOC|Section index]] · Next: [[Fallacy Spotting]] →
+<!--/nav-->

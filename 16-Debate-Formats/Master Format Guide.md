@@ -79,3 +79,8 @@ See Understanding Judges.
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[Oxford Union Style]]
 - [[Moot Court]]
+
+<!--nav-->
+---
+**Reading order (1/32):** [[Debate Formats MOC|Section index]] · Next: [[Format Comparison and Choosing Your Path]] →
+<!--/nav-->

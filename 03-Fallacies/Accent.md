@@ -113,3 +113,8 @@ Accent is persuasive because:
 - Accent (rhetoric) - The deliberate placement of emphasis for persuasive effect
 - [[Framing and Reframing]] - How emphasis shapes perception
 - [[Persuasion Psychology Master Framework]] - Understanding how emphasis interacts with cognitive processing
+
+<!--nav-->
+---
+**Reading order (37/65):** ← Previous: [[Amphiboly]] · [[Fallacies MOC|Section index]] · Next: [[Fallacy of Composition]] →
+<!--/nav-->

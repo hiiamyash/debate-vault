@@ -65,3 +65,8 @@ Most people who seem hostile are tired, scared or performing for a group. Giving
 > - [[Everyday Arguments and Relationships]]
 > - [[Quote-Tweets and Ratio Culture]]
 > - [[Double-Crux Technique]]
+
+<!--nav-->
+---
+**Reading order (25/44):** ← Previous: [[Blowback Dynamics and Streisand Effect]] · [[Real World Debate MOC|Section index]] · Next: [[When Not to Debate]] →
+<!--/nav-->

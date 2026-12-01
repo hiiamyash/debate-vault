@@ -96,3 +96,8 @@ Equivocation works because:
 - Walton, D. (1996). *Argumentation Schemes*. Cambridge University Press.
 - Johnson, R. H. (2006). *Manifest Rationality*. Routledge.
 - Govier, T. (2010). *A Practical Study of Argumentation*. Cengage Learning.
+
+<!--nav-->
+---
+**Reading order (35/65):** ← Previous: [[Fallacy Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[Amphiboly]] →
+<!--/nav-->

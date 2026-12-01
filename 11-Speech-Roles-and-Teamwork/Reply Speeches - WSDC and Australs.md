@@ -128,3 +128,8 @@ In World Schools Debating (WSDC) and Asian Parliamentary/Australs formats, the *
 - [[Extensions in BP Closing Half]]
 - [[Team-Line Consistency]]
 - [[Prep-Time Communication]]
+
+<!--nav-->
+---
+**Reading order (11/21):** ← Previous: [[Whip and Reply]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Final Speech Craft - Vision, Emotion, Logic]] →
+<!--/nav-->

@@ -124,3 +124,8 @@ Richards wrote during the Modernist period, questioning traditional literary val
 - [[Speech Acts - Austin]] — performative function of language
 - [[Framing and Reframing]] — strategic language choices
 - [[What Is Debate]] — distinguishing debate from argument
+
+<!--nav-->
+---
+**Reading order (8/26):** ← Previous: [[Burke and Dramatism]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Pinker - Style and Clarity]] →
+<!--/nav-->

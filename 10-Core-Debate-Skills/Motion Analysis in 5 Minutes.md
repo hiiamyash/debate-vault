@@ -116,3 +116,8 @@ Unstructured prep produces scattered arguments, missed definitions, and no coher
 - [[Case Architecture]]
 - [[Parsing a Motion]]
 - [[Motion Types and Classification]]
+
+<!--nav-->
+---
+**Reading order (4/68):** ← Previous: [[Parsing a Motion]] · [[Core Debate Skills MOC|Section index]] · Next: [[Spotting Hidden Premises in Motions]] →
+<!--/nav-->

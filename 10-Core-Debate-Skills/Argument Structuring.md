@@ -102,3 +102,8 @@ Unstructured arguments are the primary cause of judge confusion. Even a brillian
 - [[Argument Types and Schemes]]
 - [[Motion Analysis in 5 Minutes]]
 - [[Four-Step Refutation]]
+
+<!--nav-->
+---
+**Reading order (28/68):** ← Previous: [[Argument Construction]] · [[Core Debate Skills MOC|Section index]] · Next: [[Choosing Arguments]] →
+<!--/nav-->

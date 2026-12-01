@@ -73,3 +73,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Parliamentary Impromptu Mechanics]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (10/32):** ← Previous: [[Asian Parliamentary and Australs]] · [[Debate Formats MOC|Section index]] · Next: [[Canadian Parliamentary]] →
+<!--/nav-->

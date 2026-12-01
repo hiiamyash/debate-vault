@@ -14,6 +14,41 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Judging and Coaching: 25 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Judging
+1. [[Becoming a Good Judge]]
+2. [[Understanding Judges]]
+3. [[Judge Decision Process and Ballots]]
+4. [[Flowing as a Judge]]
+5. [[What Judges Actually Remember]]
+6. [[Common Judging Biases]]
+7. [[Judge Ethics and Neutrality]]
+8. [[Panel Adjudication Dynamics]]
+9. [[Writing Useful Feedback]]
+10. [[Writing for the Judge]]
+11. [[Adjudication Core and Judge Recruitment]]
+
+### Coaching
+12. [[Judging and Coaching Master Guide]]
+13. [[Coaching and Training Others]]
+14. [[Coaching Beginners vs Advanced Debaters]]
+15. [[Coaching Frameworks]]
+16. [[Practice Session Design]]
+17. [[Deliberate Practice for Coaches]]
+18. [[Partner and Group Training]]
+19. [[Blind Debating and Side Switching]]
+20. [[Mock Tournaments and Scrimmages]]
+21. [[Finding Practice Partners and Communities]]
+
+### Running a club and events
+22. [[Building a Debate Club from Scratch]]
+23. [[Club Culture and Burnout Prevention]]
+24. [[Equity Policies and Safe Spaces]]
+25. [[Running Tournaments and Tabulation]]
+
 ## All notes (25)
 
 - [[Adjudication Core and Judge Recruitment]] — Adjudication core and judge recruitment ensures that tournament judging panels have the knowledge, skills, and ethical...

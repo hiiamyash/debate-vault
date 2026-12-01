@@ -57,3 +57,8 @@ The bias operates through three avoidance mechanisms:
 - [[Negativity Bias]]
 - [[Availability Heuristic]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (15/44):** ← Previous: [[Status Quo Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Anchoring Bias]] →
+<!--/nav-->

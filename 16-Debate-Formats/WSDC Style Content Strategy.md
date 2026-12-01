@@ -71,3 +71,8 @@ Judges score each speech, then decide which team won. Marks are informative, but
 - [[Delivery and Style]]
 - [[Refutation and Rebuttal]]
 - [[Understanding Judges]]
+
+<!--nav-->
+---
+**Reading order (8/32):** ← Previous: [[World Schools Debating Championships]] · [[Debate Formats MOC|Section index]] · Next: [[Asian Parliamentary and Australs]] →
+<!--/nav-->

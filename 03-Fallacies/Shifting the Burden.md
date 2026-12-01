@@ -74,3 +74,8 @@ In cross-ex: **"Your opening statement puts the burden on us to refute your clai
 - [[Burdens and Presumptions]]
 - [[Fallacies MOC]]
 - Core Debate Skills MOC: Burden of Proof
+
+<!--nav-->
+---
+**Reading order (29/65):** ← Previous: [[Whataboutism]] · [[Fallacies MOC|Section index]] · Next: [[Special Pleading]] →
+<!--/nav-->

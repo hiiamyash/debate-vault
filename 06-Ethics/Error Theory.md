@@ -85,3 +85,8 @@ To evaluate error theory claims fairly:
 - [[Expressivism]] - A non-cognitive alternative
 - [[Moral Relativism]] - Another anti-realist position worth contrasting
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (35/38):** ← Previous: [[Moral Relativism]] · [[Ethics MOC|Section index]] · Next: [[Expressivism]] →
+<!--/nav-->

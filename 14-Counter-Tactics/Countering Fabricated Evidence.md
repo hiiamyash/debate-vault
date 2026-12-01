@@ -63,3 +63,8 @@ The opponent cites:
 - [[Countering Gish Gallop]]
 - [[Pre-emption in Debate]]
 - [[Definitions|Definition Analysis]]
+
+<!--nav-->
+---
+**Reading order (14/33):** ← Previous: [[Countering Cherry-Picked Statistics]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Authority Fallacies]] →
+<!--/nav-->

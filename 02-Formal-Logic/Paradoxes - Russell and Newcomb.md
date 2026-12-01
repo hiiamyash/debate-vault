@@ -200,3 +200,8 @@ Almost every **deterrence**, **commitment**, and **signaling** argument in debat
 - [[Game-Theoretic Framing|Game Theory for Debaters]]
 - Credible Commitment
 - Time Inconsistency
+
+<!--nav-->
+---
+**Reading order (28/28):** ← Previous: [[Paradoxes - Liar and Sorites]] · [[Formal Logic MOC|Section index]]
+<!--/nav-->

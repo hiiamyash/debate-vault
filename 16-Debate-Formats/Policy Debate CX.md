@@ -67,3 +67,8 @@ Judges evaluate based on **Stock Issues** (topicality, harms, inherency, solvenc
 - [[Understanding Motions]]
 - [[Refutation and Rebuttal]]
 - [[Policy Stock Issues and Topicality|Stock Issues and Topicality]]
+
+<!--nav-->
+---
+**Reading order (16/32):** ← Previous: [[Parliamentary Impromptu Mechanics]] · [[Debate Formats MOC|Section index]] · Next: [[Policy-Format]] →
+<!--/nav-->

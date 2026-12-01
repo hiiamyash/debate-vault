@@ -73,3 +73,8 @@ Write six double binds for six motions. For each, produce a one-sentence third o
 - Related: [[Stratagem 13 - Contrast Pair]]
 - Related: [[Advanced Questioning]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (13/80):** ← Previous: [[Strategic Vagueness and Weasel Words]] · [[Dark Arts MOC|Section index]] · Next: [[Thought-Terminating Clichés and Soundbites]] →
+<!--/nav-->

@@ -55,3 +55,8 @@ Key terms in this range, each with a short definition and a note on how it matte
 - [[Glossary A-Z]]
 - [[Glossary MOC]]
 - [[Glossary Master Index]]
+
+<!--nav-->
+---
+**Reading order (13/39):** ← Previous: [[Glossary G - Gish Gallop to Guilt by Association]] · [[Glossary MOC|Section index]] · Next: [[Glossary I - Impact to Inoculation]] →
+<!--/nav-->

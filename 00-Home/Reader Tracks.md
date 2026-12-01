@@ -249,3 +249,8 @@ created: 2026-11-28
 - [[Debate Lord Code]]
 - [[Training and Drills MOC]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (5/9):** ← Previous: [[Debate Myths Debunked]] · [[Home]] · Next: [[Debater Learning Map]] →
+<!--/nav-->

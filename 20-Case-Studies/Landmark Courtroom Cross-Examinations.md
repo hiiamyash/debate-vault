@@ -65,3 +65,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Source Types and Credibility|Source Credibility]]
 - [[Attacking Evidence]]
 - [[Handling Q&A Under Pressure|Handling Hostile Questions]]
+
+<!--nav-->
+---
+**Reading order (16/22):** ← Previous: [[Oxford Union Modern Debates]] · [[Case Studies MOC|Section index]] · Next: [[Workplace Negotiation Case Studies]] →
+<!--/nav-->

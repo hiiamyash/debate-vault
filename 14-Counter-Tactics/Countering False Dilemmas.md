@@ -58,3 +58,8 @@ The opponent uses phrases like "you must choose between," "it's either X or Y," 
 - [[Straw Man]]
 - [[Refutation and Rebuttal]]
 - [[Definitions|Definition Analysis]]
+
+<!--nav-->
+---
+**Reading order (5/33):** ← Previous: [[Countering Red Herrings]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Slippery Slopes]] →
+<!--/nav-->

@@ -80,3 +80,8 @@ Keep a short pre-round checklist: 'What would I say if I were wrong?' See [[Debi
 - [[Biases Affecting Your Opponent]]
 - [[Debiasing - Consider the Opposite|Debiasing: Consider the Opponent]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (37/44):** ← Previous: [[Terror Management Theory]] · [[Cognitive Biases MOC|Section index]] · Next: [[Biases Affecting Your Judge]] →
+<!--/nav-->

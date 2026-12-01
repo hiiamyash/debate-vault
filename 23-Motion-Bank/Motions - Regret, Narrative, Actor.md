@@ -117,3 +117,8 @@ This theme encompasses motions that use the Tournament of Honor (TH) framing str
 - [[Economics Motions]]
 - [[Technology AI Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (17/17):** ← Previous: [[Motions - Sport]] · [[Motion Bank MOC|Section index]]
+<!--/nav-->

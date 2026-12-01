@@ -204,3 +204,8 @@ The conclusion doesn't follow from the premises.
 - [[Conditional Proof]]
 - [[Burden of Proof and Negative Claims]]
 - [[Dilemmas and False Dilemmas]]
+
+<!--nav-->
+---
+**Reading order (24/28):** ← Previous: [[Burden of Proof and Negative Claims]] · [[Formal Logic MOC|Section index]] · Next: [[Spotting Invalid Structure in Speeches]] →
+<!--/nav-->

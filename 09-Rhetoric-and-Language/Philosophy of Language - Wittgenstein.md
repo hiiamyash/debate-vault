@@ -142,3 +142,8 @@ Wittgenstein's framework explains why definition disputes are so persistent and 
 - [[Lakoff - Framing and Metaphor]]
 - [[Pinker - Style and Clarity]]
 - [[Philosophy of Language - Wittgenstein]] (this note)
+
+<!--nav-->
+---
+**Reading order (10/26):** ← Previous: [[Pinker - Style and Clarity]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Frege - Sense and Reference]] →
+<!--/nav-->

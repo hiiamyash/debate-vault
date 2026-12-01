@@ -76,3 +76,8 @@ created: 2026-11-28
 - [[Moral Foundations Theory]]
 - [[Fallacies MOC]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (18/65):** ← Previous: [[Appeal to Novelty]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Emotion]] →
+<!--/nav-->

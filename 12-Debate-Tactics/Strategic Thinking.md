@@ -73,3 +73,8 @@ Trying to win every point, changing plans mid-speech without signalling, and neg
 - Tactic: [[Frame Control]]
 - Tactic: [[Crystallization]]
 - Skill: [[Constructing a Case|Case Construction]]
+
+<!--nav-->
+---
+**Reading order (1/40):** [[Debate Tactics MOC|Section index]] · Next: [[Path to Victory - Round Strategy]] →
+<!--/nav-->

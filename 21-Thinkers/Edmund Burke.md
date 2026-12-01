@@ -86,3 +86,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Edmund Burke'
 - Britannica, 'Edmund Burke'
 - Burke, Reflections (1790), Gutenberg; Quote Investigator on 'good men'
+
+<!--nav-->
+---
+**Reading order (12/48):** ← Previous: [[Adam Smith]] · [[Thinkers MOC|Section index]] · Next: [[Immanuel Kant]] →
+<!--/nav-->

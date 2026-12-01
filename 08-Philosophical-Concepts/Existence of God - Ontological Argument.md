@@ -102,3 +102,8 @@ To evaluate ontological argument claims fairly:
 - [[Problem of Evil]] - The main objection to theistic conclusions
 - [[Faith vs Reason]] - How ontological arguments interact with religious epistemology
 - [[Deontology]] - How philosophical framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (30/63):** ← Previous: [[Existence of God - Teleological Argument]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Problem of Evil]] →
+<!--/nav-->

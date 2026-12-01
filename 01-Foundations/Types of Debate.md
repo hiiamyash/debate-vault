@@ -121,3 +121,8 @@ The diversity of debate types also means that "debate skills" transfer across fo
 - [[Motion Types and Classification]]
 - [[Parsing a Motion]]
 - [[Setting the Stage - Framing and Definitions]]
+
+<!--nav-->
+---
+**Reading order (3/23):** ← Previous: [[The Landscape of Debate]] · [[Foundations MOC|Section index]] · Next: [[History of Debate]] →
+<!--/nav-->

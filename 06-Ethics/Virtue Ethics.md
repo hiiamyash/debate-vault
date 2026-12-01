@@ -102,3 +102,8 @@ Virtue ethics is the **best framework for motions about character, education, cu
 - [[Virtue Ethics]]
 - [[Virtue Ethics]]
 - [[Virtue Ethics]]
+
+<!--nav-->
+---
+**Reading order (19/38):** ← Previous: [[Doctrine of Double Effect]] · [[Ethics MOC|Section index]] · Next: [[Aristotelian Virtue Ethics]] →
+<!--/nav-->

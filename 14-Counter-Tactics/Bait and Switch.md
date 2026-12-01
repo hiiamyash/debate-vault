@@ -61,3 +61,8 @@ In each case, the remedy is to restate the first claim and the second claim side
 - [[Countering Moving Goalposts]]
 - [[Countering Motte-and-Bailey]]
 - [[Ambiguity]]
+
+<!--nav-->
+---
+**Reading order (12/33):** ← Previous: [[Countering Technical Jargon as Shield]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Cherry-Picked Statistics]] →
+<!--/nav-->

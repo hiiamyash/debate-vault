@@ -135,3 +135,8 @@ The state may regulate harm prevention but not offense suppression, leaving many
 - Utilitarianism - Mill's other major theory
 - [[Rights-Based Theories]] - Alternative justification for liberty
 - [[Political Philosophy MOC]] - Navigation hub
+
+<!--nav-->
+---
+**Reading order (6/35):** ← Previous: [[Human Rights and Group Rights]] · [[Political Philosophy MOC|Section index]] · Next: [[Paternalism]] →
+<!--/nav-->

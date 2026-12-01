@@ -74,3 +74,8 @@ Judges in the circuit commonly use rubrics for matter, manner and method, simila
 - [[Whip and Reply]]
 - [[Understanding Motions]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (13/32):** ← Previous: [[Indian Parliamentary Debate]] · [[Debate Formats MOC|Section index]] · Next: [[World Parliamentary]] →
+<!--/nav-->

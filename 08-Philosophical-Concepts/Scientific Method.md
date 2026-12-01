@@ -90,3 +90,8 @@ Why trust the method despite individual error? Because of the *structure*: error
 - [[Scientific Realism vs Instrumentalism]] — what scientific theories are *for*
 - [[Testimony and Trust]] — when to defer to experts and how to audit them
 - [[Science and Values]] — where value judgments enter the supposedly value-free method
+
+<!--nav-->
+---
+**Reading order (12/63):** ← Previous: [[Game Theory for Debaters]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Scientific Realism vs Instrumentalism]] →
+<!--/nav-->

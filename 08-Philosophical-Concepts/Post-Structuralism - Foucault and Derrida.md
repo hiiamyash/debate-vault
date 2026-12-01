@@ -120,3 +120,8 @@ Post-structuralist tools are among the most powerful—and most contested—in a
 - [[Surveillance]]
 - [[Cultural Appropriation]]
 - [[Faith vs Reason]]
+
+<!--nav-->
+---
+**Reading order (58/63):** ← Previous: [[Marxist Theory and Frankfurt School]] · [[Philosophical Concepts MOC|Section index]] · Next: [[George Lakoff]] →
+<!--/nav-->

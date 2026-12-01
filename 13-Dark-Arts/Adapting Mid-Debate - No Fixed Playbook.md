@@ -68,3 +68,8 @@ Run a five-minute impromptu where a partner calls "switch: content", "switch: cl
 - Related: [[Parliamentary Strategy]]
 - Related: [[Judge Adaptation]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (40/80):** ← Previous: [[Cold Reading Opponent Tells]] · [[Dark Arts MOC|Section index]] · Next: [[Counter - Unpacking and Re-Framing Live]] →
+<!--/nav-->

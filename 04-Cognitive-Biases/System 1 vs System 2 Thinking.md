@@ -75,3 +75,8 @@ Debaters must recognize when they're arguing via System 1 (intuitive but potenti
 - [[Biases Affecting You the Debater]]
 - [[Debiasing - Consider the Opposite|Debiasing: Consider the Opposite]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (2/44):** ← Previous: [[Heuristics and Biases Overview]] · [[Cognitive Biases MOC|Section index]] · Next: [[Cognitive Load]] →
+<!--/nav-->

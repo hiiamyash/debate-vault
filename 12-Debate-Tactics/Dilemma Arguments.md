@@ -56,3 +56,8 @@ For ten policy proposals, write the strongest dilemma against it in two sentence
 - [[Pincer Arguments]]
 - [[Reductio ad Absurdum Done Properly]]
 - [[Self-Undermining Arguments]]
+
+<!--nav-->
+---
+**Reading order (14/40):** ← Previous: [[Reductio ad Absurdum Done Properly]] · [[Debate Tactics MOC|Section index]] · Next: [[Self-Undermining Arguments]] →
+<!--/nav-->

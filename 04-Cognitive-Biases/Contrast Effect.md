@@ -52,3 +52,8 @@ Decoys in pricing work through contrast: a deliberately worse third option makes
 - [[Cialdini Principles]]
 - [[False Dilemma]]
 - [[Common Judging Biases]]
+
+<!--nav-->
+---
+**Reading order (19/44):** ← Previous: [[Availability Heuristic]] · [[Cognitive Biases MOC|Section index]] · Next: [[Loss Aversion]] →
+<!--/nav-->

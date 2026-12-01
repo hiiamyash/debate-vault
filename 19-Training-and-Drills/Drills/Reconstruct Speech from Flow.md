@@ -66,3 +66,8 @@ created: 2026-11-28
 > - [[3-Argument Case in 5 Minutes]]
 > - [[Both-Sides Drill]]
 > - [[Counterfactual Drill]]
+
+<!--nav-->
+---
+**Reading order (48/53):** ← Previous: [[Flow a Political Debate]] · [[Training and Drills MOC|Section index]] · Next: [[Pace Control Drill]] →
+<!--/nav-->

@@ -67,3 +67,8 @@ End the month with a [[Monthly Review with Metrics]] and choose the next three s
 > - [[Everyday Arguments and Relationships]]
 > - [[Daily 30-Minute Routine]]
 > - [[Spaced Repetition for Frameworks]]
+
+<!--nav-->
+---
+**Reading order (4/53):** ← Previous: [[Weekly Routine]] · [[Training and Drills MOC|Section index]] · Next: [[Solo Training Drills]] →
+<!--/nav-->

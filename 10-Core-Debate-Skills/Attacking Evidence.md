@@ -109,3 +109,8 @@ Evidence attacks are powerful because:
 - [[Source Credibility and Likeability]]
 - [[Evidence and Statistics|Evidence Standards]]
 - Statistics and Evidence
+
+<!--nav-->
+---
+**Reading order (50/68):** ← Previous: [[Attacking Warrants]] · [[Core Debate Skills MOC|Section index]] · Next: [[Attacking Impacts]] →
+<!--/nav-->

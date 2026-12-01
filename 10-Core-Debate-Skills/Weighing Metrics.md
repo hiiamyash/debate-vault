@@ -167,3 +167,8 @@ Select 1-2 metrics where your impact clearly wins. Too many metrics confuse judg
 - [[Counterfactual and Status Quo]]
 - [[Building Burdens and Win Conditions]]
 - [[Argument Structuring]]
+
+<!--nav-->
+---
+**Reading order (60/68):** ← Previous: [[Weighing and Impact Calculation]] · [[Core Debate Skills MOC|Section index]] · Next: [[Choosing a Weighing Mechanism]] →
+<!--/nav-->

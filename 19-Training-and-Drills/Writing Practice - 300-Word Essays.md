@@ -63,3 +63,8 @@ created: 2026-11-28
 > - [[Deliberate Practice Handbook]]
 > - [[Flow Practice with Recordings]]
 > - [[Partner and Group Training]]
+
+<!--nav-->
+---
+**Reading order (10/53):** ← Previous: [[Mirror and Video Self-Critique]] · [[Training and Drills MOC|Section index]] · Next: [[Spaced Repetition for Frameworks]] →
+<!--/nav-->

@@ -99,3 +99,8 @@ Your emotional manipulation counter can be defeated by: (a) arguing that you're 
 - [[Countering Cherry-Picked Statistics]] — related counter for selective emotion
 - [[Master Counter-Strategy Matrix]] — unified defense catalog
 - [[Persuasion vs Manipulation]] — related concept about transparent vs covert influence
+
+<!--nav-->
+---
+**Reading order (28/33):** ← Previous: [[Countering Appeals to Emotion]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Gaslighting and DARVO]] →
+<!--/nav-->

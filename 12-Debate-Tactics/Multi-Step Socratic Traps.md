@@ -57,3 +57,8 @@ With a partner, pick a conclusion and write a five-question chain. The partner t
 - [[Concession Judo]]
 - [[Getting Concessions - Small Safe Agreements]]
 - [[Socrates]]
+
+<!--nav-->
+---
+**Reading order (27/40):** ← Previous: [[Advanced Questioning]] · [[Debate Tactics MOC|Section index]] · Next: [[Getting Concessions - Small Safe Agreements]] →
+<!--/nav-->

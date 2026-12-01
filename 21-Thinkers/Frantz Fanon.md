@@ -82,3 +82,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Frantz Fanon'
 - Britannica, 'Frantz Fanon'
 - Fanon, The Wretched of the Earth (1961)
+
+<!--nav-->
+---
+**Reading order (32/48):** ← Previous: [[Jacques Derrida]] · [[Thinkers MOC|Section index]] · Next: [[Edward Said]] →
+<!--/nav-->

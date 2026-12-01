@@ -143,3 +143,8 @@ Each motion sketch includes:
 - [[Economics Motions]]
 - [[Technology AI Motions]]
 - [[Motion Difficulty Ratings and Format Suitability]]
+
+<!--nav-->
+---
+**Reading order (2/17):** ← Previous: [[Motion Difficulty Ratings and Format Suitability]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Ethics and Philosophy]] →
+<!--/nav-->

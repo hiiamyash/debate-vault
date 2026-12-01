@@ -88,3 +88,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'John Stuart Mill' (https://plato.stanford.edu/entries/mill/)
 - Britannica, 'John Stuart Mill'
 - Mill, On Liberty (1859) and Utilitarianism (1861), Project Gutenberg
+
+<!--nav-->
+---
+**Reading order (17/48):** ← Previous: [[John Stuart Mill]] · [[Thinkers MOC|Section index]] · Next: [[Alexis de Tocqueville]] →
+<!--/nav-->

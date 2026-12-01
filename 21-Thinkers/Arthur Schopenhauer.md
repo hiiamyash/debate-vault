@@ -82,3 +82,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Arthur Schopenhauer' (https://plato.stanford.edu/entries/schopenhauer/)
 - Britannica, 'Arthur Schopenhauer'
 - Schopenhauer, The Art of Controversy (Eristische Dialektik, posthumous)
+
+<!--nav-->
+---
+**Reading order (20/48):** ← Previous: [[Karl Marx]] · [[Thinkers MOC|Section index]] · Next: [[Nietzsche]] →
+<!--/nav-->

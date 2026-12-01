@@ -81,3 +81,8 @@ The tactics are described so that you can recognise and counter them, and so tha
 - [[The Debate Lord Concept]]
 - [[What Is Debate|What is Debate]]
 - [[Start Here]]
+
+<!--nav-->
+---
+**Reading order (2/9):** ← Previous: [[Start Here]] · [[Home]] · Next: [[The Debate Lord Concept]] →
+<!--/nav-->

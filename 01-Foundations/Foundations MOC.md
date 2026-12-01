@@ -14,6 +14,41 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Foundations: 23 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### The big picture
+1. [[What Is Debate]]
+2. [[The Landscape of Debate]]
+3. [[Types of Debate]]
+4. [[History of Debate]]
+
+### Mindset
+5. [[The Debater's Mindset]]
+6. [[Growth Mindset and Deliberate Practice]]
+7. [[Intellectual Humility and Curiosity]]
+8. [[Separating Identity from Ideas]]
+9. [[Principle of Charity]]
+10. [[Argue-Both-Sides Habit]]
+11. [[Emotional Regulation]]
+12. [[Why People Lose Arguments]]
+13. [[Adversarial vs Cooperative Argumentation]]
+
+### Anatomy of arguments
+14. [[Anatomy of an Argument]]
+15. [[Reasoning Types and Validity]]
+16. [[Argument Types and Schemes]]
+17. [[Burdens and Presumptions]]
+18. [[Argument Mapping]]
+19. [[Bayesian Intuition and Belief Updating]]
+
+### Speaking and your first round
+20. [[Speaking Fundamentals for Complete Beginners]]
+21. [[Overcoming Fear of Public Speaking]]
+22. [[Anatomy of a Debate Round]]
+23. [[Your First Debate]]
+
 ## All notes (23)
 
 - [[Adversarial vs Cooperative Argumentation]] — Adversarial argumentation treats debate as a competitive test of claims, while cooperative argumentation treats it as a joint...

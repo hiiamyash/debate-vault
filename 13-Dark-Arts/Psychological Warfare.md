@@ -76,3 +76,8 @@ Run the heckle-proofing drill weekly, record yourself, and ask a partner to rate
 - Counter: [[Self-Armor - Immunity to Psychological Attacks]]
 - Related: [[Tilt Engineering - Disrupting Focus and Tempo]]
 - Related: [[Strategic Anger and Strategic Calm]]
+
+<!--nav-->
+---
+**Reading order (29/80):** ← Previous: [[Strategic Anger and Strategic Calm]] · [[Dark Arts MOC|Section index]] · Next: [[Gaslighting]] →
+<!--/nav-->

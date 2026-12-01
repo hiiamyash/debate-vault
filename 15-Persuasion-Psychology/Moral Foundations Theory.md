@@ -78,3 +78,8 @@ Jonathan Haidt (2012) argues these foundations manifest differently across cultu
 - [[Cialdini Principles]]
 - Argument Across Moral Lines
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (19/29):** ← Previous: [[Winning the Ballot vs Winning the Audience]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Arguing Across Moral Lines]] →
+<!--/nav-->

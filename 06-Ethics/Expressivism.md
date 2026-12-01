@@ -89,3 +89,8 @@ To evaluate expressivist claims fairly:
 - [[Expressivism|Simple vs. Complex Expressivism]] - Varieties within the view
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique positions fairly
+
+<!--nav-->
+---
+**Reading order (36/38):** ← Previous: [[Error Theory]] · [[Ethics MOC|Section index]] · Next: [[Moral Uncertainty]] →
+<!--/nav-->

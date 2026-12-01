@@ -96,3 +96,8 @@ Quote mining succeeds because:
 - [[Evidence and Statistics]]
 - [[Source Credibility and Likeability]]
 - [[Debate Application - Language as Strategic Tool]]
+
+<!--nav-->
+---
+**Reading order (52/65):** ← Previous: [[Suppressed Evidence]] · [[Fallacies MOC|Section index]] · Next: [[Survivorship Bias]] →
+<!--/nav-->

@@ -101,3 +101,8 @@ Survivorship bias is persuasive because:
 - [[Source Credibility and Likeability]]
 - [[Debate Application - Language as Strategic Tool]]
 - [[Cialdini Principles - Social Proof and Authority]]
+
+<!--nav-->
+---
+**Reading order (53/65):** ← Previous: [[Quote Mining]] · [[Fallacies MOC|Section index]] · Next: [[Texas Sharpshooter]] →
+<!--/nav-->

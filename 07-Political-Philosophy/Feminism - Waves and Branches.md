@@ -207,3 +207,8 @@ created: 2026-11-28
 - [[Deontology]] - The rights-based foundation
 - Utilitarianism - The consequentialist underpinning
 - [[Social Liberalism]] - The policy implementation tradition
+
+<!--nav-->
+---
+**Reading order (27/35):** ← Previous: [[Populism]] · [[Political Philosophy MOC|Section index]] · Next: [[Environmentalism]] →
+<!--/nav-->

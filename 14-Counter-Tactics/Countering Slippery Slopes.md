@@ -58,3 +58,8 @@ The opponent uses words like "inevitably," "will lead to," "cascading," "domino 
 - [[Historical Precedents]]
 - [[Pre-emption in Debate]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (6/33):** ← Previous: [[Countering False Dilemmas]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Motte-and-Bailey]] →
+<!--/nav-->

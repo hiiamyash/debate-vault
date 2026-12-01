@@ -143,3 +143,8 @@ In practice, debaters use Toulmin's structure to ensure their arguments are logi
 - [[Quintilian and the Ideal Orator]]
 - [[Stasis Theory]]
 - [[Modern Rhetoric - Toulmin and Perelman]] (this note)
+
+<!--nav-->
+---
+**Reading order (6/26):** ← Previous: [[Stasis Theory]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Burke and Dramatism]] →
+<!--/nav-->

@@ -96,3 +96,8 @@ Precedents become weapons when you:
 - [[Evidence and Statistics|Evidence Standards]] - Evaluating different types of evidence
 - [[Persuasion at Scale]] - How historical narratives shape public opinion
 - [[Historical Precedent in Debate]] - Theoretical framework for using precedent
+
+<!--nav-->
+---
+**Reading order (35/44):** ← Previous: [[Historical Precedent in Debate]] · [[Real World Debate MOC|Section index]] · Next: [[Security and Technical Argumentation]] →
+<!--/nav-->

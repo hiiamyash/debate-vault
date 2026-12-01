@@ -99,3 +99,8 @@ This stratagem concedes the premise of the whole eristic genre: the goal is winn
 - Concept: [[Economics of Dirty Tactics]]
 - Fallacy: [[False Dilemma]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (63/80):** ← Previous: [[Stratagem 20 - Draw Conclusion Yourself]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 22 - Reject Premise as Petitio]] →
+<!--/nav-->

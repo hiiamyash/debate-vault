@@ -108,3 +108,8 @@ Tournaments are where debaters grow fastest. A well-organized event attracts top
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[British Parliamentary]]
 - [[World Parliamentary]]
+
+<!--nav-->
+---
+**Reading order (25/25):** ← Previous: [[Equity Policies and Safe Spaces]] · [[Judging and Coaching MOC|Section index]]
+<!--/nav-->

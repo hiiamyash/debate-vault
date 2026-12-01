@@ -71,3 +71,8 @@ Text: 'We should ban cars from the city centre because pollution is high, and po
 1. Did you find a hidden premise?
 2. Which link is weakest?
 3. Could someone else read your map without the text?
+
+<!--nav-->
+---
+**Reading order (19/53):** ← Previous: [[Fallacy Spotting]] · [[Training and Drills MOC|Section index]] · Next: [[Argue Both Sides Drill]] →
+<!--/nav-->

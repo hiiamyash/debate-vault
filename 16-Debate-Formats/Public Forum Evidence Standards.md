@@ -85,3 +85,8 @@ A formal in-round protest stops the round while the judge examines the evidence.
 - [[Source Types and Credibility]]
 - [[Evidence Warfare]]
 - [[Research and Preparation]]
+
+<!--nav-->
+---
+**Reading order (22/32):** ← Previous: [[Public Forum Debate]] · [[Debate Formats MOC|Section index]] · Next: [[Oxford Union Style]] →
+<!--/nav-->

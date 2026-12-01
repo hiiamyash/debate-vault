@@ -65,3 +65,8 @@ A brilliant argument that stays within the opposition's frame is less impactful 
 - [[Weighing and Impact Calculation|Weighing]]
 - [[British Parliamentary]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (18/26):** ← Previous: [[Winning Definitional Debates Fairly]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Lakoff - Framing and Metaphor]] →
+<!--/nav-->

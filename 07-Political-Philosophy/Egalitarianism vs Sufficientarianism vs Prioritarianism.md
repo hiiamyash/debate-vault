@@ -144,3 +144,8 @@ Distributive justice asks: how should social goods, wealth, and opportunities be
 - [[Rights-Based Theories]] - Alternative non-consequentialist approach
 - [[Deontology]] - Kant's connection to justice
 - [[Longtermism]] - Prioritarianism applied to future generations
+
+<!--nav-->
+---
+**Reading order (13/35):** ← Previous: [[Equality - Forms and Tensions]] · [[Political Philosophy MOC|Section index]] · Next: [[Liberalism]] →
+<!--/nav-->

@@ -66,3 +66,8 @@ In policy, value, and philosophy rounds touching upon human rights, disaster res
 - [[Existence of God - Ontological Argument]]
 - [[Pascal's Wager]]
 - [[Divine Command Theory]]
+
+<!--nav-->
+---
+**Reading order (31/63):** ← Previous: [[Existence of God - Ontological Argument]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Pascal's Wager]] →
+<!--/nav-->

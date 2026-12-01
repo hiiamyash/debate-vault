@@ -61,3 +61,8 @@ Claim: 'Minimum wage increases always cost jobs.' Counter-evidence: Card and Kru
 - [[Source Evaluation]]
 - [[Steelman Swap]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (28/53):** ← Previous: [[60-Second Impromptu]] · [[Training and Drills MOC|Section index]] · Next: [[Source Evaluation]] →
+<!--/nav-->

@@ -60,3 +60,8 @@ To resist framing effects in debate:
 - [[Confirmation Bias]] - Selective acceptance of favored frames
 - [[Status Quo Bias]] - Resistance to frame changes
 - [[Ten Key Cognitive Biases for Debaters]]
+
+<!--nav-->
+---
+**Reading order (17/44):** ← Previous: [[Anchoring Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Availability Heuristic]] →
+<!--/nav-->

@@ -65,3 +65,8 @@ It is a cooperative cousin of finding the **core clash** ([[Identifying the Core
 > - [[Everyday Arguments and Relationships]]
 > - [[When Not to Debate]]
 > - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (8/44):** ← Previous: [[Interest-based conflict resolution]] · [[Real World Debate MOC|Section index]] · Next: [[Arguing Up, Across, and Down]] →
+<!--/nav-->

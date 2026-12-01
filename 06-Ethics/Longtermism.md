@@ -124,3 +124,8 @@ To evaluate longtermism claims fairly:
 - [[Negative Utilitarianism]] - A variant that may focus on reducing suffering in the far future
 - [[Longtermism|Effective Altruism]] - The movement that has longtermism as a core component
 - Population Ethics - The study of moral issues about population size, growth, and composition
+
+<!--nav-->
+---
+**Reading order (11/38):** ← Previous: [[Peter Singer and Modern Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Deontology]] →
+<!--/nav-->

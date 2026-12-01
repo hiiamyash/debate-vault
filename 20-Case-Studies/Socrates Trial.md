@@ -57,3 +57,8 @@ Socrates was a citizen of Athens who engaged in philosophical dialogue with anyo
 - [[Lincoln-Douglas Debates 1858]]
 - [[Intelligence Squared Debates]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (1/22):** [[Case Studies MOC|Section index]] · Next: [[Cicero vs Catiline]] →
+<!--/nav-->

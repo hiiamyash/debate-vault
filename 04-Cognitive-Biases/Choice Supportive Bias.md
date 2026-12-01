@@ -56,3 +56,8 @@ The mechanism involves:
 - [[Belief Perseverance]]
 - [[Cognitive Biases MOC]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (12/44):** ← Previous: [[Belief Perseverance]] · [[Cognitive Biases MOC|Section index]] · Next: [[Sunk Cost Fallacy]] →
+<!--/nav-->

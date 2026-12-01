@@ -51,3 +51,8 @@ A **pre-registered** hypothesis that is then tested and confirmed is not this fa
 - [[False Cause]]
 - [[Misuse of Averages]]
 - [[Refuting Statistics Live]]
+
+<!--nav-->
+---
+**Reading order (54/65):** ← Previous: [[Survivorship Bias]] · [[Fallacies MOC|Section index]] · Next: [[Base-Rate Neglect]] →
+<!--/nav-->

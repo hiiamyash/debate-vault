@@ -79,3 +79,8 @@ This is where many debaters lose rounds they should have won. The whip/reply req
 - [[British Parliamentary]]
 - [[Asian Parliamentary and Australs|Asian Parliamentary]]
 - [[World Schools Debating Championships]]
+
+<!--nav-->
+---
+**Reading order (10/21):** ← Previous: [[Whip and Summary Speeches]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Reply Speeches - WSDC and Australs]] →
+<!--/nav-->

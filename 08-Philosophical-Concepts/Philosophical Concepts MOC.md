@@ -14,6 +14,87 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Philosophical Concepts: 63 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Thinking well
+1. [[Critical Thinking]]
+2. [[Deductive Reasoning]]
+3. [[Induction Fallacy]]
+4. [[Problem of Induction]]
+5. [[Skepticism on Doubt and Knowledge]]
+6. [[Causation]]
+7. [[Counterfactuals and Possible Worlds]]
+8. [[Probabilistic Reasoning]]
+9. [[Probability and Statistics]]
+10. [[Magnitude Probability Timeframe]]
+11. [[Game Theory for Debaters]]
+
+### Science and reality
+12. [[Scientific Method]]
+13. [[Scientific Realism vs Instrumentalism]]
+14. [[Reductionism and Emergence]]
+15. [[Nature of Reality]]
+16. [[Time]]
+17. [[Science and Values]]
+
+### Mind, self and will
+18. [[Philosophy of Mind]]
+19. [[Consciousness and the Hard Problem]]
+20. [[Personal Identity]]
+21. [[Personhood]]
+22. [[Animal Minds]]
+23. [[AI Consciousness]]
+24. [[Free Will and Determinism]]
+25. [[Compatibilism and Incompatibilism]]
+26. [[Moral Responsibility]]
+
+### God, faith and meaning
+27. [[Faith vs Reason]]
+28. [[Existence of God - Cosmological Argument]]
+29. [[Existence of God - Teleological Argument]]
+30. [[Existence of God - Ontological Argument]]
+31. [[Problem of Evil]]
+32. [[Pascal's Wager]]
+33. [[Secularism]]
+34. [[Religious Pluralism]]
+35. [[Existentialism]]
+36. [[Absurdism]]
+37. [[Ethics and Existence]]
+
+### Ethics, law and society
+38. [[Naturalistic Fallacy (Metaethics)]]
+39. [[Moral Subjectivism]]
+40. [[Simple vs. Complex Expressivism]]
+41. [[Cultural Relativism in Debate]]
+42. [[Natural Law]]
+43. [[Legal Positivism]]
+44. [[Rule of Law]]
+45. [[Punishment Theory]]
+46. [[Political Ideology Spectrum]]
+47. [[Cultural Appropriation]]
+48. [[Aesthetics - Art and Morality]]
+
+### Traditions of thought
+49. [[Plato's Apology]]
+50. [[Stoicism as Practical Framework]]
+51. [[Buddhism - Core Philosophy]]
+52. [[Hindu Philosophy - Advaita, Nyāya, Sāṃkhya]]
+53. [[Confucianism as Framework]]
+54. [[Daoism as Framework]]
+
+### Critical theory and technology
+55. [[Critical Theory]]
+56. [[Critical Theory Applications - Kritiks in Debate]]
+57. [[Marxist Theory and Frankfurt School]]
+58. [[Post-Structuralism - Foucault and Derrida]]
+59. [[George Lakoff]]
+60. [[Philosophy of Technology - Autonomy]]
+61. [[Surveillance]]
+62. [[Transhumanism]]
+63. [[Existential Risk]]
+
 ## All notes (63)
 
 - [[Absurdism]] — Absurdism, as articulated by Albert Camus, holds that the human search for meaning and the universe's silence on ultimate...

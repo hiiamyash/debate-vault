@@ -76,3 +76,8 @@ created: 2026-11-28
 - [[Fallacies MOC]]
 - Innovation Bias
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (17/65):** ← Previous: [[Appeal to Tradition]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Nature]] →
+<!--/nav-->

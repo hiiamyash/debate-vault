@@ -58,3 +58,8 @@ The opponent delivers a detailed, charitable reconstruction of your case. You fe
 - [[Pre-emption in Debate]]
 - [[Strategic Thinking]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (32/33):** ← Previous: [[Countering Interruption and Volume]] · [[Counter Tactics MOC|Section index]] · Next: [[Godwin's Law]] →
+<!--/nav-->

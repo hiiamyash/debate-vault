@@ -14,6 +14,64 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Ethics: 38 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Orientation
+1. [[Running Principled vs Consequentialist Arguments]]
+2. [[Classic Thought Experiments]]
+
+### Consequences: utilitarianism
+3. [[Utilitarianism]]
+4. [[Bentham and Mill]]
+5. [[Act Utilitarianism]]
+6. [[Rule Utilitarianism]]
+7. [[Preference Utilitarianism]]
+8. [[Negative Utilitarianism]]
+9. [[Aggregation Problems]]
+10. [[Peter Singer and Modern Utilitarianism]]
+11. [[Longtermism]]
+
+### Duties and rights: deontology
+12. [[Deontology]]
+13. [[Kantian Deontology]]
+14. [[Kant's Categorical Imperative]]
+15. [[Prima Facie Duties]]
+16. [[Rights-Based Theories]]
+17. [[Act-Omission Distinction]]
+18. [[Doctrine of Double Effect]]
+
+### Character: virtue ethics
+19. [[Virtue Ethics]]
+20. [[Aristotelian Virtue Ethics]]
+21. [[Stoic Ethics]]
+22. [[Confucian Virtue Ethics]]
+23. [[MacIntyre and Narrative Virtue]]
+24. [[Care Ethics and Feminist Ethics]]
+
+### Contract and tradition
+25. [[Social Contract Tradition]]
+26. [[Contractualism - Hobbes]]
+27. [[Contractualism - Rawls]]
+28. [[Contractualism - Scanlon]]
+29. [[Ubuntu, Buddhist, Hindu, Islamic, Indigenous Ethics]]
+
+### Religion and morality
+30. [[Divine Command Theory]]
+31. [[Euthyphro Dilemma]]
+
+### Metaethics
+32. [[Moral Realism]]
+33. [[Moral Anti-Realism]]
+34. [[Moral Relativism]]
+35. [[Error Theory]]
+36. [[Expressivism]]
+37. [[Moral Uncertainty]]
+
+### Applied to debate
+38. [[Attacking Moral Frameworks Without Ad Hominem]]
+
 ## All notes (38)
 
 - [[Act Utilitarianism]] — Act Utilitarianism is the classical consequentialist moral theory according to which the morally right action in any given...

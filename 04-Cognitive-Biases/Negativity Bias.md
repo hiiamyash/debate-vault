@@ -56,3 +56,8 @@ The bias operates through three amplification effects:
 - [[Availability Heuristic]]
 - [[Bandwagon Effect]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (21/44):** ← Previous: [[Loss Aversion]] · [[Cognitive Biases MOC|Section index]] · Next: [[Halo Effect]] →
+<!--/nav-->

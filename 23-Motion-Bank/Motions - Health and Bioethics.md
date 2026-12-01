@@ -97,3 +97,8 @@ This theme encompasses motions about healthcare systems, medical ethics, public 
 - Environment Motions
 - [[Economics Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (10/17):** ← Previous: [[Technology AI Motions]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Education]] →
+<!--/nav-->

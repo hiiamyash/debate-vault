@@ -68,3 +68,8 @@ Even where a tactic pays, it may be wrong. Treat the economics as a reason to av
 - [[Everyday Arguments]]
 - [[Debate at Work]]
 - [[Social Media Debate Dynamics]]
+
+<!--nav-->
+---
+**Reading order (39/44):** ← Previous: [[Reputation Capital as Strategic Asset]] · [[Real World Debate MOC|Section index]] · Next: [[Power and Bias in Circuits]] →
+<!--/nav-->

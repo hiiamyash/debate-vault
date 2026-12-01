@@ -64,3 +64,8 @@ Write down the date, round and facts. Speak to the equity officer or tournament 
 > - [[Everyday Arguments and Relationships]]
 > - [[Enforcers and Penalties]]
 > - [[Persuasion at Scale]]
+
+<!--nav-->
+---
+**Reading order (40/44):** ← Previous: [[Strategic Economics of Dirty Tactics]] · [[Real World Debate MOC|Section index]] · Next: [[Enforcers and Penalties]] →
+<!--/nav-->

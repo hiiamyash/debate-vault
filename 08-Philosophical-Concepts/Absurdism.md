@@ -110,3 +110,8 @@ Absurdism provides a framework for arguing both **for** and **against** meaning-
 - [[Existential Risk]]
 - [[Philosophy of Technology - Autonomy]]
 - [[Longtermism]]
+
+<!--nav-->
+---
+**Reading order (36/63):** ← Previous: [[Existentialism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Ethics and Existence]] →
+<!--/nav-->

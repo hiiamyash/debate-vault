@@ -77,3 +77,8 @@ created: 2026-11-28
 - [[Appeal to Authority]]
 - [[Fallacies MOC]]
 - [[Source Credibility and Likeability]]
+
+<!--nav-->
+---
+**Reading order (11/65):** ← Previous: [[Guilt by Association]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Motive]] →
+<!--/nav-->

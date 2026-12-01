@@ -81,3 +81,8 @@ Key moves:
 - [[Inoculation Theory]]
 - [[Audience Analysis]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (26/44):** ← Previous: [[Out-Group Homogeneity Bias]] · [[Cognitive Biases MOC|Section index]] · Next: [[Social Proof Bias]] →
+<!--/nav-->

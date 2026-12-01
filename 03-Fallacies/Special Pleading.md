@@ -73,3 +73,8 @@ created: 2026-11-28
 - [[Special Pleading|Double Standards]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC]]
+
+<!--nav-->
+---
+**Reading order (30/65):** ← Previous: [[Shifting the Burden]] · [[Fallacies MOC|Section index]] · Next: [[No True Scotsman]] →
+<!--/nav-->

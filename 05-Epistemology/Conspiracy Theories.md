@@ -121,3 +121,8 @@ This commits the **false dichotomy fallacy** and assumes that only the official 
 - [[Testimony and Trust]]
 - [[Burden of Proof and Extraordinary Claims]]
 - [[Evidence Hierarchy]]
+
+<!--nav-->
+---
+**Reading order (21/22):** ← Previous: [[Misinformation and Disinformation]] · [[Epistemology MOC|Section index]] · Next: [[Debate Application - Burden, Clashing Studies, Expert Disagreement]] →
+<!--/nav-->

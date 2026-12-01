@@ -59,3 +59,8 @@ The opponent uses personal language, inflammatory framing, timing challenges (wa
 - [[Refutation and Rebuttal]]
 - [[Tilt Engineering - Disrupting Focus and Tempo]]
 - [[Countering Concern Trolling]]
+
+<!--nav-->
+---
+**Reading order (30/33):** ← Previous: [[Countering Gaslighting and DARVO]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Interruption and Volume]] →
+<!--/nav-->

@@ -185,3 +185,8 @@ A **Slippery Slope** is a Sorites where each step is claimed to be causally/psyc
 - [[Topicality]]
 - [[Definitions and Burdens]]
 - [[Modal Logic Basics]]
+
+<!--nav-->
+---
+**Reading order (27/28):** ← Previous: [[Modal Logic Basics]] · [[Formal Logic MOC|Section index]] · Next: [[Paradoxes - Russell and Newcomb]] →
+<!--/nav-->

@@ -89,3 +89,8 @@ CLAIM: _______________________________________
 - [[Choosing a Weighing Mechanism|Magnitude Probability Timeframe]]
 - [[Refutation and Rebuttal|Rebuttal]]
 - [[30-Second Weighing Drill]]
+
+<!--nav-->
+---
+**Reading order (34/53):** ← Previous: [[Rebuttal Reconstruction Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Compare Two Impacts]] →
+<!--/nav-->

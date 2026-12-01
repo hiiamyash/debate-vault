@@ -55,3 +55,8 @@ Judges usually face a split: both teams have proven something. Without a rule fo
 - [[Impact Weighing Drill]]
 - [[Clash and Weighing]]
 - [[Attacking Impacts]]
+
+<!--nav-->
+---
+**Reading order (61/68):** ← Previous: [[Weighing Metrics]] · [[Core Debate Skills MOC|Section index]] · Next: [[Clash and Weighing]] →
+<!--/nav-->

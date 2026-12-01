@@ -87,3 +87,8 @@ Game theory in a round is mostly *anticipation discipline*:
 - [[Side Choice and Side-Bias Myth]] — game selection at side pick
 - [[Magnitude Probability Timeframe]] — how payoffs are structured in impact weighing
 - [[Bayesian Reasoning]] — updating your model of the opponent as the round unfolds
+
+<!--nav-->
+---
+**Reading order (11/63):** ← Previous: [[Magnitude Probability Timeframe]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Scientific Method]] →
+<!--/nav-->

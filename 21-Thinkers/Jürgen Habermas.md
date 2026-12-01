@@ -82,3 +82,8 @@ Fact-checked 2026-11-28 against:
 - NPR, 'Jürgen Habermas obituary' 14 March 2026 (https://www.npr.org/2026/03/14/nx-s1-5748043/jurgen-habermas-obituary-dead-96-german-philosopher)
 - PBS NewsHour; Goethe University Frankfurt statement
 - Britannica, 'Jürgen Habermas'
+
+<!--nav-->
+---
+**Reading order (29/48):** ← Previous: [[Robert Nozick]] · [[Thinkers MOC|Section index]] · Next: [[Michel Foucault]] →
+<!--/nav-->

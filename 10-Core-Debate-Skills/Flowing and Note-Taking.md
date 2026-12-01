@@ -69,3 +69,8 @@ Without flowing, you're guessing what happened. Judges in Policy debate read flo
 - [[Evidence and Statistics]]
 - [[Clash and Weighing]]
 - [[CX POIs and Questioning]]
+
+<!--nav-->
+---
+**Reading order (64/68):** ← Previous: [[The So What Test and Why Ladder]] · [[Core Debate Skills MOC|Section index]] · Next: [[Flowing and Line-by-Line]] →
+<!--/nav-->

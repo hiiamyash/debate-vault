@@ -108,3 +108,8 @@ Amphiboly is persuasive because:
 - Walton, D. (1996). *Argumentation Schemes*. Cambridge University Press.
 - Sperber, D., & Wilson, D. (1995). *Relevance: Communication and Cognition*. Harvard University Press.
 - Thomas, E. A. (1988). "On ambiguous sentences and other linguistic oddities." *Argumentation*, 2(4), 395-409.
+
+<!--nav-->
+---
+**Reading order (36/65):** ← Previous: [[Equivocation]] · [[Fallacies MOC|Section index]] · Next: [[Accent]] →
+<!--/nav-->

@@ -78,3 +78,8 @@ Take a 150-word passage. Create one truthful 10-word quote and one misleading 10
 - Related: [[Evidence Warfare]]
 - Related: [[Countering Straw Man]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (17/80):** ← Previous: [[Evidence Warfare]] · [[Dark Arts MOC|Section index]] · Next: [[Cherry-Picking and Selective Baselines]] →
+<!--/nav-->

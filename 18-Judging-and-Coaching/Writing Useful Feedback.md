@@ -61,3 +61,8 @@ Be specific, kind and direct. Avoid 'good job' with no reason, and avoid jokes a
 - [[Understanding Judges]]
 - [[Coaching and Training Others|Coaching Others]]
 - [[Running Tournaments and Tabulation|Running Tournaments]]
+
+<!--nav-->
+---
+**Reading order (9/25):** ← Previous: [[Panel Adjudication Dynamics]] · [[Judging and Coaching MOC|Section index]] · Next: [[Writing for the Judge]] →
+<!--/nav-->

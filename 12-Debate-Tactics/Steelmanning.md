@@ -56,3 +56,8 @@ Listen for explicit steelman signposts: "The strongest version of their argument
 - [[Counter Steelmanning]]
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
+
+<!--nav-->
+---
+**Reading order (25/40):** ← Previous: [[Refuting Statistics Live]] · [[Debate Tactics MOC|Section index]] · Next: [[Advanced Questioning]] →
+<!--/nav-->

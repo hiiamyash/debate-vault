@@ -79,3 +79,8 @@ The **burden of clash** (sometimes "burden of rejoinder") is the duty to respond
 - [[Definitions and Burdens]]
 - [[Four-Step Refutation]]
 - [[Case Architecture]]
+
+<!--nav-->
+---
+**Reading order (40/68):** ← Previous: [[Stakeholder Analysis]] · [[Core Debate Skills MOC|Section index]] · Next: [[Burdens of Proof vs Burden of Clash]] →
+<!--/nav-->

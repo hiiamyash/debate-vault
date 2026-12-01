@@ -77,3 +77,8 @@ Questions about reality structure foundational motions in policy, ethical, and p
 - [[Free Will and Determinism]]
 - [[AI Consciousness]]
 - [[Existential Risk]]
+
+<!--nav-->
+---
+**Reading order (15/63):** ← Previous: [[Reductionism and Emergence]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Time]] →
+<!--/nav-->

@@ -180,3 +180,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Friedrich Nietzsche'
 - Internet Encyclopedia of Philosophy, 'Nietzsche'
 - Nietzsche Source (nietzschesource.org)
+
+<!--nav-->
+---
+**Reading order (21/48):** ← Previous: [[Arthur Schopenhauer]] · [[Thinkers MOC|Section index]] · Next: [[Carl von Clausewitz]] →
+<!--/nav-->

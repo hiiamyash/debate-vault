@@ -73,3 +73,8 @@ Pick any five of Schopenhauer's stratagems. For each, write one sentence of the 
 - Source: [[Stratagem 4 - Conceal Your Game]]
 - Thinker: [[Aristotle]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (5/80):** ← Previous: [[Why Dirtiest Tactic Often Loses in Repeated Games]] · [[Dark Arts MOC|Section index]] · Next: [[Defining Win - Ballot, Audience, Concession, Narrative]] →
+<!--/nav-->

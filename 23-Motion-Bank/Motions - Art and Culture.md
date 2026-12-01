@@ -107,3 +107,8 @@ This theme encompasses motions about artistic expression, cultural heritage, mus
 - [[Economics Motions]]
 - [[Environment Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (15/17):** ← Previous: [[Motions - Media and Culture]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Sport]] →
+<!--/nav-->

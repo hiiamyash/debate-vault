@@ -67,3 +67,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Kennedy Nixon Presidential Debate 1960]]
 - [[Buckley-Vidal 1968|Buckley Vidal Debate]]
 - Philosophy Fallacies MOC
+
+<!--nav-->
+---
+**Reading order (22/22):** ← Previous: [[EUDC and Regional Championship Finals]] · [[Case Studies MOC|Section index]]
+<!--/nav-->

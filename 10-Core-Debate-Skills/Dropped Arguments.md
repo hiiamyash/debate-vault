@@ -122,3 +122,8 @@ Dropped arguments are among the most efficient ways to win a debate because:
 - [[Pre-Emption and New Arguments]]
 - [[Clash and Weighing]]
 - [[What Is Clash and Why Comparative]]
+
+<!--nav-->
+---
+**Reading order (55/68):** ← Previous: [[Rebuttal Tone and Concessions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Pre-Emption and New Arguments]] →
+<!--/nav-->

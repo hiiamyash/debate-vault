@@ -76,3 +76,8 @@ Ten minutes. Take any motion. Round 1 (3 min): write the most truthful, hedged c
 - Next: [[Defining Win - Ballot, Audience, Concession, Narrative]]
 - Map: [[Dark Arts MOC]]
 - See also: [[Economics of Dirty Tactics]]
+
+<!--nav-->
+---
+**Reading order (1/80):** [[Dark Arts MOC|Section index]] · Next: [[Tactic Ladder - Clean to Rule-Breaking]] →
+<!--/nav-->

@@ -194,3 +194,8 @@ While this note focuses on British Parliamentary, it's worth noting that **World
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (13/21):** ← Previous: [[Final Speech Craft - Vision, Emotion, Logic]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Closing Team Strategy - Finding Space, Knifing]] →
+<!--/nav-->

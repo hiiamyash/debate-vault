@@ -14,6 +14,91 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Fallacies: 65 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Start with the famous four
+1. [[Straw Man]]
+2. [[Ad Hominem Abusive]]
+3. [[False Dilemma]]
+4. [[False Dichotomy]]
+5. [[Slippery Slope]]
+
+### Attacks on the person
+6. [[Ad Hominem Circumstantial]]
+7. [[Tu Quoque]]
+8. [[Ad Hominem Circumstantial Tu Quoque]]
+9. [[Poisoning the Well]]
+10. [[Guilt by Association]]
+11. [[Genetic Fallacy]]
+12. [[Appeal to Motive]]
+13. [[Godwin Reductio Ad Hitlerum]]
+
+### Appeals that replace reasons
+14. [[Appeal to Authority]]
+15. [[Appeal to Popularity]]
+16. [[Appeal to Tradition]]
+17. [[Appeal to Novelty]]
+18. [[Appeal to Nature]]
+19. [[Appeal to Emotion]]
+20. [[Appeal to Fear]]
+21. [[Appeal to Pity]]
+22. [[Appeal to Force]]
+23. [[Appeal to Consequences]]
+
+### Circular, evasive and burden fallacies
+24. [[Begging the Question]]
+25. [[Complex Question]]
+26. [[Loaded Question]]
+27. [[Red Herring]]
+28. [[Whataboutism]]
+29. [[Shifting the Burden]]
+30. [[Special Pleading]]
+31. [[No True Scotsman]]
+32. [[Moving Goalposts]]
+33. [[Motte and Bailey]]
+34. [[Fallacy Fallacy]]
+
+### Language fallacies
+35. [[Equivocation]]
+36. [[Amphiboly]]
+37. [[Accent]]
+38. [[Fallacy of Composition]]
+39. [[Fallacy of Division]]
+40. [[Continuum Fallacy]]
+41. [[Converse Accident]]
+
+### Causal fallacies
+42. [[False Cause]]
+43. [[Post Hoc Ergo Propter Hoc]]
+44. [[Cum Hoc Ergo Propter Hoc]]
+45. [[Reverse Causation]]
+46. [[Single Cause]]
+47. [[Regression Fallacy]]
+48. [[Gambler's Fallacy]]
+
+### Evidence and statistics fallacies
+49. [[Hasty Generalization]]
+50. [[Cherry-Picking]]
+51. [[Suppressed Evidence]]
+52. [[Quote Mining]]
+53. [[Survivorship Bias]]
+54. [[Texas Sharpshooter]]
+55. [[Base-Rate Neglect]]
+56. [[Misuse of Averages]]
+57. [[Simpson's Paradox]]
+58. [[Ecological Fallacy]]
+59. [[Misleading Axes]]
+60. [[P-Hacking]]
+
+### Conversation tactics that act as fallacies
+61. [[Gish Gallop]]
+62. [[Sealioning]]
+63. [[Concern Trolling]]
+64. [[DARVO]]
+65. [[Kafkatrapping]]
+
 ## All notes (65)
 
 - [[Accent]] — A fallacy where the emphasis (accent) placed on different words changes a sentence's meaning, and the argument relies on one...

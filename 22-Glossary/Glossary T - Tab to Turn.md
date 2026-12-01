@@ -139,3 +139,8 @@ This glossary section covers key terms from **Tab** to **Turn**. Each entry incl
 - [[Group and Ungroup Responses]]
 - [[Prioritizing Responses]]
 - [[Tactic Class Terms Index]]
+
+<!--nav-->
+---
+**Reading order (25/39):** ← Previous: [[Glossary S - Signpost to Straw Man]] · [[Glossary MOC|Section index]] · Next: [[Glossary U - Uniqueness to Utilitarianism]] →
+<!--/nav-->

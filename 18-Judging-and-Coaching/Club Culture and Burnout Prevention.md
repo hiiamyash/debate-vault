@@ -65,3 +65,8 @@ Watch for a debater who stops speaking in group, who skips sessions without reas
 > - [[Everyday Arguments and Relationships]]
 > - [[Running Tournaments and Tabulation]]
 > - [[Coaching Beginners vs Advanced Debaters]]
+
+<!--nav-->
+---
+**Reading order (23/25):** ← Previous: [[Building a Debate Club from Scratch]] · [[Judging and Coaching MOC|Section index]] · Next: [[Equity Policies and Safe Spaces]] →
+<!--/nav-->

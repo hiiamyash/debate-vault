@@ -57,3 +57,8 @@ Students, coaches, and anyone who argues for work or for fun. Choose a track in 
 - [[Debate Lord Code]]
 - [[Reader Tracks]]
 - [[Anatomy of an Argument]]
+
+<!--nav-->
+---
+**Reading order (3/9):** ← Previous: [[How to Read This Book]] · [[Home]] · Next: [[Debate Myths Debunked]] →
+<!--/nav-->

@@ -90,3 +90,8 @@ When evaluating topicality, judges look at these standard metrics:
 - [[Argument Types and Schemes]] - Definition and semantic arguments
 - [[Evidence and Statistics|Evidence Standards]] - Citing dictionaries and authoritative sources
 - [[Policy Stock Issues and Topicality]] - Comprehensive policy debate mechanics
+
+<!--nav-->
+---
+**Reading order (31/44):** ← Previous: [[Legal Reasoning and IRAC]] · [[Real World Debate MOC|Section index]] · Next: [[Legal Exposure in Real-World Debates]] →
+<!--/nav-->

@@ -135,3 +135,8 @@ created: 2026-11-28
 - [[Deontology]] - Kant's connection to rights-based reasoning
 - Utilitarianism - The consequentialist challenge to libertarianism
 - [[Rights-Based Theories]] - The broader natural rights tradition
+
+<!--nav-->
+---
+**Reading order (17/35):** ← Previous: [[Social Liberalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Conservatism]] →
+<!--/nav-->

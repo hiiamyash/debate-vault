@@ -172,3 +172,8 @@ The difference between "require that" (obligation) and "if" (conditional) is cru
 - [[Quantifiers and Predicate Logic Basics]]
 - [[Modal Logic Basics]]
 - [[Reductio ad Absurdum]]
+
+<!--nav-->
+---
+**Reading order (4/28):** ← Previous: [[Truth Tables and Logical Equivalences]] · [[Formal Logic MOC|Section index]] · Next: [[Modus Ponens]] →
+<!--/nav-->

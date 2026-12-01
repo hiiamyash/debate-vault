@@ -56,3 +56,8 @@ Speakers who deliver pre-empts often use signature signposts such as "Our oppone
 - [[Refutation and Rebuttal]]
 - [[Core Debate Skills MOC]]
 - [[Foundations MOC]]
+
+<!--nav-->
+---
+**Reading order (32/40):** ← Previous: [[Anticipating Opponents and Pre-Empts]] · [[Debate Tactics MOC|Section index]] · Next: [[Time Allocation and Strategic Dropping]] →
+<!--/nav-->

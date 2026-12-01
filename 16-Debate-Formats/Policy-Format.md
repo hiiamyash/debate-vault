@@ -121,3 +121,8 @@ To evaluate policy format claims fairly:
 - [[Identifying the Core Clash]] - How policy format structures the central question
 - Motions MOC - How policy format motions differ in structure
 - [[Debate Application - Language as Strategic Tool|Debate Application: Language as Strategic Tool]] - How policy format language integrates with strategy
+
+<!--nav-->
+---
+**Reading order (17/32):** ← Previous: [[Policy Debate CX]] · [[Debate Formats MOC|Section index]] · Next: [[Policy Stock Issues and Topicality]] →
+<!--/nav-->

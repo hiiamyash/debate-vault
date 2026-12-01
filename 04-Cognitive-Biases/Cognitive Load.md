@@ -52,3 +52,8 @@ When teaching a new skill, introduce one element at a time. Combine them only wh
 - [[Countering Speed and Spreading]]
 - [[System 1 vs System 2 Thinking]]
 - Signposting and Structure
+
+<!--nav-->
+---
+**Reading order (3/44):** ← Previous: [[System 1 vs System 2 Thinking]] · [[Cognitive Biases MOC|Section index]] · Next: [[Ten Key Cognitive Biases for Debaters]] →
+<!--/nav-->

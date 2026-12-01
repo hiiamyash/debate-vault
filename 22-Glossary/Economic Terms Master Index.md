@@ -67,3 +67,8 @@ When debating economic topics, teams should be prepared to:
 - [[Tactic Class Terms Index]]
 - [[Bias and Fallacy Quick Reference]]
 - [[Motion Analysis Sketches - 50 Key Motions|Motion Analysis Sketches]]
+
+<!--nav-->
+---
+**Reading order (36/39):** ← Previous: [[Rhetorical Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Format Terms Master Index]] →
+<!--/nav-->

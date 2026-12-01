@@ -62,3 +62,8 @@ On matters of public importance, silence can be read as agreement. Weigh the cos
 > - [[Everyday Arguments and Relationships]]
 > - [[Double-Crux Technique]]
 > - [[Blowback Dynamics and Streisand Effect]]
+
+<!--nav-->
+---
+**Reading order (26/44):** ← Previous: [[Dealing with Trolls and Bad Actors]] · [[Real World Debate MOC|Section index]] · Next: [[Expertise and Credibility]] →
+<!--/nav-->

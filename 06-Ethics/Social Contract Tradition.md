@@ -47,3 +47,8 @@ Hume: no one consented. Utilitarians: legitimacy should depend on results, not o
 - [[John Locke]]
 - [[John Rawls]]
 - [[Jean-Jacques Rousseau]]
+
+<!--nav-->
+---
+**Reading order (25/38):** ← Previous: [[Care Ethics and Feminist Ethics]] · [[Ethics MOC|Section index]] · Next: [[Contractualism - Hobbes]] →
+<!--/nav-->

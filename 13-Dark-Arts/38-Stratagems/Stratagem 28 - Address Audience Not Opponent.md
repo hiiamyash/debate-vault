@@ -71,3 +71,8 @@ In **judged competitive debate**, this is a **losing strategy**. Flow judges pen
 - Stratagem: [[Stratagem 28 - Address Audience Not Opponent|Stratagem 28 - Address the Audience]]
 - Concept: [[Cialdini Principles]]
 - Skill: [[Judge Adaptation]]
+
+<!--nav-->
+---
+**Reading order (70/80):** ← Previous: [[Stratagem 27 - Exploit Their Anger]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 29 - Diversion - Change Subject Smoothly]] →
+<!--/nav-->

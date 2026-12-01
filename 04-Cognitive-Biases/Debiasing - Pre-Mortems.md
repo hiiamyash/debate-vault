@@ -74,3 +74,8 @@ Before a round, imagine you lost and write why. Prepare answers to the top three
 - [[Overconfidence Effect]]
 - [[Biases Affecting You the Debater]]
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (41/44):** ← Previous: [[Debiasing - Consider the Opposite]] · [[Cognitive Biases MOC|Section index]] · Next: [[Debiasing - Red Teams]] →
+<!--/nav-->

@@ -145,3 +145,8 @@ Use repetition to guide judges through complex exchanges:
 - [[Lakoff - Framing and Metaphor]]
 - [[Metaphor and Analogy]]
 - [[Definitions - Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (22/26):** ← Previous: [[Narrative and Imagery]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Rhetorical Question, Anaphora, Tricolon]] →
+<!--/nav-->

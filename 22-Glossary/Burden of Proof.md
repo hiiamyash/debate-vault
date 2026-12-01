@@ -84,3 +84,8 @@ Understanding burdens helps:
 - [[Definitions and Burdens]]
 - [[Debate Lord Code]]
 - [[Formal Logic MOC]]
+
+<!--nav-->
+---
+**Reading order (5/39):** ← Previous: [[Argumentation]] · [[Glossary MOC|Section index]] · Next: [[Glossary A - Ad Hominem to Anchoring]] →
+<!--/nav-->

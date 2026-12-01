@@ -65,3 +65,8 @@ Did I complete four of six sessions? Which session felt hardest? What will I cha
 > - [[Everyday Arguments and Relationships]]
 > - [[Daily 30-Minute Routine]]
 > - [[Monthly Review with Metrics]]
+
+<!--nav-->
+---
+**Reading order (3/53):** ← Previous: [[Daily 30-Minute Routine]] · [[Training and Drills MOC|Section index]] · Next: [[Deliberate Practice Handbook]] →
+<!--/nav-->

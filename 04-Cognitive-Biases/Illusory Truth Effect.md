@@ -62,3 +62,8 @@ To resist illusory truth effects in debate:
 - [[Confirmation Bias]] - Selective repetition reinforcing belief
 - [[Anchoring Bias]] - Initial exposure anchoring later judgments
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (32/44):** ← Previous: [[Moral Licensing]] · [[Cognitive Biases MOC|Section index]] · Next: [[Backfire Effect]] →
+<!--/nav-->

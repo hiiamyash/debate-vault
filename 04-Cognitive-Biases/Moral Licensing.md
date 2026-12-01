@@ -51,3 +51,8 @@ Beware a version in your own conduct: after a particularly honest concession you
 - [[Cialdini Principles - Reciprocity and Commitment]]
 - [[Special Pleading]]
 - [[Heuristics and Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (31/44):** ← Previous: [[Identifiable Victim Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Illusory Truth Effect]] →
+<!--/nav-->

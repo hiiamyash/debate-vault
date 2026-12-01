@@ -86,3 +86,8 @@ This clash appears whenever an opponent claims a moral position is invalid *beca
 - [[Faith vs Reason]] — how belief and justification interact at the grounding level
 - [[Hume's Guillotine]] — the is–ought gap that motivates grounding worries
 - [[Free Will and Determinism]] — freedom's role in choice-made value
+
+<!--nav-->
+---
+**Reading order (37/63):** ← Previous: [[Absurdism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Naturalistic Fallacy (Metaethics)]] →
+<!--/nav-->

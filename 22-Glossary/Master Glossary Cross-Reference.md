@@ -93,3 +93,8 @@ created: 2026-11-29
 - [[Rhetorical Terms Master Index]]
 - [[Tactic Class Terms Index]]
 - [[Bias and Fallacy Quick Reference]]
+
+<!--nav-->
+---
+**Reading order (3/39):** ← Previous: [[Glossary Master Index]] · [[Glossary MOC|Section index]] · Next: [[Argumentation]] →
+<!--/nav-->

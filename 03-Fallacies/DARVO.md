@@ -71,3 +71,8 @@ In cross-ex: **"I notice you're moving immediately to defending and counter-atta
 - [[Gaslighting]]
 - [[Fallacies MOC]]
 - Core Debate Skills MOC: Handling Attacks on Credibility
+
+<!--nav-->
+---
+**Reading order (64/65):** ← Previous: [[Concern Trolling]] · [[Fallacies MOC|Section index]] · Next: [[Kafkatrapping]] →
+<!--/nav-->

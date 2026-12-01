@@ -67,3 +67,8 @@ Judges rank the four teams 1st to 4th (3, 2, 1, 0 points). Opening teams are not
 - [[Whip and Reply]]
 - [[Parliamentary Strategy]]
 - [[Weighing and Impact Calculation]]
+
+<!--nav-->
+---
+**Reading order (5/32):** ← Previous: [[British Parliamentary]] · [[Debate Formats MOC|Section index]] · Next: [[BP Closing Half Strategy]] →
+<!--/nav-->

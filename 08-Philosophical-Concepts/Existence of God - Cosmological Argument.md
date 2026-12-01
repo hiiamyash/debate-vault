@@ -113,3 +113,8 @@ To evaluate cosmological argument claims fairly:
 - [[Problem of Evil]] - The main objection to theistic conclusions
 - [[Faith vs Reason]] - How cosmological arguments interact with religious epistemology
 - [[Deontology]] - How philosophical framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (28/63):** ← Previous: [[Faith vs Reason]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Existence of God - Teleological Argument]] →
+<!--/nav-->

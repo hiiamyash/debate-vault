@@ -56,3 +56,8 @@ In debate round, you may face a hostile crowd (hostile parent judge, hostile roo
 - [[Reading and Adapting to Paradigms]]
 - [[Cultural Adaptation]]
 - [[Persuasion Psychology Master Framework]]
+
+<!--nav-->
+---
+**Reading order (22/29):** ← Previous: [[Deep Canvassing and Street Epistemology]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Handling Identity-Based Attacks]] →
+<!--/nav-->

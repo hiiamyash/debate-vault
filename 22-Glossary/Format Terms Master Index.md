@@ -79,3 +79,8 @@ created: 2026-11-29
 - [[Tactic Class Terms Index]]
 - [[Bias and Fallacy Quick Reference]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (37/39):** ← Previous: [[Economic Terms Master Index]] · [[Glossary MOC|Section index]] · Next: [[Tactic Class Terms Index]] →
+<!--/nav-->

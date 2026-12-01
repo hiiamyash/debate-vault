@@ -118,3 +118,8 @@ The debate becomes a sophisticated game of burden management: who is making argu
 - [[Burdens and Presumptions]] — strategic applications of burden shifting
 - [[Clash and Weighing]] — determining which burden-winning arguments matter most
 - [[Principle of Charity]] — charitable interpretation of burdens and presumptions
+
+<!--nav-->
+---
+**Reading order (17/23):** ← Previous: [[Argument Types and Schemes]] · [[Foundations MOC|Section index]] · Next: [[Argument Mapping]] →
+<!--/nav-->

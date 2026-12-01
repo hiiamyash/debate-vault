@@ -85,3 +85,8 @@ Fact-checked 2026-11-28 against:
 - Nobel Prize biography (https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/)
 - Princeton / NYT obituary, March 2024
 - Kahneman, Thinking, Fast and Slow (2011)
+
+<!--nav-->
+---
+**Reading order (44/48):** ← Previous: [[Jonathan Haidt]] · [[Thinkers MOC|Section index]] · Next: [[Amos Tversky]] →
+<!--/nav-->

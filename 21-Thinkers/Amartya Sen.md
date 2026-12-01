@@ -79,3 +79,8 @@ Fact-checked 2026-11-28 against:
 - Nobel Prize biography (https://www.nobelprize.org/prizes/economic-sciences/1998/sen/biographical/)
 - Britannica, 'Amartya Sen'
 - Stanford Encyclopedia of Philosophy, 'The Capability Approach'
+
+<!--nav-->
+---
+**Reading order (38/48):** ← Previous: [[Saul Alinsky]] · [[Thinkers MOC|Section index]] · Next: [[Martha Nussbaum]] →
+<!--/nav-->

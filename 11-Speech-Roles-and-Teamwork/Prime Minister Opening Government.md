@@ -141,3 +141,8 @@ Conversely, a weak PM:
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (6/21):** ← Previous: [[Rebuilding Your Case]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Leader of Opposition Opening Opposition]] →
+<!--/nav-->

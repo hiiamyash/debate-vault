@@ -91,3 +91,8 @@ The Contrast Pair exploits **perceptual contrast** and the **anchoring bias**. W
 - Thinker: [[Arthur Schopenhauer]], [[Robert Cialdini]]
 - Bias: [[Anchoring Bias]], Contrast Effect
 - Concept: [[Framing and Reframing]], [[Overton Window Shifting]], [[Choosing a Weighing Mechanism]]
+
+<!--nav-->
+---
+**Reading order (55/80):** ← Previous: [[Stratagem 12 - Favorable Metaphors and Labels]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 14 - Claim Victory Despite Defeat]] →
+<!--/nav-->

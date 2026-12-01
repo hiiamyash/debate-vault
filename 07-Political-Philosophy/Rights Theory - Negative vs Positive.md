@@ -124,3 +124,8 @@ What counts as a positive right varies by culture. The US emphasizes negative ri
 - [[The State - Role, Limits, Federalism]] - State's obligations to rights realization
 - [[Rights-Based Theories]] - Broader philosophical approach to rights
 - [[Equality - Forms and Tensions]] - How different rights relate to equality concepts
+
+<!--nav-->
+---
+**Reading order (4/35):** ← Previous: [[Liberty - Negative vs Positive]] · [[Political Philosophy MOC|Section index]] · Next: [[Human Rights and Group Rights]] →
+<!--/nav-->

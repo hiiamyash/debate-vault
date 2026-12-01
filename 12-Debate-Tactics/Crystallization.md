@@ -56,3 +56,8 @@ Whip/reply speakers using phrases like "This debate comes down to...", "The only
 - [[Whip and Reply]]
 - [[Strategic Thinking]]
 - [[Concession Judo]]
+
+<!--nav-->
+---
+**Reading order (22/40):** ← Previous: [[Kill Shot Technique]] · [[Debate Tactics MOC|Section index]] · Next: [[Refuting Appeals to Emotion]] →
+<!--/nav-->

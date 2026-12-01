@@ -93,3 +93,8 @@ This theme encompasses motions about government action, electoral politics, cons
 - [[Law Justice Motions]]
 - [[Law Justice Motions]]
 - [[Format Comparison]]
+
+<!--nav-->
+---
+**Reading order (4/17):** ← Previous: [[Motions - Ethics and Philosophy]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - International Relations]] →
+<!--/nav-->

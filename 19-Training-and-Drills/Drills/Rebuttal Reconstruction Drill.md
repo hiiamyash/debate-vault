@@ -63,3 +63,8 @@ Speech: 'Ride-sharing lowers prices and gives drivers flexibility.' Reconstructi
 - [[Refutation and Rebuttal]]
 - [[Deliberate Practice Handbook|Deliberate Practice]]
 - [[Solo Training Drills]]
+
+<!--nav-->
+---
+**Reading order (33/53):** ← Previous: [[Rebuttal Tennis]] · [[Training and Drills MOC|Section index]] · Next: [[Why So What Ladder]] →
+<!--/nav-->

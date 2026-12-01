@@ -84,3 +84,8 @@ created: 2026-11-28
 - [[Availability Heuristic]]
 - [[Cialdini Principles]]
 - [[Elaboration Likelihood Model]]
+
+<!--nav-->
+---
+**Reading order (15/65):** ← Previous: [[Appeal to Authority]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Tradition]] →
+<!--/nav-->

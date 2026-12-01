@@ -175,3 +175,8 @@ A well-architected case provides:
 - [[Building Burdens and Win Conditions]]
 - [[Setting the Stage - Framing and Definitions]]
 - [[Standards and Value Frameworks]]
+
+<!--nav-->
+---
+**Reading order (31/68):** ← Previous: [[Constructing a Case]] · [[Core Debate Skills MOC|Section index]] · Next: [[Case Themes and Team Line]] →
+<!--/nav-->

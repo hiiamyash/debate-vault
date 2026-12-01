@@ -79,3 +79,8 @@ While the World Universities Debating Championship (WUDC) and European Universit
 - 17-Real-World-Debate/Persuasive Business Writing - International communication skills for cross-circuit debating
 - 18-Judging-and-Coaching/Judge Decision Process and Ballots - Judging criteria across formats
 - 17-Real-World-Debate/Handling Q&A Under Pressure - Adapting to unfamiliar judging pools
+
+<!--nav-->
+---
+**Reading order (42/44):** ← Previous: [[Enforcers and Penalties]] · [[Real World Debate MOC|Section index]] · Next: [[Muhammad Ali Oxford Speech Debate Motions]] →
+<!--/nav-->

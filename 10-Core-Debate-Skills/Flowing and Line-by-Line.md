@@ -100,3 +100,8 @@ To prevent flowing from introducing cognitive biases:
 - [[Weighing and Impact Calculation]] - How flowed arguments feed into the weighing path
 - [[Debate Application - Designing Bias-Resistant Arguments|Debate Application: Designing Bias-Resistant Arguments]] - Countering flow manipulation
 - [[Evidence Cards and Tagging]] - How evidence tracking complements flowing
+
+<!--nav-->
+---
+**Reading order (65/68):** ← Previous: [[Flowing and Note-Taking]] · [[Core Debate Skills MOC|Section index]] · Next: [[CX POIs and Questioning]] →
+<!--/nav-->

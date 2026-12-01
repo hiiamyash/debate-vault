@@ -92,3 +92,8 @@ created: 2026-11-28
 - Concept: [[Policy Debate Specifics]]
 - Tactic: [[Advanced Refutation]]
 - Tactic: [[Advanced Questioning]]
+
+<!--nav-->
+---
+**Reading order (38/40):** ← Previous: [[Parliamentary Strategy]] · [[Debate Tactics MOC|Section index]] · Next: [[Value Debate Specifics]] →
+<!--/nav-->

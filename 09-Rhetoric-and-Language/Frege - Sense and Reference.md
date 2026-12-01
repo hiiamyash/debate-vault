@@ -141,3 +141,8 @@ Frege's distinction helps debaters diagnose different types of errors in definit
 - [[Speech Acts - Austin]]
 - [[Grice - Conversational Implicature]]
 - [[Frege - Sense and Reference]] (this note)
+
+<!--nav-->
+---
+**Reading order (11/26):** ← Previous: [[Philosophy of Language - Wittgenstein]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Grice - Conversational Implicature]] →
+<!--/nav-->

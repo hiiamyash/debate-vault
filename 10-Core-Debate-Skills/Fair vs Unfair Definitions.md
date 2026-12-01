@@ -90,3 +90,8 @@ Unfair definitions are a procedural weapon. If you accept them, you debate on th
 - [[Definitions and Burdens]]
 - [[Identifying the Core Clash]]
 - [[Setting the Stage - Framing and Definitions|Setting the Stage: Framing and Definitions]]
+
+<!--nav-->
+---
+**Reading order (8/68):** ← Previous: [[Definitions and Burdens]] · [[Core Debate Skills MOC|Section index]] · Next: [[Rebutting Unfair Definitions]] →
+<!--/nav-->

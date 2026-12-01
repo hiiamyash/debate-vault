@@ -76,3 +76,8 @@ Without clash, there is no resolution. Without comparison, there is no decision.
 - [[Weighing Metrics]]
 - [[Building Burdens and Win Conditions]]
 - [[Counterfactual and Status Quo]]
+
+<!--nav-->
+---
+**Reading order (43/68):** ← Previous: [[Presumption]] · [[Core Debate Skills MOC|Section index]] · Next: [[Identifying the Core Clash]] →
+<!--/nav-->

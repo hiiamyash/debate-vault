@@ -74,3 +74,8 @@ Impromptu skills transfer directly to BP and parliamentary formats, where the mo
 - [[Evidence and Statistics]]
 - [[Speaking Fundamentals for Complete Beginners]]
 - [[Public Forum Debate]]
+
+<!--nav-->
+---
+**Reading order (27/32):** ← Previous: [[Online and Hybrid Debates]] · [[Debate Formats MOC|Section index]] · Next: [[Congressional Debate and Mock Trial]] →
+<!--/nav-->

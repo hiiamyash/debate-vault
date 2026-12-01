@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Edward Said'
 - Stanford Encyclopedia of Philosophy / Columbia University obituary 2003
 - Said, Orientalism (1978), Introduction
+
+<!--nav-->
+---
+**Reading order (33/48):** ← Previous: [[Frantz Fanon]] · [[Thinkers MOC|Section index]] · Next: [[Mahatma Gandhi]] →
+<!--/nav-->

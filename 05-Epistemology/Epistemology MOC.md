@@ -14,6 +14,42 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Epistemology: 22 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Knowledge and belief
+1. [[Knowledge vs Belief vs Opinion]]
+2. [[Justified True Belief and Gettier]]
+3. [[Foundationalism vs Coherentism]]
+4. [[Reliabilism]]
+5. [[Skepticism]]
+
+### Sources of knowledge
+6. [[Rationalism]]
+7. [[Empiricism]]
+8. [[Constructivism]]
+9. [[Pragmatism]]
+10. [[Testimony and Trust]]
+
+### Science and evidence
+11. [[Scientific Method and Falsifiability]]
+12. [[Occam's Razor]]
+13. [[Evidence Hierarchy]]
+14. [[Bayesian Reasoning]]
+15. [[Paradigms and Research Programs]]
+16. [[Replication Crisis]]
+
+### Truth, objectivity and burden
+17. [[Relativism vs Objectivity]]
+18. [[Hume's Guillotine]]
+19. [[Burden of Proof and Extraordinary Claims]]
+
+### Misinformation and debate use
+20. [[Misinformation and Disinformation]]
+21. [[Conspiracy Theories]]
+22. [[Debate Application - Burden, Clashing Studies, Expert Disagreement]]
+
 ## All notes (22)
 
 - [[Bayesian Reasoning]] — Bayesian reasoning is a branch of probability theory that updates beliefs based on new evidence, treating degrees of belief as...

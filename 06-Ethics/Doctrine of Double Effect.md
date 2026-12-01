@@ -114,3 +114,8 @@ To evaluate DDE claims fairly:
 - Non-Injury vs. Beneficence - A common conflict within ethical frameworks
 - [[Moral Relativism]] - Contrasted with DDE's objective conditions
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (18/38):** ← Previous: [[Act-Omission Distinction]] · [[Ethics MOC|Section index]] · Next: [[Virtue Ethics]] →
+<!--/nav-->

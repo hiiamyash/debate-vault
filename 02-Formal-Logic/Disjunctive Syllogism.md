@@ -122,3 +122,8 @@ Disjunctive syllogism is the logical backbone of **policy option analysis**, **i
 - [[Validity vs Soundness]]
 - [[Syllogism]]
 - [[False Dilemma]]
+
+<!--nav-->
+---
+**Reading order (8/28):** ← Previous: [[Hypothetical Syllogism]] · [[Formal Logic MOC|Section index]] · Next: [[Conjunction and Simplification]] →
+<!--/nav-->

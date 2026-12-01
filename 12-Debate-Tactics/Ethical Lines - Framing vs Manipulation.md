@@ -99,3 +99,8 @@ Your opponent can defeat ethical framing by: (a) arguing that your "honest" fram
 - [[Strategic Vagueness and Weasel Words]] — Dark Arts technique you should avoid
 - [[Poisoning the Well]] — similar manipulative technique
 - [[Reading the Room - Judge and Audience]] — related tactic about adaptation to ethics-aware judges
+
+<!--nav-->
+---
+**Reading order (3/40):** ← Previous: [[Path to Victory - Round Strategy]] · [[Debate Tactics MOC|Section index]] · Next: [[Side Choice and Side-Bias Myth]] →
+<!--/nav-->

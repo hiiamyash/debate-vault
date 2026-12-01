@@ -80,3 +80,8 @@ For three contested topics, list the strongest dissenters and the best evidence 
 - Related: [[Bandwagon Effect]]
 - Related: [[In-Group Bias]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (31/80):** ← Previous: [[Gaslighting]] · [[Dark Arts MOC|Section index]] · Next: [[Ridicule and Mockery as Weapons]] →
+<!--/nav-->

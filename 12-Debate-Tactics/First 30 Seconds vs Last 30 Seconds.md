@@ -98,3 +98,8 @@ Your opponent can defeat bookend framing by: (a) arguing that your opening was i
 - [[Reading the Room - Judge and Audience]] — related tactic about reading judges
 - [[Advanced Turns - Link and Impact]] — related tactic about crystallization
 - [[Pincer Arguments]] — related tactic about bookending opponents
+
+<!--nav-->
+---
+**Reading order (10/40):** ← Previous: [[Agenda Control in Unmoderated Debates]] · [[Debate Tactics MOC|Section index]] · Next: [[Advanced Refutation]] →
+<!--/nav-->

@@ -108,3 +108,8 @@ Mindfulness and routine serve as a **cognitive reset**:
 - [[Resilience After a Bad Round]]
 - [[Persuasion Psychology MOC]]
 - [[Delivery and Style]]
+
+<!--nav-->
+---
+**Reading order (27/29):** ← Previous: [[Managing Adrenaline and Anxiety]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Training for Peak Performance]] →
+<!--/nav-->

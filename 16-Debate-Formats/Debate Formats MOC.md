@@ -14,6 +14,50 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Debate Formats: 32 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Choosing a format
+1. [[Master Format Guide]]
+2. [[Format Comparison and Choosing Your Path]]
+3. [[Format Comparison]]
+
+### Parliamentary
+4. [[British Parliamentary]]
+5. [[BP Opening Half Strategy]]
+6. [[BP Closing Half Strategy]]
+7. [[World Schools Debating Championships]]
+8. [[WSDC Style Content Strategy]]
+9. [[Asian Parliamentary and Australs]]
+10. [[American Parliamentary APDA and NPDA]]
+11. [[Canadian Parliamentary]]
+12. [[Indian Parliamentary Debate]]
+13. [[Indian and Regional Formats]]
+14. [[World Parliamentary]]
+15. [[Parliamentary Impromptu Mechanics]]
+
+### US school formats
+16. [[Policy Debate CX]]
+17. [[Policy-Format]]
+18. [[Policy Stock Issues and Topicality]]
+19. [[Lincoln Douglas Debate]]
+20. [[LD Framework Construction]]
+21. [[Public Forum Debate]]
+22. [[Public Forum Evidence Standards]]
+
+### Public and special formats
+23. [[Oxford Union Style]]
+24. [[Karl Popper and Oxford Styles]]
+25. [[Political and Televised Debates]]
+26. [[Online and Hybrid Debates]]
+27. [[Impromptu and Extemporaneous Speaking]]
+28. [[Congressional Debate and Mock Trial]]
+29. [[Moot Court]]
+30. [[Extemporaneous Moot Court]]
+31. [[Supreme Court]]
+32. [[Ladies' Debate]]
+
 ## All notes (32)
 
 - [[American Parliamentary APDA and NPDA]] — APDA (American Parliamentary Debate Association) and NPDA (National Parliamentary Debate Association) are the two main...

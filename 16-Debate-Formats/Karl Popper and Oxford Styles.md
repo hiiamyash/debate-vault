@@ -77,3 +77,8 @@ In the traditional Oxford Union debate, speakers propose and oppose a motion in 
 - [[Constructing a Case]]
 - [[Definitions and Burdens]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (24/32):** ← Previous: [[Oxford Union Style]] · [[Debate Formats MOC|Section index]] · Next: [[Political and Televised Debates]] →
+<!--/nav-->

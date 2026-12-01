@@ -45,3 +45,8 @@ Proposition claims: 'The new rail line will open in three years and cost 2 billi
 - [[Debiasing - Pre-Mortems]]
 - [[Sunk Cost Fallacy]]
 - [[Daniel Kahneman]]
+
+<!--nav-->
+---
+**Reading order (9/44):** ← Previous: [[Dunning-Kruger Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[Hindsight Bias]] →
+<!--/nav-->

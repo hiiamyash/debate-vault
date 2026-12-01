@@ -87,3 +87,8 @@ The formal engine is Bayes' theorem (see [[Bayesian Reasoning]]); probabilistic 
 - [[Availability Heuristic]] — the specific bias that inflates detailed stories
 - [[Existential Risk]] — the hardest probabilistic-weighing arena
 - [[Motivated Reasoning]] — the enemy of updating
+
+<!--nav-->
+---
+**Reading order (8/63):** ← Previous: [[Counterfactuals and Possible Worlds]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Probability and Statistics]] →
+<!--/nav-->

@@ -94,3 +94,8 @@ The price of deduction's certainty is brittleness: a valid argument with one fal
 - [[Induction Fallacy]] — where probability-based reasoning goes wrong instead
 - [[Probabilistic Reasoning]] — the honest alternative when certainty is unavailable
 - [[Hypothetical Syllogism]] — chaining conditionals deductively
+
+<!--nav-->
+---
+**Reading order (2/63):** ← Previous: [[Critical Thinking]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Induction Fallacy]] →
+<!--/nav-->

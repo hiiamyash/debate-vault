@@ -95,3 +95,8 @@ The line sounds reasonable because practical frictions exist: costs, enforcement
 - Format: [[Policy Debate Specifics]]
 - Skill: [[Weighing and Impact Calculation]]
 - Thinker: [[Immanuel Kant]]
+
+<!--nav-->
+---
+**Reading order (75/80):** ← Previous: [[Stratagem 32 - Put Thesis in Hated Category]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 34 - Press Point When They Dodge]] →
+<!--/nav-->

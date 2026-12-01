@@ -66,3 +66,8 @@ Giving the result without reasons, rewarding only style, and using vague words l
 > - [[Everyday Arguments and Relationships]]
 > - [[What Judges Actually Remember]]
 > - [[Writing for the Judge]]
+
+<!--nav-->
+---
+**Reading order (3/25):** ← Previous: [[Understanding Judges]] · [[Judging and Coaching MOC|Section index]] · Next: [[Flowing as a Judge]] →
+<!--/nav-->

@@ -79,3 +79,8 @@ To develop deliberate, purposeful gestures that reinforce your words and enhance
 - [(Pause Drill)]]
 - [[Authority Without Arrogance|Presence]]
 - Vocal Dynamics
+
+<!--nav-->
+---
+**Reading order (51/53):** ← Previous: [[Pause Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Tongue Twisters and Articulation]] →
+<!--/nav-->

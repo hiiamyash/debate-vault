@@ -63,3 +63,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Muhammad Ali Oxford Speech]]
 - [[Political and Televised Debates]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (15/22):** ← Previous: [[Munk Debates]] · [[Case Studies MOC|Section index]] · Next: [[Landmark Courtroom Cross-Examinations]] →
+<!--/nav-->

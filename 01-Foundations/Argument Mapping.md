@@ -92,3 +92,8 @@ To transform messy, real-world arguments into clear visual structures that revea
 - [[Formal Logic MOC|Formal Logic]]
 - [[Burden of Proof]]
 - [[Constructing a Case|Case Construction]]
+
+<!--nav-->
+---
+**Reading order (18/23):** ← Previous: [[Burdens and Presumptions]] · [[Foundations MOC|Section index]] · Next: [[Bayesian Intuition and Belief Updating]] →
+<!--/nav-->

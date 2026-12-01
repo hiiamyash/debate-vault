@@ -91,3 +91,8 @@ Judges rarely say "that team thought critically" on a ballot; instead they rewar
 - [[Straw Man]] — the fairness failure that invites easy, dishonest wins
 - [[Burden of Proof and Extraordinary Claims]] — proportioning belief to evidence in practice
 - [[Replication Crisis]] — why "a study says" is the beginning of scrutiny, not the end
+
+<!--nav-->
+---
+**Reading order (1/63):** [[Philosophical Concepts MOC|Section index]] · Next: [[Deductive Reasoning]] →
+<!--/nav-->

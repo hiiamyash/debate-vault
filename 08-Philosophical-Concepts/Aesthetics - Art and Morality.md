@@ -80,3 +80,8 @@ Aesthetics and Morality arguments appear in debates about censorship, artistic f
 - [[Ethics MOC]]
 - [[Misinformation and Disinformation]]
 - [[Justice - Procedural and Transitional]]
+
+<!--nav-->
+---
+**Reading order (48/63):** ← Previous: [[Cultural Appropriation]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Plato's Apology]] →
+<!--/nav-->

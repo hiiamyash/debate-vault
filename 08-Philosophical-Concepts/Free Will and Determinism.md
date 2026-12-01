@@ -111,3 +111,8 @@ In debates about criminal justice, the free will question determines whether pun
 - [[Existentialism]]
 - [[Consciousness and the Hard Problem]]
 - [[Science and Values]]
+
+<!--nav-->
+---
+**Reading order (24/63):** ← Previous: [[AI Consciousness]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Compatibilism and Incompatibilism]] →
+<!--/nav-->

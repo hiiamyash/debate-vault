@@ -129,3 +129,8 @@ Because the K changes what counts as winning, most K rounds collapse into a **fr
 - [[Science and Values]]
 - [[Philosophy of Technology - Autonomy]]
 - [[Cultural Appropriation]]
+
+<!--nav-->
+---
+**Reading order (56/63):** ← Previous: [[Critical Theory]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Marxist Theory and Frankfurt School]] →
+<!--/nav-->

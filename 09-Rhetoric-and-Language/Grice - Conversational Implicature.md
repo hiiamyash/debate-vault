@@ -165,3 +165,8 @@ CX is particularly rich for implicature work:
 - [[Philosophy of Language - Wittgenstein]]
 - [[Speech Acts - Austin]]
 - [[Grice - Conversational Implicature]] (this note)
+
+<!--nav-->
+---
+**Reading order (12/26):** ← Previous: [[Frege - Sense and Reference]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Speech Acts - Austin]] →
+<!--/nav-->

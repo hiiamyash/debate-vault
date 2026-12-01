@@ -59,3 +59,8 @@ Critics worry that rules limit free argument; supporters say safety is needed fo
 > - [[Everyday Arguments and Relationships]]
 > - [[Running Tournaments and Tabulation]]
 > - [[Club Culture and Burnout Prevention]]
+
+<!--nav-->
+---
+**Reading order (24/25):** ← Previous: [[Club Culture and Burnout Prevention]] · [[Judging and Coaching MOC|Section index]] · Next: [[Running Tournaments and Tabulation]] →
+<!--/nav-->

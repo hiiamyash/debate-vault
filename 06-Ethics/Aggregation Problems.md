@@ -118,3 +118,8 @@ To evaluate aggregation problem claims fairly:
 - Derek Parfit - The philosopher who formulated the repugnant conclusion
 - [[Bentham and Mill]] - Classical utilitarians who faced (but didn't fully solve) these problems
 - [[Peter Singer and Modern Utilitarianism]] - Singer's preference utilitarianism also faces aggregation difficulties
+
+<!--nav-->
+---
+**Reading order (9/38):** ← Previous: [[Negative Utilitarianism]] · [[Ethics MOC|Section index]] · Next: [[Peter Singer and Modern Utilitarianism]] →
+<!--/nav-->

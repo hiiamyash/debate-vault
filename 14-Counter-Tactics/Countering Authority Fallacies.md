@@ -59,3 +59,8 @@ The opponent cites authority figures or institutions as primary evidence, uses p
 - [[Fallacy Fallacy]]
 - [[Refutation and Rebuttal]]
 - [[Definitions|Definition Analysis]]
+
+<!--nav-->
+---
+**Reading order (15/33):** ← Previous: [[Countering Fabricated Evidence]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Anchoring]] →
+<!--/nav-->

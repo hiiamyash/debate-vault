@@ -103,3 +103,8 @@ The CI is the **sharpest deontological weapon** in competitive debate. It turns 
 - [[Deontology]]
 - [[Kant's Categorical Imperative]]
 - [[Kant's Categorical Imperative]]
+
+<!--nav-->
+---
+**Reading order (14/38):** ← Previous: [[Kantian Deontology]] · [[Ethics MOC|Section index]] · Next: [[Prima Facie Duties]] →
+<!--/nav-->

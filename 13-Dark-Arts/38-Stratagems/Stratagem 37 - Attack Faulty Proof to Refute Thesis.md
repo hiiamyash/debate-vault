@@ -94,3 +94,8 @@ This is the **fallacy fallacy**: because an argument is bad, its conclusion must
 - Similar: [[Stratagem 3 - Generalization Attack|Stratagem 3: Generalization Attack]], [[Stratagem 25 - Counter-Instance|Stratagem 25: Counter-Instance]]
 - Skill: [[Refutation and Rebuttal]], [[Burden of Proof]]
 - Concept: [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (79/80):** ← Previous: [[Stratagem 36 - Bewilder with BombastJargon]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 38 - Go Personal (Last Resort)]] →
+<!--/nav-->

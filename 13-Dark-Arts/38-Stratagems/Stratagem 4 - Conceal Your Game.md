@@ -102,3 +102,8 @@ Conceal Your Game is the **Socratic method weaponized**. In constructive dialogu
 - Thinker: [[Arthur Schopenhauer]]
 - Bias: [[Cialdini Principles - Reciprocity and Commitment|Commitment and Consistency]]
 - Concept: [[Getting Concessions - Small Safe Agreements|Getting Concessions: Small Safe Agreements]]
+
+<!--nav-->
+---
+**Reading order (46/80):** ← Previous: [[Stratagem 3 - Generalization Attack]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 5 - Use Opponent's Beliefs (Ad Hominem)]] →
+<!--/nav-->

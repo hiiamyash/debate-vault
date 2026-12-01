@@ -67,3 +67,8 @@ Traditional LD judges look for a clear **value** (what is most important), a **c
 - [[Public Forum Debate]]
 - [[Policy Debate CX|Policy Debate (Cross Examination)]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (19/32):** ← Previous: [[Policy Stock Issues and Topicality]] · [[Debate Formats MOC|Section index]] · Next: [[LD Framework Construction]] →
+<!--/nav-->

@@ -161,3 +161,8 @@ Who has the stronger expert consensus?
 - Expert Disagreement
 - [[Paradigms and Research Programs]]
 - [[Replication Crisis]]
+
+<!--nav-->
+---
+**Reading order (22/22):** ← Previous: [[Conspiracy Theories]] · [[Epistemology MOC|Section index]]
+<!--/nav-->

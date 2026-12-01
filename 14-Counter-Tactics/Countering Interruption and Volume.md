@@ -99,3 +99,8 @@ Your interruption defense can be defeated by: (a) arguing you're being evasive b
 - [[When to Walk Away]] — related counter for unwinnable situations
 - [[Master Counter-Strategy Matrix]] — unified defense catalog
 - [[Coaching Frameworks]] — related skill for handling pressure
+
+<!--nav-->
+---
+**Reading order (31/33):** ← Previous: [[Countering Tilt and Provocation]] · [[Counter Tactics MOC|Section index]] · Next: [[Counter Steelmanning]] →
+<!--/nav-->

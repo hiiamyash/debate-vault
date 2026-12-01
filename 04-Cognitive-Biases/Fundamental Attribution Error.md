@@ -76,3 +76,8 @@ Key moves:
 - [[Confirmation Bias]]
 - [[Moral Foundations Theory]]
 - [[The Debater's Mindset]]
+
+<!--nav-->
+---
+**Reading order (23/44):** ← Previous: [[Halo Effect]] · [[Cognitive Biases MOC|Section index]] · Next: [[In-Group Bias]] →
+<!--/nav-->

@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Hannah Arendt'
 - Britannica, 'Hannah Arendt'
 - Arendt, The Origins of Totalitarianism (1951)
+
+<!--nav-->
+---
+**Reading order (25/48):** ← Previous: [[Popper]] · [[Thinkers MOC|Section index]] · Next: [[Isaiah Berlin]] →
+<!--/nav-->

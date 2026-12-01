@@ -155,3 +155,8 @@ Logic/Causation                 Consequence/Valuation
 - [[Weighing Metrics]]
 - [[Engagement - Meeting Best Argument]]
 - [[What Is Clash and Why Comparative]]
+
+<!--nav-->
+---
+**Reading order (63/68):** ← Previous: [[Clash and Weighing]] · [[Core Debate Skills MOC|Section index]] · Next: [[Flowing and Note-Taking]] →
+<!--/nav-->

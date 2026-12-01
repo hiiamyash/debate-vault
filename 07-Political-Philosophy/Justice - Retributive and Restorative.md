@@ -104,3 +104,8 @@ To evaluate justice framework claims fairly:
 - [[Rights Theory - Negative vs Positive|Rights Theory: Negative vs Positive]] - How justice frameworks relate to rights
 - [[The State - Role, Limits, Federalism|The State: Role, Limits, Federalism]] - How justice frameworks affect questions of state scope
 - [[Running Principled vs Consequentialist Arguments]] - How political framework affects debate strategy
+
+<!--nav-->
+---
+**Reading order (10/35):** ← Previous: [[Justice - Procedural and Transitional]] · [[Political Philosophy MOC|Section index]] · Next: [[Rawls' Theory of Justice]] →
+<!--/nav-->

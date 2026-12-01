@@ -87,3 +87,8 @@ Two further dimensions usually enter: **reversibility** (can the harm be undone?
 - [[Existential Risk]] — where magnitude saturates and probability carries the debate
 - [[Bayesian Reasoning]] — how to update the probability dimension as evidence arrives
 - [[What Is Clash and Why Comparative|Comparative Worlds]] — the two-world frame within which MPT comparisons happen
+
+<!--nav-->
+---
+**Reading order (10/63):** ← Previous: [[Probability and Statistics]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Game Theory for Debaters]] →
+<!--/nav-->

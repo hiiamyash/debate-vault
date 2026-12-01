@@ -104,3 +104,8 @@ Nonverbal cues operate primarily in **System 1** (fast, unconscious processing).
 - [[Managing Adrenaline and Anxiety]]
 - [[Persuasion Psychology MOC]]
 - [[Delivery and Style]]
+
+<!--nav-->
+---
+**Reading order (25/29):** ← Previous: [[Humor, Humility, and Warmth]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Managing Adrenaline and Anxiety]] →
+<!--/nav-->

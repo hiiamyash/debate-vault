@@ -76,3 +76,8 @@ This distinction appears whenever debaters invoke scientific consensus ("the sci
 - [[Utilitarianism]]
 - [[Moral Realism]]
 - [[Hume's Guillotine]]
+
+<!--nav-->
+---
+**Reading order (17/63):** ← Previous: [[Time]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Philosophy of Mind]] →
+<!--/nav-->

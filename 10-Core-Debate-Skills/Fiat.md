@@ -54,3 +54,8 @@ If your argument starts with 'the government would never...', ask whether you ar
 - [[Counter-Model and Counter-Proposal]]
 - [[The Model and Mechanism]]
 - [[Counterfactual and Status Quo]]
+
+<!--nav-->
+---
+**Reading order (38/68):** ← Previous: [[Counterfactual and Status Quo]] · [[Core Debate Skills MOC|Section index]] · Next: [[Stakeholder Analysis]] →
+<!--/nav-->

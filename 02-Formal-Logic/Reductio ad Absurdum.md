@@ -132,3 +132,8 @@ RAA is the logical engine behind **rebuttal by contradiction**, **testing defini
 - [[Syllogism]]
 - [[Straw Man]]
 - [[Slippery Slope]]
+
+<!--nav-->
+---
+**Reading order (20/28):** ← Previous: [[Conditional Proof]] · [[Formal Logic MOC|Section index]] · Next: [[Converse and Inverse Errors]] →
+<!--/nav-->

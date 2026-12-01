@@ -94,3 +94,8 @@ The legitimate version is *reductio ad absurdum*: show that a thesis plus true p
 - Similar: [[Stratagem 1 - Extension (Exaggeration)|Stratagem 1: Extension]], [[Stratagem 23 - Provoke Contradiction and Exaggeration|Stratagem 23: Provoke Contradiction]]
 - Fallacy: [[Slippery Slope]], [[Straw Man]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (66/80):** ← Previous: [[Stratagem 23 - Provoke Contradiction and Exaggeration]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 25 - Counter-Instance]] →
+<!--/nav-->

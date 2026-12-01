@@ -93,3 +93,8 @@ This theme encompasses motions that pit moral theories against each other or ask
 - [[Motions - Ethics and Philosophy|Ethics and Philosophy Motions]]
 - [[Law Justice Motions]]
 - [[Format Comparison]]
+
+<!--nav-->
+---
+**Reading order (3/17):** ← Previous: [[Motion Analysis Sketches - 50 Key Motions]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Politics and Governance]] →
+<!--/nav-->

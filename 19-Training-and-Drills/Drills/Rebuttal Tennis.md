@@ -88,3 +88,8 @@ SO WE WIN: _______________________________________
 - [[POI Pressure Drill]]
 - [[Identifying the Core Clash|Clash]]
 - [[Weighing and Impact Calculation|Weighing]]
+
+<!--nav-->
+---
+**Reading order (32/53):** ← Previous: [[Five Ways to Answer This Claim]] · [[Training and Drills MOC|Section index]] · Next: [[Rebuttal Reconstruction Drill]] →
+<!--/nav-->

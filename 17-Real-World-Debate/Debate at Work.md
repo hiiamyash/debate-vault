@@ -72,3 +72,8 @@ See [[Workplace Meetings and Pitches]] and [[Arguing Up, Across, and Down]].
 - [[Everyday Arguments]]
 - [[Social Media Debate Dynamics]]
 - [[Cialdini Principles]]
+
+<!--nav-->
+---
+**Reading order (3/44):** ← Previous: [[Everyday Arguments and Relationships]] · [[Real World Debate MOC|Section index]] · Next: [[Workplace Meetings and Pitches]] →
+<!--/nav-->

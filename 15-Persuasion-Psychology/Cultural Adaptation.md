@@ -53,3 +53,8 @@ Failure to adapt to cultural expectations can lead to arguments that seem valid 
 - [[Reading and Adapting to Paradigms]]
 - [[Persuasion Psychology Master Framework]]
 - [[Managing Adrenaline and Anxiety]]
+
+<!--nav-->
+---
+**Reading order (14/29):** ← Previous: [[Audience Adaptation by Setting]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Judge Types - Lay, Parent, and Flow]] →
+<!--/nav-->

@@ -73,3 +73,8 @@ Write a two-column table for a tactic of your choice: one-shot payoff versus ten
 - Related: [[Reputation Warfare]]
 - Related: [[Strategic Economics of Dirty Tactics]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (4/80):** ← Previous: [[Risk Model - Detection × Penalty + Blowback]] · [[Dark Arts MOC|Section index]] · Next: [[Eristic - Art of Winning Regardless of Truth]] →
+<!--/nav-->

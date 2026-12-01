@@ -75,3 +75,8 @@ Opponent's argument: 'Mandatory voting increases participation, which strengthen
 1. Could a judge write this sentence on the ballot?
 2. Is it true even if the opponent answers?
 3. What is the weakest word? Cut it.
+
+<!--nav-->
+---
+**Reading order (40/53):** ← Previous: [[Extension Finding Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Clarify Then Challenge]] →
+<!--/nav-->

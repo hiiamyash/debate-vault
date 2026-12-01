@@ -169,3 +169,8 @@ Make it clear what you must prove:
 - [[Choosing Arguments]]
 - [[The Model and Mechanism]]
 - [[Framing and Language]]
+
+<!--nav-->
+---
+**Reading order (10/68):** ← Previous: [[Rebutting Unfair Definitions]] · [[Core Debate Skills MOC|Section index]] · Next: [[Ambiguity]] →
+<!--/nav-->

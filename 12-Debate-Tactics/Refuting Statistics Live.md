@@ -66,3 +66,8 @@ You can ask these in thirty seconds. If the answers are weak, you can say: 'That
 - [[Misleading Axes]]
 - [[Base-Rate Neglect]]
 - [[Misuse of Averages]]
+
+<!--nav-->
+---
+**Reading order (24/40):** ← Previous: [[Refuting Appeals to Emotion]] · [[Debate Tactics MOC|Section index]] · Next: [[Steelmanning]] →
+<!--/nav-->

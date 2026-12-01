@@ -80,3 +80,8 @@ created: 2026-11-28
 - [[Motivated Reasoning]]
 - [[Source Credibility and Likeability]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (12/65):** ← Previous: [[Genetic Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[Godwin Reductio Ad Hitlerum]] →
+<!--/nav-->

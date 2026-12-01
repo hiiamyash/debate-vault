@@ -80,3 +80,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Amos Tversky'
 - Stanford News obituary 1996
 - Tversky and Kahneman, Science 185 (1974); Econometrica 47 (1979); Science 211 (1981)
+
+<!--nav-->
+---
+**Reading order (45/48):** ← Previous: [[Daniel Kahneman]] · [[Thinkers MOC|Section index]] · Next: [[Robert Cialdini]] →
+<!--/nav-->

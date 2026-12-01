@@ -56,3 +56,8 @@ This glossary section covers key terms from **Link** to **Longtermism**.
 - [[Longtermism|Longtermism (Philosophical)]]
 - Link
 - [[Existential Risk]]
+
+<!--nav-->
+---
+**Reading order (17/39):** ← Previous: [[Glossary K - Kant to Knifing]] · [[Glossary MOC|Section index]] · Next: [[Glossary M - Mechanism to Motte and Bailey]] →
+<!--/nav-->

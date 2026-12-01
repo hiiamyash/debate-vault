@@ -94,3 +94,8 @@ A label is a compression of a theory into a feeling. When the audience dislikes 
 - Similar: [[Stratagem 12 - Favorable Metaphors and Labels|Stratagem 12: Favorable Metaphors and Labels]], [[Stratagem 5 - Use Opponent's Beliefs (Ad Hominem)|Stratagem 5: Use Opponent's Beliefs]]
 - Fallacy: [[Poisoning the Well]], [[Godwin Reductio Ad Hitlerum]]
 - Bias: [[Framing Effects]]
+
+<!--nav-->
+---
+**Reading order (74/80):** ← Previous: [[Stratagem 31 - Feign Incomprehension]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 33 - True in Theory, False in Practice]] →
+<!--/nav-->

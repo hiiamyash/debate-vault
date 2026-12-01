@@ -154,3 +154,8 @@ Special type of ambiguity involving quantifiers and connectives:
 - [[Grice - Conversational Implicature]]
 - [[Frege - Sense and Reference]]
 - [[Vagueness and Ambiguity]] (this note)
+
+<!--nav-->
+---
+**Reading order (14/26):** ← Previous: [[Speech Acts - Austin]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Essentially Contested Concepts]] →
+<!--/nav-->

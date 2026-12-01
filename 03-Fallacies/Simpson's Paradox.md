@@ -110,3 +110,8 @@ Simpson's Paradox is persuasive because:
 - [[Source Types and Credibility]]
 - [[Debate Application - Language as Strategic Tool]]
 - [[False Cause|Causal Arguments]]
+
+<!--nav-->
+---
+**Reading order (57/65):** ← Previous: [[Misuse of Averages]] · [[Fallacies MOC|Section index]] · Next: [[Ecological Fallacy]] →
+<!--/nav-->

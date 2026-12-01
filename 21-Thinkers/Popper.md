@@ -158,3 +158,8 @@ created: 2026-11-28
 Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Karl Popper' (https://plato.stanford.edu/entries/popper/)
 - Britannica, 'Karl Popper'
+
+<!--nav-->
+---
+**Reading order (24/48):** ← Previous: [[Friedrich Hayek]] · [[Thinkers MOC|Section index]] · Next: [[Hannah Arendt]] →
+<!--/nav-->

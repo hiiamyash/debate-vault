@@ -84,3 +84,8 @@ Natural Law arguments structure debates about bodily autonomy, reproductive righ
 - [[Rule of Law]]
 - [[Rights-Based Theories]]
 - [[Divine Command Theory]]
+
+<!--nav-->
+---
+**Reading order (42/63):** ← Previous: [[Cultural Relativism in Debate]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Legal Positivism]] →
+<!--/nav-->

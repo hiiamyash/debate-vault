@@ -81,3 +81,8 @@ Debaters who identify the core clash build cases that directly answer the motion
 - [[Case Architecture]]
 - [[Engagement - Meeting Best Argument|Engagement: Meeting Best Argument]]
 - [[Spotting Hidden Premises in Motions]]
+
+<!--nav-->
+---
+**Reading order (44/68):** ← Previous: [[What Is Clash and Why Comparative]] · [[Core Debate Skills MOC|Section index]] · Next: [[Engagement - Meeting Best Argument]] →
+<!--/nav-->

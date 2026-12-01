@@ -141,3 +141,8 @@ Use rhetorical questions to pressure opponents:
 - [[Repetition, Rule of Three, Antithesis]]
 - [[Metaphor and Analogy]]
 - [[Definitions - Types and Fights]]
+
+<!--nav-->
+---
+**Reading order (23/26):** ← Previous: [[Repetition, Rule of Three, Antithesis]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Contrast and Call-Back]] →
+<!--/nav-->

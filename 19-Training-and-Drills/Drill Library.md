@@ -147,3 +147,8 @@ Every drill in this library follows these principles:
 - [[Pre-emption in Debate]]
 - [[Frame Control]]
 - [[Whip and Reply]]
+
+<!--nav-->
+---
+**Reading order (15/53):** ← Previous: [[Tournament Preparation and Performance]] · [[Training and Drills MOC|Section index]] · Next: [[Conditional Reasoning Puzzles]] →
+<!--/nav-->

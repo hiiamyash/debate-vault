@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'John Rawls'
 - Britannica, 'John Rawls'
 - Rawls, A Theory of Justice (1971), sections 1 and 5
+
+<!--nav-->
+---
+**Reading order (27/48):** ← Previous: [[Isaiah Berlin]] · [[Thinkers MOC|Section index]] · Next: [[Robert Nozick]] →
+<!--/nav-->

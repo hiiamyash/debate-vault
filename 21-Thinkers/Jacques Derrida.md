@@ -86,3 +86,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Jacques Derrida'
 - Britannica, 'Jacques Derrida'
 - Cardozo Law Review 11 (1990), 'Force of Law'; German Law Journal and Glendinning (Springer, 2016) on 'Deconstruction is justice'
+
+<!--nav-->
+---
+**Reading order (31/48):** ← Previous: [[Michel Foucault]] · [[Thinkers MOC|Section index]] · Next: [[Frantz Fanon]] →
+<!--/nav-->

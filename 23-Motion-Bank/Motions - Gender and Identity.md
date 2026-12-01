@@ -99,3 +99,8 @@ This theme encompasses motions about gender identity, sex classification, LGBTQ+
 - [[Economics Motions]]
 - [[Environment Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (12/17):** ← Previous: [[Motions - Education]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Religion and Secularism]] →
+<!--/nav-->

@@ -110,3 +110,8 @@ This glossary section covers key terms from **Whip** to **Whataboutism**. Each e
 - [[Red Herring]]
 - [[Tactic Class Terms Index]]
 - [[Weighing Metrics]]
+
+<!--nav-->
+---
+**Reading order (28/39):** ← Previous: [[Glossary V - Value to Voting Issue]] · [[Glossary MOC|Section index]] · Next: [[Glossary X - Xenophobia to X-Risk]] →
+<!--/nav-->

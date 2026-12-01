@@ -80,3 +80,8 @@ In Congressional Debate, scorers rank speakers across the session on the quality
 - [[Moot Court]]
 - [[Understanding Motions]]
 - [[Refutation and Rebuttal]]
+
+<!--nav-->
+---
+**Reading order (28/32):** ← Previous: [[Impromptu and Extemporaneous Speaking]] · [[Debate Formats MOC|Section index]] · Next: [[Moot Court]] →
+<!--/nav-->

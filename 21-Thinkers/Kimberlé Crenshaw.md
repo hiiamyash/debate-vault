@@ -80,3 +80,8 @@ Fact-checked 2026-11-28 against:
 - Crenshaw, 'Demarginalizing the Intersection of Race and Sex', University of Chicago Legal Forum 1989 (full text copy)
 - Columbia Law School faculty profile; Britannica, 'Kimberlé Crenshaw'
 - DeGraffenreid v. General Motors, 413 F. Supp. 142 (E.D. Mo. 1976)
+
+<!--nav-->
+---
+**Reading order (42/48):** ← Previous: [[Judith Butler]] · [[Thinkers MOC|Section index]] · Next: [[Jonathan Haidt]] →
+<!--/nav-->

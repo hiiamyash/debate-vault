@@ -76,3 +76,8 @@ created: 2026-11-28
 - [[David Hume]]
 - [[Evidence and Statistics]]
 - [[Hasty Generalization]]
+
+<!--nav-->
+---
+**Reading order (49/65):** ← Previous: [[Gambler's Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[Cherry-Picking]] →
+<!--/nav-->

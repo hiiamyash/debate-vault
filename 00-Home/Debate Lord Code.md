@@ -115,3 +115,8 @@ This vault classifies tactics by ethical valence. Know where the line is.
 - [[The Debater's Mindset]]
 - [[Ethics MOC]]
 - [[Training and Drills MOC]]
+
+<!--nav-->
+---
+**Reading order (8/9):** ← Previous: [[Self-Assessment]] · [[Home]]
+<!--/nav-->

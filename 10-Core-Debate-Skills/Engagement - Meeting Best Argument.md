@@ -55,3 +55,8 @@ Judges notice when you avoid an opponent's best argument. Sidestepping the cente
 - [[Building Burdens and Win Conditions]]
 - [[Attacking Warrants]]
 - [[Attacking Impacts]]
+
+<!--nav-->
+---
+**Reading order (45/68):** ← Previous: [[Identifying the Core Clash]] · [[Core Debate Skills MOC|Section index]] · Next: [[Types of Response]] →
+<!--/nav-->

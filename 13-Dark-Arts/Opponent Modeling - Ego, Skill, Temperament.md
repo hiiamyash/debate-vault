@@ -73,3 +73,8 @@ Watch one recorded debate for five minutes of one speaker with sound off, then w
 - Related: [[Biases Affecting Your Opponent]]
 - Related: [[Judge Adaptation]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (38/80):** ← Previous: [[Rules-Based Exploitation]] · [[Dark Arts MOC|Section index]] · Next: [[Cold Reading Opponent Tells]] →
+<!--/nav-->

@@ -63,3 +63,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[World Parliamentary]]
 - [[Format Comparison]]
 - [[Debate Formats MOC]]
+
+<!--nav-->
+---
+**Reading order (12/32):** ← Previous: [[Canadian Parliamentary]] · [[Debate Formats MOC|Section index]] · Next: [[Indian and Regional Formats]] →
+<!--/nav-->

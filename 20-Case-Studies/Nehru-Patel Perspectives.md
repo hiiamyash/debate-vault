@@ -65,3 +65,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Steelmanning]]
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Audience Analysis]]
+
+<!--nav-->
+---
+**Reading order (6/22):** ← Previous: [[Gandhi-Ambedkar Debates]] · [[Case Studies MOC|Section index]] · Next: [[Kennedy-Nixon 1960]] →
+<!--/nav-->

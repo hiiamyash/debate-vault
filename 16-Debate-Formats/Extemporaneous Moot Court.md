@@ -69,3 +69,8 @@ Use this note as a starting point, then check the rules of the event you will en
 - [[Legal Reasoning and IRAC]]
 - [[Case Studies MOC|Case Studies]]
 - [[Moot Court]]
+
+<!--nav-->
+---
+**Reading order (30/32):** ← Previous: [[Moot Court]] · [[Debate Formats MOC|Section index]] · Next: [[Supreme Court]] →
+<!--/nav-->

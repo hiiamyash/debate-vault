@@ -132,3 +132,8 @@ Deliberate district boundary manipulation to favor particular parties or candida
 - [[Feminism - Waves and Branches]] - Electoral systems and women's representation
 - [[Rights Theory - Negative vs Positive]] - Electoral systems and citizenship rights
 - [[Political Philosophy MOC]] - Ideological placement in democratic theory
+
+<!--nav-->
+---
+**Reading order (33/35):** ← Previous: [[Democracy - Forms and Failures]] · [[Political Philosophy MOC|Section index]] · Next: [[International Law and Sovereignty]] →
+<!--/nav-->

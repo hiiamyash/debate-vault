@@ -147,3 +147,8 @@ Social liberalism developed through several key phases:
 - Utilitarianism - The consequentialist underpinning
 - [[Deontology]] - The rights-based foundation
 - [[Democracy - Forms and Failures]] - The political context
+
+<!--nav-->
+---
+**Reading order (16/35):** ← Previous: [[Classical Liberalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Libertarianism]] →
+<!--/nav-->

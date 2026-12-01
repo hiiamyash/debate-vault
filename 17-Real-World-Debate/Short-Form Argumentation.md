@@ -65,3 +65,8 @@ The elevator pitch (30 seconds), the radio answer (20 to 40 seconds), the headli
 > - [[Everyday Arguments and Relationships]]
 > - [[Social Media and Attention Economy]]
 > - [[Quote-Tweets and Ratio Culture]]
+
+<!--nav-->
+---
+**Reading order (22/44):** ← Previous: [[Social Media Debate Dynamics]] · [[Real World Debate MOC|Section index]] · Next: [[Quote-Tweets and Ratio Culture]] →
+<!--/nav-->

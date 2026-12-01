@@ -56,3 +56,8 @@ For ten motions, state in one line who carries the burden and why. Argue the rev
 - [[Shifting the Burden]]
 - [[Burden of Proof vs Burden of Clash]]
 - [[Burden of Proof]]
+
+<!--nav-->
+---
+**Reading order (16/40):** ← Previous: [[Self-Undermining Arguments]] · [[Debate Tactics MOC|Section index]] · Next: [[Pincer Arguments]] →
+<!--/nav-->

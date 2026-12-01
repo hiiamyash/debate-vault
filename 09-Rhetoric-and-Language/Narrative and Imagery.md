@@ -170,3 +170,8 @@ Narratives impose order on complex arguments. The **story logic** makes it easie
 - [[Stasis Theory]]
 - [[Definitions - Types and Fights]]
 - [[Metaphor and Analogy]]
+
+<!--nav-->
+---
+**Reading order (21/26):** ← Previous: [[Metaphor and Analogy]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Repetition, Rule of Three, Antithesis]] →
+<!--/nav-->

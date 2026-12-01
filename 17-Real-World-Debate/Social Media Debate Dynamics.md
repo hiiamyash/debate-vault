@@ -71,3 +71,8 @@ Strawmanning, personal attacks, and the endless thread. See [[Social Media and A
 - [[Everyday Arguments]]
 - [[Debate at Work]]
 - [[Social Media Debate]]
+
+<!--nav-->
+---
+**Reading order (21/44):** ← Previous: [[Social Media Debate]] · [[Real World Debate MOC|Section index]] · Next: [[Short-Form Argumentation]] →
+<!--/nav-->

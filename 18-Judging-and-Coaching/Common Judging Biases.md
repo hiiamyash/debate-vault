@@ -63,3 +63,8 @@ See [[Biases Affecting Your Judge]] and [[Judge Ethics and Neutrality]].
 > - [[Everyday Arguments and Relationships]]
 > - [[Judge Decision Process and Ballots]]
 > - [[Confirmation Bias]]
+
+<!--nav-->
+---
+**Reading order (6/25):** ← Previous: [[What Judges Actually Remember]] · [[Judging and Coaching MOC|Section index]] · Next: [[Judge Ethics and Neutrality]] →
+<!--/nav-->

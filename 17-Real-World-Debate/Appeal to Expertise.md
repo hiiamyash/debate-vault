@@ -81,3 +81,8 @@ Key distinction from simple *appeal to authority* fallacy: expertise must be **r
 - [[Source Types and Credibility|Source Credibility]] - General principles of establishing authority
 - [[Investigative Journalism and Interviewing]] - How to find and verify expert sources
 - [[Evidence and Statistics|Evidence Standards]] - Evaluating different types of evidence
+
+<!--nav-->
+---
+**Reading order (28/44):** ← Previous: [[Expertise and Credibility]] · [[Real World Debate MOC|Section index]] · Next: [[Expert Witnesses in Debate]] →
+<!--/nav-->

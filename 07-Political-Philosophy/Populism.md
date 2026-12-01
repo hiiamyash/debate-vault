@@ -118,3 +118,8 @@ Populism is not a full ideology like liberalism or socialism; it is a **thin-cen
 - [[Liberalism]]
 - [[Socialism]]
 - [[Rights Theory - Negative vs Positive]]
+
+<!--nav-->
+---
+**Reading order (26/35):** ← Previous: [[Nationalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Feminism - Waves and Branches]] →
+<!--/nav-->

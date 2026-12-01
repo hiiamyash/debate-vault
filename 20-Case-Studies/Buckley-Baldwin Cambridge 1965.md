@@ -53,3 +53,8 @@ Baldwin succeeded because his evidence was his own life and because the audience
 - [[Oxford Union 1933 King and Country]]
 - [[Audience Analysis]]
 - [[Frame Control]]
+
+<!--nav-->
+---
+**Reading order (9/22):** ← Previous: [[Kennedy Nixon Presidential Debate 1960]] · [[Case Studies MOC|Section index]] · Next: [[Buckley-Vidal 1968]] →
+<!--/nav-->

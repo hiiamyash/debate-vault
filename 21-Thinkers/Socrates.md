@@ -81,3 +81,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Socrates' (https://plato.stanford.edu/entries/socrates/)
 - Perseus Digital Library: Plato, Apology 21d, 38a; Theaetetus 150
 - Britannica, 'Socrates'
+
+<!--nav-->
+---
+**Reading order (1/48):** [[Thinkers MOC|Section index]] · Next: [[Plato]] →
+<!--/nav-->

@@ -84,3 +84,8 @@ Fact-checked 2026-11-28 against:
 - Univ. of Chicago faculty profile; Britannica, 'Martha Nussbaum'
 - Kyoto Prize 2016 and Holberg Prize 2021 announcements
 - Stanford Encyclopedia of Philosophy, 'The Capability Approach'
+
+<!--nav-->
+---
+**Reading order (39/48):** ← Previous: [[Amartya Sen]] · [[Thinkers MOC|Section index]] · Next: [[Peter Singer]] →
+<!--/nav-->

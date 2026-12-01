@@ -97,3 +97,8 @@ A reversal works because arguments rest on facts, and facts are often two-edged.
 - Skill: [[Weighing and Impact Calculation]], [[Refutation and Rebuttal]]
 - Tactic: [[Concession Judo]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (68/80):** ← Previous: [[Stratagem 25 - Counter-Instance]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 27 - Exploit Their Anger]] →
+<!--/nav-->

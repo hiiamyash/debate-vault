@@ -65,3 +65,8 @@ Start with fundamentals (structure, flowing), then rebuttal, then weighing, then
 > - [[Everyday Arguments and Relationships]]
 > - [[Building a Debate Club from Scratch]]
 > - [[Coaching Frameworks]]
+
+<!--nav-->
+---
+**Reading order (16/25):** ← Previous: [[Coaching Frameworks]] · [[Judging and Coaching MOC|Section index]] · Next: [[Deliberate Practice for Coaches]] →
+<!--/nav-->

@@ -58,3 +58,8 @@ A good guide is two pages: what to flow, how to decide, how to write feedback, a
 > - [[Everyday Arguments and Relationships]]
 > - [[Running Tournaments and Tabulation]]
 > - [[Equity Policies and Safe Spaces]]
+
+<!--nav-->
+---
+**Reading order (11/25):** ← Previous: [[Writing for the Judge]] · [[Judging and Coaching MOC|Section index]] · Next: [[Judging and Coaching Master Guide]] →
+<!--/nav-->

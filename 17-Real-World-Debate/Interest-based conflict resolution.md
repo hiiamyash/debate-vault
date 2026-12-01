@@ -125,3 +125,8 @@ Both sides want "protection" — one wants "national security," the other wants 
 - [[Legal Reasoning and IRAC]] - How interest analysis fits within legal frameworks
 - [[Evidence and Statistics|Evidence Standards]] - Using objective criteria to evaluate interests
 - [[Dealing with Trolls and Bad Actors]] - When interest-based approaches don't work
+
+<!--nav-->
+---
+**Reading order (7/44):** ← Previous: [[Principled Negotiation]] · [[Real World Debate MOC|Section index]] · Next: [[Double-Crux Technique]] →
+<!--/nav-->

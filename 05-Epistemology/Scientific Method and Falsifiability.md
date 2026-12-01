@@ -105,3 +105,8 @@ Falsifiability is the **linchpin of scientific debate** — it distinguishes tes
 - [[Paradigms and Research Programs]]
 - [[Replication Crisis]]
 - [[Occam's Razor]]
+
+<!--nav-->
+---
+**Reading order (11/22):** ← Previous: [[Testimony and Trust]] · [[Epistemology MOC|Section index]] · Next: [[Occam's Razor]] →
+<!--/nav-->

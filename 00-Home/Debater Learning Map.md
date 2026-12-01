@@ -173,3 +173,8 @@ Pick one debate by any of the people above (or anyone else) and take notes in fo
 - [[Tactic Ladder - Clean to Rule-Breaking]]
 - [[Master Counter-Strategy Matrix]]
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (6/9):** ← Previous: [[Reader Tracks]] · [[Home]] · Next: [[Self-Assessment]] →
+<!--/nav-->

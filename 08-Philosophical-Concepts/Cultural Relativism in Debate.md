@@ -127,3 +127,8 @@ This is a philosophical claim about justification:
 - [[Burden of Proof and Extraordinary Claims]]
 - Argument from Disagreement
 - [[Steelmanning]]
+
+<!--nav-->
+---
+**Reading order (41/63):** ← Previous: [[Simple vs. Complex Expressivism]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Natural Law]] →
+<!--/nav-->

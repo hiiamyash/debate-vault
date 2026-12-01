@@ -79,3 +79,8 @@ See [[Common Judging Biases]] and [[Judge Types - Lay, Parent, and Flow]].
 - [[Negativity Bias]]
 - Judges and Coaching MOC
 - [[Cognitive Biases MOC]]
+
+<!--nav-->
+---
+**Reading order (38/44):** ← Previous: [[Biases Affecting You the Debater]] · [[Cognitive Biases MOC|Section index]] · Next: [[Biases Affecting Your Opponent]] →
+<!--/nav-->

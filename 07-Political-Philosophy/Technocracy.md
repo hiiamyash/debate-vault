@@ -97,3 +97,8 @@ Technocracy enters debate in several critical ways:
 - [[The State - Role, Limits, Federalism]] - State's capacity to select and implement expert policy
 - [[Attacking Moral Frameworks Without Ad Hominem]] - How to critique technocratic arguments fairly
 - [[Political Philosophy MOC]] - Ideological spectrum context
+
+<!--nav-->
+---
+**Reading order (30/35):** ← Previous: [[Fascism as Analytical Category]] · [[Political Philosophy MOC|Section index]] · Next: [[Theocracy]] →
+<!--/nav-->

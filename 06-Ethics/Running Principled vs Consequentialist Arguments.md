@@ -56,3 +56,8 @@ Judges need a rule for resolving the clash. Offer one:
 - [[Principled vs Practical Arguments]]
 - [[Standards and Value Frameworks]]
 - [[Weighing and Impact Calculation]]
+
+<!--nav-->
+---
+**Reading order (1/38):** [[Ethics MOC|Section index]] · Next: [[Classic Thought Experiments]] →
+<!--/nav-->

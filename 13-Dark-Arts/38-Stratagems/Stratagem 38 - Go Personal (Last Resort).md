@@ -99,3 +99,8 @@ Schopenhauer calls this the *argumentum ad personam*; it is the commonest dirty 
 - Fallacy: [[Ad Hominem Abusive]]
 - Concept: [[Ad Hominem in Debate]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (80/80):** ← Previous: [[Stratagem 37 - Attack Faulty Proof to Refute Thesis]] · [[Dark Arts MOC|Section index]]
+<!--/nav-->

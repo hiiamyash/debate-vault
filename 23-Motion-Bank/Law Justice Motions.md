@@ -64,3 +64,8 @@ Legal motions test the ability to reason analogically from precedent, distinguis
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Motions - International Relations|International Relations Motions]]
 - [[Motions - Ethics and Philosophy|Ethics and Philosophy Motions]]
+
+<!--nav-->
+---
+**Reading order (7/17):** ← Previous: [[Economics Motions]] · [[Motion Bank MOC|Section index]] · Next: [[Environment Motions]] →
+<!--/nav-->

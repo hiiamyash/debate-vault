@@ -70,3 +70,8 @@ To transform silence from a moment of weakness into a deliberate tool for emphas
 - [(Pause Drill)]]
 - [[Time Management - Rebuttal vs Construction|Time Management]]
 - [[Authority Without Arrogance|Presence]]
+
+<!--nav-->
+---
+**Reading order (50/53):** ← Previous: [[Pace Control Drill]] · [[Training and Drills MOC|Section index]] · Next: [[Gesture Isolation]] →
+<!--/nav-->

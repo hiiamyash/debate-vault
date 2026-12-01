@@ -59,3 +59,8 @@ Quote only to engage the real argument, link the original, add a clear claim of 
 > - [[Everyday Arguments and Relationships]]
 > - [[Social Media and Attention Economy]]
 > - [[Short-Form Argumentation]]
+
+<!--nav-->
+---
+**Reading order (23/44):** ← Previous: [[Short-Form Argumentation]] · [[Real World Debate MOC|Section index]] · Next: [[Blowback Dynamics and Streisand Effect]] →
+<!--/nav-->

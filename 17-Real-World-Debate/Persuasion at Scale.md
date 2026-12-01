@@ -61,3 +61,8 @@ Would you be comfortable if the audience saw exactly how and why you chose the m
 > - [[Everyday Arguments and Relationships]]
 > - [[Social Media and Attention Economy]]
 > - [[Social Media Debate Dynamics]]
+
+<!--nav-->
+---
+**Reading order (18/44):** ← Previous: [[Law Politics Journalism]] · [[Real World Debate MOC|Section index]] · Next: [[Social Media and Attention Economy]] →
+<!--/nav-->

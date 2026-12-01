@@ -14,6 +14,108 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Dark Arts: 80 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Read this first: ethics and cost
+1. [[Truth-Seeking vs Victory-Seeking]]
+2. [[Tactic Ladder - Clean to Rule-Breaking]]
+3. [[Risk Model - Detection × Penalty + Blowback]]
+4. [[Why Dirtiest Tactic Often Loses in Repeated Games]]
+5. [[Eristic - Art of Winning Regardless of Truth]]
+6. [[Defining Win - Ballot, Audience, Concession, Narrative]]
+
+### Language and logic abuse
+7. [[Loaded Language - Euphemism and Dysphemism]]
+8. [[Linguistic Manipulation]]
+9. [[Redefinition and Definitional Drift]]
+10. [[Presupposition - Embedding Claims in Questions]]
+11. [[JAQing and Insinuation]]
+12. [[Strategic Vagueness and Weasel Words]]
+13. [[Double Binds and False Dilemmas]]
+14. [[Thought-Terminating Clichés and Soundbites]]
+15. [[Rhetorical Question Closers]]
+
+### Evidence and statistics abuse
+16. [[Evidence Warfare]]
+17. [[Out-of-Context Quoting]]
+18. [[Cherry-Picking and Selective Baselines]]
+19. [[Anchoring Numbers and Framing Statistics]]
+20. [[Relative vs Absolute Risk Games]]
+21. [[Source Laundering]]
+22. [[Repetition and Illusory Truth Effect]]
+
+### Psychological and status tactics
+23. [[Exploiting Ego - Flattery, Baiting, Provoking]]
+24. [[Trap Emotions - Guilt, Shame, Fear, Outrage]]
+25. [[Tilt Engineering - Disrupting Focus and Tempo]]
+26. [[Tempo Control - Pace, Silence, Forced Pauses]]
+27. [[Status and Dominance - Voice, Posture, Space]]
+28. [[Strategic Anger and Strategic Calm]]
+29. [[Psychological Warfare]]
+30. [[Gaslighting]]
+31. [[Isolating the Target]]
+32. [[Ridicule and Mockery as Weapons]]
+
+### Character and reputation attacks
+33. [[Ad Hominem in Debate]]
+34. [[Poisoning the Well, Guilt by Association, Labeling]]
+35. [[Reputation Warfare]]
+36. [[Overton Window Shifting]]
+
+### Rules exploitation
+37. [[Rules-Based Exploitation]]
+
+### Reading the opponent and adapting
+38. [[Opponent Modeling - Ego, Skill, Temperament]]
+39. [[Cold Reading Opponent Tells]]
+40. [[Adapting Mid-Debate - No Fixed Playbook]]
+41. [[Counter - Unpacking and Re-Framing Live]]
+
+### Defence
+42. [[Self-Armor - Immunity to Psychological Attacks]]
+
+### Schopenhauer's 38 stratagems
+43. [[Stratagem 1 - Extension (Exaggeration)]]
+44. [[Stratagem 2 - Homonymy (Equivocation)]]
+45. [[Stratagem 3 - Generalization Attack]]
+46. [[Stratagem 4 - Conceal Your Game]]
+47. [[Stratagem 5 - Use Opponent's Beliefs (Ad Hominem)]]
+48. [[Stratagem 6 - Disguised Petitio Principii]]
+49. [[Stratagem 7 - Yield Admissions Through Questions]]
+50. [[Stratagem 8 - Make Opponent Angry]]
+51. [[Stratagem 9 - Deviating Question Order]]
+52. [[Stratagem 10 - Exploit the No]]
+53. [[Stratagem 11 - Induction Trap]]
+54. [[Stratagem 12 - Favorable Metaphors and Labels]]
+55. [[Stratagem 13 - Contrast Pair]]
+56. [[Stratagem 14 - Claim Victory Despite Defeat]]
+57. [[Stratagem 15 - Bait with Doubtful Proposition]]
+58. [[Stratagem 16 - Turn Opponent's WordsDeeds]]
+59. [[Stratagem 17 - Escape Through Subtle Distinction]]
+60. [[Stratagem 18 - Interrupt, Break, Divert]]
+61. [[Stratagem 19 - Make It General When Asked Specific]]
+62. [[Stratagem 20 - Draw Conclusion Yourself]]
+63. [[Stratagem 21 - Meet Sophistry with Sophistry]]
+64. [[Stratagem 22 - Reject Premise as Petitio]]
+65. [[Stratagem 23 - Provoke Contradiction and Exaggeration]]
+66. [[Stratagem 24 - Force False Consequence]]
+67. [[Stratagem 25 - Counter-Instance]]
+68. [[Stratagem 26 - Retorsio Argumenti]]
+69. [[Stratagem 27 - Exploit Their Anger]]
+70. [[Stratagem 28 - Address Audience Not Opponent]]
+71. [[Stratagem 29 - Diversion - Change Subject Smoothly]]
+72. [[Stratagem 30 - Appeal to Authority Over Reason]]
+73. [[Stratagem 31 - Feign Incomprehension]]
+74. [[Stratagem 32 - Put Thesis in Hated Category]]
+75. [[Stratagem 33 - True in Theory, False in Practice]]
+76. [[Stratagem 34 - Press Point When They Dodge]]
+77. [[Stratagem 35 - Appeal to InterestWill Not Intellect]]
+78. [[Stratagem 36 - Bewilder with BombastJargon]]
+79. [[Stratagem 37 - Attack Faulty Proof to Refute Thesis]]
+80. [[Stratagem 38 - Go Personal (Last Resort)]]
+
 ## All notes (42)
 
 - [[Ad Hominem in Debate]] — Attacking the opponent's character, background, or circumstances instead of their argument's substance

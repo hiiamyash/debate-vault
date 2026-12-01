@@ -98,3 +98,8 @@ Related to [[Stratagem 1 - Extension (Exaggeration)]], but with a twist. Stratag
 - Similar: [[Stratagem 1 - Extension (Exaggeration)|Stratagem 1: Extension]], [[Stratagem 8 - Make Opponent Angry|Stratagem 8: Make Opponent Angry]], [[Stratagem 25 - Counter-Instance|Stratagem 25: Counter-Instance]]
 - Fallacy: [[Straw Man]]
 - Bias: [[Backfire Effect]]
+
+<!--nav-->
+---
+**Reading order (65/80):** ← Previous: [[Stratagem 22 - Reject Premise as Petitio]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 24 - Force False Consequence]] →
+<!--/nav-->

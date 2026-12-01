@@ -114,3 +114,8 @@ To evaluate act utilitarianism claims fairly:
 - [[Negative Utilitarianism]] - A variant focused on minimizing suffering
 - [[Bentham and Mill]] - The classical founders
 - [[Moral Uncertainty]] - How to act when uncertain between utilitarianism and other theories
+
+<!--nav-->
+---
+**Reading order (5/38):** ← Previous: [[Bentham and Mill]] · [[Ethics MOC|Section index]] · Next: [[Rule Utilitarianism]] →
+<!--/nav-->

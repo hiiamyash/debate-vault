@@ -97,3 +97,8 @@ This theme encompasses motions about press freedom, cultural expression, represe
 - [[Technology AI Motions]]
 - [[Environment Motions]]
 - [[Motion Bank MOC]]
+
+<!--nav-->
+---
+**Reading order (14/17):** ← Previous: [[Motions - Religion and Secularism]] · [[Motion Bank MOC|Section index]] · Next: [[Motions - Art and Culture]] →
+<!--/nav-->

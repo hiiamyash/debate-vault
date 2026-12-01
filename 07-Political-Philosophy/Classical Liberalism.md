@@ -147,3 +147,8 @@ Classical liberalism differs from modern (social) liberalism:
 - Utilitarianism - Mill's other major contribution
 - [[Deontology]] - Kant's connection to rights-based reasoning
 - [[Democracy - Forms and Failures]] - Classical liberalism's political context
+
+<!--nav-->
+---
+**Reading order (15/35):** ← Previous: [[Liberalism]] · [[Political Philosophy MOC|Section index]] · Next: [[Social Liberalism]] →
+<!--/nav-->

@@ -144,3 +144,8 @@ Marx envisioned communism as an inevitable outcome of capitalism's internal cont
 - [[Karl Marx|Historical Materialism]] - Marx's theory of social development
 - [[Deontology]] - Kant's connection to rights vs. utilitarian outcomes
 - Utilitarianism - The consequentialist challenge to communist ethics
+
+<!--nav-->
+---
+**Reading order (21/35):** ← Previous: [[Social Democracy]] · [[Political Philosophy MOC|Section index]] · Next: [[Anarchism]] →
+<!--/nav-->

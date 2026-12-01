@@ -68,3 +68,8 @@ Against *any* judge with domain knowledge — or any opponent who knows the "tra
 - Stratagem: [[Stratagem 36 - Bewilder with BombastJargon|Stratagem 36 - Bombast and Jargon]]
 - Concept: [[Availability Heuristic]]
 - Skill: [[Delivery and Style]]
+
+<!--nav-->
+---
+**Reading order (78/80):** ← Previous: [[Stratagem 35 - Appeal to InterestWill Not Intellect]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 37 - Attack Faulty Proof to Refute Thesis]] →
+<!--/nav-->

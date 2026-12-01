@@ -81,3 +81,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Plato' (https://plato.stanford.edu/entries/plato/)
 - Perseus Digital Library: Plato, Republic 347c, 473c-d, 476-480
 - Britannica, 'Plato'
+
+<!--nav-->
+---
+**Reading order (2/48):** ← Previous: [[Socrates]] · [[Thinkers MOC|Section index]] · Next: [[Aristotle]] →
+<!--/nav-->

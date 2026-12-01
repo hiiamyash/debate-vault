@@ -188,3 +188,8 @@ In WSDC, the Summary is followed by the Reply speeches (LOR/LORp). The Summary s
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (9/21):** ← Previous: [[Deputy PM Deputy LO Member Speeches]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Whip and Reply]] →
+<!--/nav-->

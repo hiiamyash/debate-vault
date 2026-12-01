@@ -74,3 +74,8 @@ Score five tactics from this folder using the formula, once for a one-shot negot
 - Prev: [[Tactic Ladder - Clean to Rule-Breaking]]
 - Next: [[Why Dirtiest Tactic Often Loses in Repeated Games]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (3/80):** ← Previous: [[Tactic Ladder - Clean to Rule-Breaking]] · [[Dark Arts MOC|Section index]] · Next: [[Why Dirtiest Tactic Often Loses in Repeated Games]] →
+<!--/nav-->

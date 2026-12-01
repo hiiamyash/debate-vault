@@ -88,3 +88,8 @@ Judges, under the tabula rasa or policymaker style, evaluate whether the plan is
 - [[Fair vs Unfair Definitions]]
 - [[Evidence Cards and Tagging]]
 - [[Flowing and Line-by-Line]]
+
+<!--nav-->
+---
+**Reading order (18/32):** ← Previous: [[Policy-Format]] · [[Debate Formats MOC|Section index]] · Next: [[Lincoln Douglas Debate]] →
+<!--/nav-->

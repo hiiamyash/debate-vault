@@ -79,3 +79,8 @@ Adopt the opposition's viewpoint:
 - [[Debiasing - Pre-Mortems|Pre-Mortem Analysis]] - Imagining failure to prevent it
 - [[Debiasing - Red Teams|Red Teams]] - Structured opposition technique
 - [[Cognitive Biases MOC|Cognitive Biases Overview]]
+
+<!--nav-->
+---
+**Reading order (40/44):** ← Previous: [[Biases Affecting Your Opponent]] · [[Cognitive Biases MOC|Section index]] · Next: [[Debiasing - Pre-Mortems]] →
+<!--/nav-->

@@ -86,3 +86,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Michel Foucault'
 - Britannica, 'Michel Foucault'
 - Foucault, History of Sexuality vol. 1 (1976)
+
+<!--nav-->
+---
+**Reading order (30/48):** ← Previous: [[Jürgen Habermas]] · [[Thinkers MOC|Section index]] · Next: [[Jacques Derrida]] →
+<!--/nav-->

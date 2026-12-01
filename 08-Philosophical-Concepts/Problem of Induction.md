@@ -53,3 +53,8 @@ Motion: 'THBT forecasts of long-term economic growth should guide policy.' Oppos
 - [[Scientific Method and Falsifiability]]
 - [[Bayesian Reasoning]]
 - [[Hasty Generalization]]
+
+<!--nav-->
+---
+**Reading order (4/63):** ← Previous: [[Induction Fallacy]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Skepticism on Doubt and Knowledge]] →
+<!--/nav-->

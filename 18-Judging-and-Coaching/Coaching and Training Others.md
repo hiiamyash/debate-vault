@@ -88,3 +88,8 @@ Untrained talent plateaus quickly. Coaching provides the scaffolding to turn pot
 - [[Running Tournaments and Tabulation|Running Tournaments]]
 - [[Strategic Thinking]]
 - [[The Debater's Mindset]]
+
+<!--nav-->
+---
+**Reading order (13/25):** ← Previous: [[Judging and Coaching Master Guide]] · [[Judging and Coaching MOC|Section index]] · Next: [[Coaching Beginners vs Advanced Debaters]] →
+<!--/nav-->

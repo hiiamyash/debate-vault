@@ -148,3 +148,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Cicero' (https://plato.stanford.edu/entries/cicero/)
 - Perseus Digital Library: Cicero, De Inventione, De Officiis, Orator, Philippics
 - Silva Rhetoricae (rhetoric.byu.edu) on stasis
+
+<!--nav-->
+---
+**Reading order (4/48):** ← Previous: [[Aristotle]] · [[Thinkers MOC|Section index]] · Next: [[Sun Tzu]] →
+<!--/nav-->

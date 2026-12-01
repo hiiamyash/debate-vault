@@ -112,3 +112,8 @@ The evidence hierarchy (also called the justificatory hierarchy) is a ranking of
 - [[Burden of Proof and Extraordinary Claims]]
 - [[Scientific Method and Falsifiability]]
 - [[Scientific Method and Falsifiability|Popper's Falsifiability]]
+
+<!--nav-->
+---
+**Reading order (13/22):** ← Previous: [[Occam's Razor]] · [[Epistemology MOC|Section index]] · Next: [[Bayesian Reasoning]] →
+<!--/nav-->

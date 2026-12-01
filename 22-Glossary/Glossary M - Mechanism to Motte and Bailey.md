@@ -61,3 +61,8 @@ This glossary section covers key terms from **Mechanism** to **Motte and Bailey*
 - Logical Structure
 - Argument Quality Assessment
 - Mechanism (Policy Debate)
+
+<!--nav-->
+---
+**Reading order (18/39):** ← Previous: [[Glossary L - Link to Longtermism]] · [[Glossary MOC|Section index]] · Next: [[Glossary N - Narrative to No True Scotsman]] →
+<!--/nav-->

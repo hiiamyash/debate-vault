@@ -142,3 +142,8 @@ The winning definition depends on which framing better controls the terms of eng
 - [[Burden of Proof vs Burden of Clash]] — how definitions shift who must prove what
 - [[Four-Step Refutation]] — attacking definitions as part of broader arguments
 - [[Clash and Weighing]] — determining which definitions control the round
+
+<!--nav-->
+---
+**Reading order (16/26):** ← Previous: [[Essentially Contested Concepts]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Winning Definitional Debates Fairly]] →
+<!--/nav-->

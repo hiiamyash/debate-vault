@@ -81,3 +81,8 @@ Run three drills weekly: (1) **Heckle-proofing:** deliver a 2-minute speech whil
 - Related: [[Debiasing - Pre-Mortems]]
 - Related: [[Delivery and Performance]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (42/80):** ← Previous: [[Counter - Unpacking and Re-Framing Live]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 1 - Extension (Exaggeration)]] →
+<!--/nav-->

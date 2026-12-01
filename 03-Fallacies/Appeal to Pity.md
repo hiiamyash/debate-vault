@@ -76,3 +76,8 @@ created: 2026-11-28
 - [[Moral Foundations Theory]]
 - [[Fallacies MOC]]
 - [[Countering Appeals to Emotion|Countering Appeal to Emotion]]
+
+<!--nav-->
+---
+**Reading order (21/65):** ← Previous: [[Appeal to Fear]] · [[Fallacies MOC|Section index]] · Next: [[Appeal to Force]] →
+<!--/nav-->

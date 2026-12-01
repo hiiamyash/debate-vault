@@ -93,3 +93,8 @@ The mechanism:
 - [[Inoculation Theory]]
 - [[Arguing Across Moral Lines]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (11/29):** ← Previous: [[Inoculation Theory]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Audience Analysis]] →
+<!--/nav-->

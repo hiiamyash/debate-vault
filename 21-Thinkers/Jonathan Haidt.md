@@ -82,3 +82,8 @@ Fact-checked 2026-11-28 against:
 - Haidt, The Righteous Mind (2012)
 - Haidt, Psychological Review 108 (2001)
 - Jonathan Haidt faculty page, NYU Stern
+
+<!--nav-->
+---
+**Reading order (43/48):** ← Previous: [[Kimberlé Crenshaw]] · [[Thinkers MOC|Section index]] · Next: [[Daniel Kahneman]] →
+<!--/nav-->

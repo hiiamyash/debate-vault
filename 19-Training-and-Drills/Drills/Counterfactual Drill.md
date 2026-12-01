@@ -91,3 +91,8 @@ To rigorously construct the "world without the motion" (status quo / counterfact
 - [[Why So What Ladder]]
 - [[Compare Two Impacts]]
 - [[Policy Stock Issues and Topicality]]
+
+<!--nav-->
+---
+**Reading order (23/53):** ← Previous: [[Steelman Swap]] · [[Training and Drills MOC|Section index]] · Next: [[3-Argument Case in 5 Minutes]] →
+<!--/nav-->

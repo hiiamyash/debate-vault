@@ -144,3 +144,8 @@ While proving negatives is logically harder, certain types are feasible in debat
 - [[Universal Instantiation and Generalization]]
 - [[Dilemmas and False Dilemmas]]
 - [[Translating Natural Language to Logical Form]]
+
+<!--nav-->
+---
+**Reading order (23/28):** ← Previous: [[Dilemmas and False Dilemmas]] · [[Formal Logic MOC|Section index]] · Next: [[Logic for Everyday Arguments]] →
+<!--/nav-->

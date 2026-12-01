@@ -89,3 +89,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Immanuel Kant' (https://plato.stanford.edu/entries/kant/)
 - Britannica, 'Immanuel Kant'
 - Kant, Cambridge Edition (Academy pagination 4:421, 5:161, 8:23, 6:230)
+
+<!--nav-->
+---
+**Reading order (14/48):** ← Previous: [[Immanuel Kant]] · [[Thinkers MOC|Section index]] · Next: [[Jeremy Bentham]] →
+<!--/nav-->

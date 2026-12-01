@@ -77,3 +77,8 @@ Animal minds debates directly impact humanitarian intervention motions, environm
 - [[Rights-Based Theories]]
 - [[Consciousness and the Hard Problem]]
 - [[Peter Singer and Modern Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (22/63):** ← Previous: [[Personhood]] · [[Philosophical Concepts MOC|Section index]] · Next: [[AI Consciousness]] →
+<!--/nav-->

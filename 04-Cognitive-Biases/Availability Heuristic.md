@@ -58,3 +58,8 @@ Ask 'what are the actual figures?', 'what am I not hearing about?', and look up 
 - [[Illusory Truth Effect]]
 - [[Cognitive Biases MOC]]
 - [[Evidence and Statistics]]
+
+<!--nav-->
+---
+**Reading order (18/44):** ← Previous: [[Framing Effects]] · [[Cognitive Biases MOC|Section index]] · Next: [[Contrast Effect]] →
+<!--/nav-->

@@ -135,3 +135,8 @@ created: 2026-11-28
 - [[Justice - Distributive]] - How socialism approaches distribution
 - Utilitarianism - The consequentialist challenge to rights-based socialism
 - [[Democracy - Forms and Failures]] - Connection to economic democracy
+
+<!--nav-->
+---
+**Reading order (19/35):** ← Previous: [[Conservatism]] · [[Political Philosophy MOC|Section index]] · Next: [[Social Democracy]] →
+<!--/nav-->

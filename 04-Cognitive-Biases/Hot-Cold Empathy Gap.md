@@ -52,3 +52,8 @@ Default options, waiting periods and commitment devices (such as automatic savin
 - [[Heuristics and Biases Overview]]
 - [[Daniel Kahneman]]
 - [[Audience Analysis]]
+
+<!--nav-->
+---
+**Reading order (35/44):** ← Previous: [[Amygdala Hijack]] · [[Cognitive Biases MOC|Section index]] · Next: [[Terror Management Theory]] →
+<!--/nav-->

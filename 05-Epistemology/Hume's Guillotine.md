@@ -106,3 +106,8 @@ Hume's Guillotine is not just an ethics concept; it has epistemological import:
 - [[Foundationalism vs Coherentism]]
 - [[Evidence Hierarchy]]
 - [[Testimony and Trust]]
+
+<!--nav-->
+---
+**Reading order (18/22):** ← Previous: [[Relativism vs Objectivity]] · [[Epistemology MOC|Section index]] · Next: [[Burden of Proof and Extraordinary Claims]] →
+<!--/nav-->

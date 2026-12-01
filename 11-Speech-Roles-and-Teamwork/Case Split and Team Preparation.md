@@ -174,3 +174,8 @@ Throughout prep time and the round, the team should have communication checkpoin
 - [[Trust and Disagreement Within Team]]
 - [[Handling Weak or Dominant Teammates]]
 - [[Closing Team Strategy - Finding Space, Knifing]]
+
+<!--nav-->
+---
+**Reading order (17/21):** ← Previous: [[Three-Clashes Model]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Prep-Time Communication]] →
+<!--/nav-->

@@ -168,3 +168,8 @@ They Say: "UBI is unaffordable" → But: [evidence] → Which Means: [implicatio
 - [[Rebuttal Tone and Concessions]]
 - [[Argument Structuring]]
 - [[Building Burdens and Win Conditions]]
+
+<!--nav-->
+---
+**Reading order (48/68):** ← Previous: [[Refutation and Rebuttal]] · [[Core Debate Skills MOC|Section index]] · Next: [[Attacking Warrants]] →
+<!--/nav-->

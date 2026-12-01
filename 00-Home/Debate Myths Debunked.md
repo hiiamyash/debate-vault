@@ -62,3 +62,8 @@ When you catch yourself thinking a myth, ask what evidence supports it. Often it
 - [[Your First Debate]]
 - [[Speaking Fundamentals for Complete Beginners]]
 - [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (4/9):** ← Previous: [[The Debate Lord Concept]] · [[Home]] · Next: [[Reader Tracks]] →
+<!--/nav-->

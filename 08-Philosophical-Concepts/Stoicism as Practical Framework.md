@@ -116,3 +116,8 @@ Stoicism provides a powerful framework for argumentation and debater mindset:
 - [[Existentialism]]
 - [[Emotional Regulation]]
 - [[Communitarianism]]
+
+<!--nav-->
+---
+**Reading order (50/63):** ← Previous: [[Plato's Apology]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Buddhism - Core Philosophy]] →
+<!--/nav-->

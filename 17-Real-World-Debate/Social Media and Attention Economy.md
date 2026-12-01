@@ -63,3 +63,8 @@ Attention rewards extremes, so the debater who stays measured may seem less succ
 > - [[Everyday Arguments and Relationships]]
 > - [[Quote-Tweets and Ratio Culture]]
 > - [[Short-Form Argumentation]]
+
+<!--nav-->
+---
+**Reading order (19/44):** ← Previous: [[Persuasion at Scale]] · [[Real World Debate MOC|Section index]] · Next: [[Social Media Debate]] →
+<!--/nav-->

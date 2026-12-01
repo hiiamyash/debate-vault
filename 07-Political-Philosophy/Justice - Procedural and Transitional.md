@@ -84,3 +84,8 @@ In competitive debate, **procedural justice** is frequently invoked to evaluate 
 - [[Human Rights and Group Rights]]
 - [[The State - Role, Limits, Federalism]]
 - [[Global Political Thought]]
+
+<!--nav-->
+---
+**Reading order (9/35):** ← Previous: [[Justice - Distributive]] · [[Political Philosophy MOC|Section index]] · Next: [[Justice - Retributive and Restorative]] →
+<!--/nav-->

@@ -83,3 +83,8 @@ created: 2026-11-28
 - [[Moving Goalposts]]
 - [[Poisoning the Well]]
 - [[Fallacies MOC]]
+
+<!--nav-->
+---
+**Reading order (32/65):** ← Previous: [[No True Scotsman]] · [[Fallacies MOC|Section index]] · Next: [[Motte and Bailey]] →
+<!--/nav-->

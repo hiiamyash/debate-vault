@@ -96,3 +96,8 @@ If any component drops to zero, persuasiveness collapses. A highly competent but
 - [[Authority Without Arrogance]]
 - [[Cialdini Principles - Social Proof and Authority]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (4/29):** ← Previous: [[Elaboration Likelihood Model]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Authority Without Arrogance]] →
+<!--/nav-->

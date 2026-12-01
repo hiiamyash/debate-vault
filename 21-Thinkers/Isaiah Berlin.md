@@ -81,3 +81,8 @@ Fact-checked 2026-11-28 against:
 - Stanford Encyclopedia of Philosophy, 'Isaiah Berlin'
 - Britannica, 'Isaiah Berlin'
 - Berlin, 'Two Concepts of Liberty' (1958)
+
+<!--nav-->
+---
+**Reading order (26/48):** ← Previous: [[Hannah Arendt]] · [[Thinkers MOC|Section index]] · Next: [[John Rawls]] →
+<!--/nav-->

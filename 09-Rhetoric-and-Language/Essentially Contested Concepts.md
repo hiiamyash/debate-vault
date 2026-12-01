@@ -183,3 +183,8 @@ In debate, essentially contested concepts create **high-value clash opportunitie
 - [[Frege - Sense and Reference]]
 - [[Vagueness and Ambiguity]]
 - [[Essentially Contested Concepts]] (this note)
+
+<!--nav-->
+---
+**Reading order (15/26):** ← Previous: [[Vagueness and Ambiguity]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Definitions - Types and Fights]] →
+<!--/nav-->

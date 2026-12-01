@@ -66,3 +66,8 @@ Case studies are most useful when you do more than read them. Try these steps wi
 - [[Oxford Union Style]]
 - [[Audience Analysis]]
 - [[Frame Control]]
+
+<!--nav-->
+---
+**Reading order (11/22):** ← Previous: [[Buckley-Vidal 1968]] · [[Case Studies MOC|Section index]] · Next: [[Notable Televised PresidentialPM Debates]] →
+<!--/nav-->

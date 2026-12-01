@@ -130,3 +130,8 @@ When partners find themselves at an impasse with only 5 minutes of prep remainin
 - [[Deputy PM Deputy LO Member Speeches]]
 - [[Extensions in BP Closing Half]]
 - [[Rebuilding Your Case]]
+
+<!--nav-->
+---
+**Reading order (20/21):** ← Previous: [[Team-Line Consistency]] · [[Speech Roles and Teamwork MOC|Section index]] · Next: [[Handling Weak or Dominant Teammates]] →
+<!--/nav-->

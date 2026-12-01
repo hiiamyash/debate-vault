@@ -66,3 +66,8 @@ Frames are battles fought before the substantive war begins. A debater who accep
 - [[Framing and Language]]
 - [[Definitions and Burdens]]
 - [[Choosing a Weighing Mechanism]]
+
+<!--nav-->
+---
+**Reading order (57/68):** ← Previous: [[Pre-Emption and New Arguments]] · [[Core Debate Skills MOC|Section index]] · Next: [[Framing and Language]] →
+<!--/nav-->

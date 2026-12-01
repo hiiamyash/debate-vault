@@ -61,3 +61,8 @@ What behaviours or structures would count as evidence of experience? Who bears t
 - [[Free Will and Determinism]]
 - [[Empiricism]]
 - [[Rationalism]]
+
+<!--nav-->
+---
+**Reading order (18/63):** ← Previous: [[Science and Values]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Consciousness and the Hard Problem]] →
+<!--/nav-->

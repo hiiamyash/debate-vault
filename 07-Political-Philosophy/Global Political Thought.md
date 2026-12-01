@@ -99,3 +99,8 @@ Using African Ubuntu: "Your property rights create inequality that Western liber
 - [[Political Philosophy MOC]] - Broader ideological placement
 - [[Liberty - Negative vs Positive]] - Individual vs collective liberty concepts
 - [[Communism]] - How collectivist frameworks distribute representation
+
+<!--nav-->
+---
+**Reading order (35/35):** ← Previous: [[International Law and Sovereignty]] · [[Political Philosophy MOC|Section index]]
+<!--/nav-->

@@ -102,3 +102,8 @@ Conservatism provides the **strongest critique of radical change** and the **bes
 - [[Anarchism]]
 - [[Conservatism]]
 - [[Conservatism]]
+
+<!--nav-->
+---
+**Reading order (18/35):** ← Previous: [[Libertarianism]] · [[Political Philosophy MOC|Section index]] · Next: [[Socialism]] →
+<!--/nav-->

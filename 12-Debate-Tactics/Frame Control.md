@@ -61,3 +61,8 @@ Take 10 motions. For each, write 3 mutually exclusive frames. For each frame, wr
 - Tactic: [[Frame Control]]
 - Skill: [[Constructing a Case|Case Construction]]
 - Concept: [[Clash and Weighing]]
+
+<!--nav-->
+---
+**Reading order (6/40):** ← Previous: [[Risk Management - High vs Low Variance]] · [[Debate Tactics MOC|Section index]] · Next: [[Frame Control - Controlling the Question]] →
+<!--/nav-->

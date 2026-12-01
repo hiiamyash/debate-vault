@@ -165,3 +165,8 @@ The model sets the boundary conditions; the mechanism makes it work.
 - [[Building Burdens and Win Conditions]]
 - [[Evidence Ethics]]
 - [[Motion Types and Classification]]
+
+<!--nav-->
+---
+**Reading order (36/68):** ← Previous: [[Principled vs Practical Arguments]] · [[Core Debate Skills MOC|Section index]] · Next: [[Counterfactual and Status Quo]] →
+<!--/nav-->

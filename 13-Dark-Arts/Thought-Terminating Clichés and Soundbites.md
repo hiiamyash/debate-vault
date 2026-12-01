@@ -77,3 +77,8 @@ Collect ten clichés from a recent debate. For each write the underlying claim, 
 - Related: [[Stratagem 36 - Bewilder with BombastJargon]]
 - Related: [[Strategic Vagueness and Weasel Words]]
 - Map: [[Dark Arts MOC]]
+
+<!--nav-->
+---
+**Reading order (14/80):** ← Previous: [[Double Binds and False Dilemmas]] · [[Dark Arts MOC|Section index]] · Next: [[Rhetorical Question Closers]] →
+<!--/nav-->

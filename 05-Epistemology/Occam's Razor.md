@@ -88,3 +88,8 @@ Occam's Razor is a **powerful tool for attacking ad hoc theories, conspiracy cla
 - [[Bayesian Reasoning]]
 - [[Evidence Hierarchy]]
 - [[Critical Theory]]
+
+<!--nav-->
+---
+**Reading order (12/22):** ← Previous: [[Scientific Method and Falsifiability]] · [[Epistemology MOC|Section index]] · Next: [[Evidence Hierarchy]] →
+<!--/nav-->

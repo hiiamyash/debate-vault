@@ -72,3 +72,8 @@ Environmental debates are among the most evidence-intensive and morally weighty.
 - [[Motions - Politics and Governance|Politics and Governance Motions]]
 - [[Motions - International Relations|International Relations Motions]]
 - [[Economics Motions]]
+
+<!--nav-->
+---
+**Reading order (8/17):** ← Previous: [[Law Justice Motions]] · [[Motion Bank MOC|Section index]] · Next: [[Technology AI Motions]] →
+<!--/nav-->

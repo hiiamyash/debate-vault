@@ -173,3 +173,8 @@ The republican insight: absence of interference is insufficient. What matters is
 - Constitutional Design - Institutional implications
 - Utilitarianism - The consequentialist challenge
 - [[Deontology]] - The rights-based foundation
+
+<!--nav-->
+---
+**Reading order (23/35):** ← Previous: [[Anarchism]] · [[Political Philosophy MOC|Section index]] · Next: [[Communitarianism]] →
+<!--/nav-->

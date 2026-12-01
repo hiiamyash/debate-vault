@@ -59,3 +59,8 @@ The opponent delivers rapid, disjointed claims; refuses to engage depth; accuses
 - [[Refutation and Rebuttal]]
 - [[Strategic Thinking]]
 - [[Frame Control - Controlling the Question]]
+
+<!--nav-->
+---
+**Reading order (19/33):** ← Previous: [[Countering Gish Gallop]] · [[Counter Tactics MOC|Section index]] · Next: [[Countering Extension Abuses]] →
+<!--/nav-->

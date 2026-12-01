@@ -137,3 +137,8 @@ Debaters who apply all five canons typically outperform those who focus only on 
 - [[Stasis Theory]]
 - [[Definitions - Types and Fights]]
 - [[Cicero's Five Canons]] (this note)
+
+<!--nav-->
+---
+**Reading order (3/26):** ← Previous: [[Ethos Pathos Logos]] · [[Rhetoric and Language MOC|Section index]] · Next: [[Quintilian and the Ideal Orator]] →
+<!--/nav-->

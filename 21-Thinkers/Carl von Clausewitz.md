@@ -83,3 +83,8 @@ Fact-checked 2026-11-28 against:
 - Britannica, 'Carl von Clausewitz'
 - Stanford Encyclopedia of Philosophy, 'War'
 - On War, Howard and Paret translation / Graham translation (Gutenberg)
+
+<!--nav-->
+---
+**Reading order (22/48):** ← Previous: [[Nietzsche]] · [[Thinkers MOC|Section index]] · Next: [[Friedrich Hayek]] →
+<!--/nav-->

@@ -71,3 +71,8 @@ In a POI: **"Point of information: can you show the graph with the y-axis starti
 - [[Evidence and Statistics|Statistics MOC]]
 - [[Fallacies MOC]]
 - [[Core Debate Skills MOC|Core Debate Skills MOC: Evidence Analysis]]
+
+<!--nav-->
+---
+**Reading order (59/65):** ← Previous: [[Ecological Fallacy]] · [[Fallacies MOC|Section index]] · Next: [[P-Hacking]] →
+<!--/nav-->

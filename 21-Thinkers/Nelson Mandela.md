@@ -81,3 +81,8 @@ Fact-checked 2026-11-28 against:
 - Nelson Mandela Foundation (nelsonmandela.org) biography and Rivonia trial speech, 20 April 1964
 - Britannica, 'Nelson Mandela'
 - Nobel Peace Prize 1993 laureate page
+
+<!--nav-->
+---
+**Reading order (36/48):** ← Previous: [[B.R. Ambedkar]] · [[Thinkers MOC|Section index]] · Next: [[Saul Alinsky]] →
+<!--/nav-->

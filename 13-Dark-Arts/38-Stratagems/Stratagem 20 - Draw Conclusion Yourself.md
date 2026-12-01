@@ -96,3 +96,8 @@ Questions invite refusal. Statements invite acceptance. Having walked an opponen
 - Similar: [[Stratagem 4 - Conceal Your Game|Stratagem 4: Conceal Your Game]], [[Stratagem 7 - Yield Admissions Through Questions|Stratagem 7: Yield Admissions]], [[Stratagem 11 - Induction Trap|Stratagem 11: Induction Trap]]
 - Fallacy: [[Begging the Question]]
 - Thinker: [[Arthur Schopenhauer]]
+
+<!--nav-->
+---
+**Reading order (62/80):** ← Previous: [[Stratagem 19 - Make It General When Asked Specific]] · [[Dark Arts MOC|Section index]] · Next: [[Stratagem 21 - Meet Sophistry with Sophistry]] →
+<!--/nav-->

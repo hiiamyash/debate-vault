@@ -104,3 +104,8 @@ Consciousness grounds debates on **AI rights, animal welfare, abortion, anesthes
 - [[Free Will and Determinism]]
 - [[AI Consciousness]]
 - [[Reductionism and Emergence]]
+
+<!--nav-->
+---
+**Reading order (19/63):** ← Previous: [[Philosophy of Mind]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Personal Identity]] →
+<!--/nav-->

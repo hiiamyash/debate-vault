@@ -14,6 +14,46 @@ updated: 2026-11-29
 > [!abstract] About this section
 > Rhetoric and Language: 26 notes. Back to [[Home]].
 
+## Reading order
+
+Read the notes in this order, top to bottom. Each stage builds on the one before.
+
+### Classical foundations
+1. [[Classical Rhetoric - Sophists to Aristotle]]
+2. [[Ethos Pathos Logos]]
+3. [[Cicero's Five Canons]]
+4. [[Quintilian and the Ideal Orator]]
+5. [[Stasis Theory]]
+
+### Modern rhetoric
+6. [[Modern Rhetoric - Toulmin and Perelman]]
+7. [[Burke and Dramatism]]
+8. [[Booth and the Rhetoric of Fiction]]
+9. [[Pinker - Style and Clarity]]
+
+### Language and meaning
+10. [[Philosophy of Language - Wittgenstein]]
+11. [[Frege - Sense and Reference]]
+12. [[Grice - Conversational Implicature]]
+13. [[Speech Acts - Austin]]
+14. [[Vagueness and Ambiguity]]
+15. [[Essentially Contested Concepts]]
+16. [[Definitions - Types and Fights]]
+17. [[Winning Definitional Debates Fairly]]
+
+### Framing and devices
+18. [[Framing and Reframing]]
+19. [[Lakoff - Framing and Metaphor]]
+20. [[Metaphor and Analogy]]
+21. [[Narrative and Imagery]]
+22. [[Repetition, Rule of Three, Antithesis]]
+23. [[Rhetorical Question, Anaphora, Tricolon]]
+24. [[Contrast and Call-Back]]
+25. [[Speech-Writing Devices]]
+
+### In debate
+26. [[Debate Application - Language as Strategic Tool]]
+
 ## All notes (26)
 
 - [[Booth and the Rhetoric of Fiction]] — I.A

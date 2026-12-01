@@ -88,3 +88,8 @@ created: 2026-11-29
 - [[Refuting Statistics Live]] — the in-round skill built on these questions
 - [[Cherry-Picking]] — the selection tactics statistical literacy exposes
 - [[Attacking Evidence]] — the general rebuttal framework for evidence cards
+
+<!--nav-->
+---
+**Reading order (9/63):** ← Previous: [[Probabilistic Reasoning]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Magnitude Probability Timeframe]] →
+<!--/nav-->

@@ -120,3 +120,8 @@ To evaluate rights-based theories claims fairly:
 - [[Prima Facie Duties]] - Ross's view incorporates rights-like duties (justice, fidelity)
 - Natural Law and Legal Positivism - Theories of law and rights foundations
 - [[Running Principled vs Consequentialist Arguments]] - How metaethics affects debate strategy
+
+<!--nav-->
+---
+**Reading order (16/38):** ← Previous: [[Prima Facie Duties]] · [[Ethics MOC|Section index]] · Next: [[Act-Omission Distinction]] →
+<!--/nav-->

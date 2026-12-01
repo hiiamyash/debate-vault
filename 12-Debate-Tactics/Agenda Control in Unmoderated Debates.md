@@ -56,3 +56,8 @@ Run a ten-minute mock panel with a friend who interrupts. Your only goal is to g
 - [[Time Allocation and Strategic Dropping]]
 - [[Countering Interruption and Volume]]
 - [[Reading the Room - Judge and Audience]]
+
+<!--nav-->
+---
+**Reading order (9/40):** ← Previous: [[Reframing Attacks into Support]] · [[Debate Tactics MOC|Section index]] · Next: [[First 30 Seconds vs Last 30 Seconds]] →
+<!--/nav-->

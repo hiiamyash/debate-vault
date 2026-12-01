@@ -71,3 +71,8 @@ Rate from 1 to 5: pace, clarity, eye line, gestures, structure, weighing. Write 
 
 ## Privacy
 Store recordings safely and delete them when you no longer need them, especially if others appear in them.
+
+<!--nav-->
+---
+**Reading order (9/53):** ← Previous: [[Flow Practice with Recordings]] · [[Training and Drills MOC|Section index]] · Next: [[Writing Practice - 300-Word Essays]] →
+<!--/nav-->

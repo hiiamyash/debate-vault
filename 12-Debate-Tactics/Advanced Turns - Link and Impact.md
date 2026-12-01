@@ -58,3 +58,8 @@ Take five arguments from a past round. For each, write one link turn and one imp
 - [[Layered Even If]]
 - [[Kill Shot Technique]]
 - [[Weighing and Impact Calculation]]
+
+<!--nav-->
+---
+**Reading order (12/40):** ← Previous: [[Advanced Refutation]] · [[Debate Tactics MOC|Section index]] · Next: [[Reductio ad Absurdum Done Properly]] →
+<!--/nav-->

@@ -51,3 +51,8 @@ A debater who cannot manage adrenaline will often experience "blanking" during a
 - [[Persuasion Psychology Master Framework]]
 - [[Winning the Ballot vs Winning the Audience]]
 - [[Handling Identity-Based Attacks]]
+
+<!--nav-->
+---
+**Reading order (26/29):** ← Previous: [[Reading Nonverbal Cues]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Mindfulness and Pre-Round Routines]] →
+<!--/nav-->

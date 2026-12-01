@@ -66,3 +66,8 @@ Adjust to your schedule, but protect sleep and keep the routine the same each ti
 - [[Deliberate Practice Handbook]]
 - [[Daily 30-Minute Routine]]
 - [[Tournament Preparation and Performance]]
+
+<!--nav-->
+---
+**Reading order (28/29):** ← Previous: [[Mindfulness and Pre-Round Routines]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Resilience After a Bad Round]] →
+<!--/nav-->

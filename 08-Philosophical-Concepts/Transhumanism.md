@@ -82,3 +82,8 @@ Transhumanism arguments structure debates about genetic engineering, AI rights, 
 - [[Longtermism]]
 - [[AI Consciousness]]
 - [[Utilitarianism]]
+
+<!--nav-->
+---
+**Reading order (62/63):** ← Previous: [[Surveillance]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Existential Risk]] →
+<!--/nav-->

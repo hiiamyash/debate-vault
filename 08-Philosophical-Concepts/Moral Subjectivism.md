@@ -86,3 +86,8 @@ The position needs to be separated from its neighbours:
 - [[Moral Anti-Realism]] — the family subjectivism belongs to
 - [[Moral Realism]] — the position subjectivism denies
 - [[Relativism vs Objectivity]] — the epistemological version of the same axis
+
+<!--nav-->
+---
+**Reading order (39/63):** ← Previous: [[Naturalistic Fallacy (Metaethics)]] · [[Philosophical Concepts MOC|Section index]] · Next: [[Simple vs. Complex Expressivism]] →
+<!--/nav-->

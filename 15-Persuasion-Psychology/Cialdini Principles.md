@@ -74,3 +74,8 @@ These principles explain why some arguments *feel* convincing regardless of logi
 - [[Cialdini Principles]]
 - [[Cialdini Principles]]
 - [[Persuasion Psychology MOC]]
+
+<!--nav-->
+---
+**Reading order (6/29):** ← Previous: [[Authority Without Arrogance]] · [[Persuasion Psychology MOC|Section index]] · Next: [[Cialdini Principles - Reciprocity and Commitment]] →
+<!--/nav-->

@@ -69,3 +69,8 @@ Women's societies and debating clubs shaped the history of public speaking, and 
 - [[Understanding Motions]]
 - [[Refutation and Rebuttal]]
 - [[History of Debate]]
+
+<!--nav-->
+---
+**Reading order (32/32):** ← Previous: [[Supreme Court]] · [[Debate Formats MOC|Section index]]
+<!--/nav-->
