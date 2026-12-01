@@ -6,7 +6,7 @@ folder: 21-Thinkers
 tags: [thinker, philosophy/ethics, politics/liberalism]
 born: 1947
 died: living
-era: Contemporary philosophy: ethics, law and political theory
+era: "Contemporary philosophy: ethics, law and political theory"
 status: draft
 author: claude
 created: 2026-11-28
