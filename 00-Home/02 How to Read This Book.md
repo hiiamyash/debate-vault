@@ -84,5 +84,5 @@ The tactics are described so that you can recognise and counter them, and so tha
 
 <!--nav-->
 ---
-**Reading order (2/9):** ← Previous: [[01 Start Here|Start Here]] · [[09 Home|Home]] · Next: [[03 The Debate Lord Concept|The Debate Lord Concept]] →
+**Reading order (2/9):** ← Previous: [[01 Start Here|Start Here]] · [[00 Home|Home]] · Next: [[03 The Debate Lord Concept|The Debate Lord Concept]] →
 <!--/nav-->

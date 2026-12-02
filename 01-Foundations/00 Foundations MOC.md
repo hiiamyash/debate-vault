@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Foundations MOC
 
 > [!abstract] About this section
-> Foundations: 23 notes. Back to [[09 Home|Home]].
+> Foundations: 23 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -80,4 +80,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (1): [[18 Argument Mapping|Argument Mapping]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

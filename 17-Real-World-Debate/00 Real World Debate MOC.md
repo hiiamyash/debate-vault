@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Real World Debate MOC
 
 > [!abstract] About this section
-> Real World Debate: 44 notes. Back to [[09 Home|Home]].
+> Real World Debate: 44 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -125,4 +125,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (11): [[33 Academic Thesis Defense and Conferences|Academic Thesis Defense and Conferences]], [[24 Blowback Dynamics and Streisand Effect|Blowback Dynamics and Streisand Effect]], [[32 Legal Exposure in Real-World Debates|Legal Exposure in Real-World Debates]], [[18 Persuasion at Scale|Persuasion at Scale]], [[40 Power and Bias in Circuits|Power and Bias in Circuits]], [[44 Real-World Debate Master Synthesis|Real-World Debate Master Synthesis]], [[37 Repeated vs One-Shot Games|Repeated vs One-Shot Games]], [[38 Reputation Capital as Strategic Asset|Reputation Capital as Strategic Asset]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

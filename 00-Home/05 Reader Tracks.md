@@ -244,7 +244,7 @@ created: 2026-11-28
 ---
 
 ## Related
-- [[09 Home|Home]]
+- [[00 Home|Home]]
 - [[01 Start Here|Start Here]]
 - [[08 Debate Lord Code|Debate Lord Code]]
 - [[00 Training and Drills MOC|Training and Drills MOC]]
@@ -252,5 +252,5 @@ created: 2026-11-28
 
 <!--nav-->
 ---
-**Reading order (5/9):** ← Previous: [[04 Debate Myths Debunked|Debate Myths Debunked]] · [[09 Home|Home]] · Next: [[06 Debater Learning Map|Debater Learning Map]] →
+**Reading order (5/9):** ← Previous: [[04 Debate Myths Debunked|Debate Myths Debunked]] · [[00 Home|Home]] · Next: [[06 Debater Learning Map|Debater Learning Map]] →
 <!--/nav-->

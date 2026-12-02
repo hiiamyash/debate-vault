@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Dark Arts MOC
 
 > [!abstract] About this section
-> Dark Arts: 80 notes. Back to [[09 Home|Home]].
+> Dark Arts: 80 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -208,4 +208,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (58): [[40 Adapting Mid-Debate - No Fixed Playbook|Adapting Mid-Debate - No Fixed Playbook]], [[19 Anchoring Numbers and Framing Statistics|Anchoring Numbers and Framing Statistics]], [[18 Cherry-Picking and Selective Baselines|Cherry-Picking and Selective Baselines]], [[39 Cold Reading Opponent Tells|Cold Reading Opponent Tells]], [[41 Counter - Unpacking and Re-Framing Live|Counter - Unpacking and Re-Framing Live]], [[06 Defining Win - Ballot, Audience, Concession, Narrative|Defining Win - Ballot, Audience, Concession, Narrative]], [[13 Double Binds and False Dilemmas|Double Binds and False Dilemmas]], [[05 Eristic - Art of Winning Regardless of Truth|Eristic - Art of Winning Regardless of Truth]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

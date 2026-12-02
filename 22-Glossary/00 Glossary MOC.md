@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Glossary MOC
 
 > [!abstract] About this section
-> Glossary: 39 notes. Back to [[09 Home|Home]].
+> Glossary: 39 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -110,4 +110,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (4): [[04 Argumentation|Argumentation]], [[05 Burden of Proof|Burden of Proof]], [[36 Economic Terms Master Index|Economic Terms Master Index]], [[01 Glossary A-Z|Glossary A-Z]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

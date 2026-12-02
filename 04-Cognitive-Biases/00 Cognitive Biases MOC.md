@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Cognitive Biases MOC
 
 > [!abstract] About this section
-> Cognitive Biases: 44 notes. Back to [[09 Home|Home]].
+> Cognitive Biases: 44 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -125,4 +125,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (1): [[36 Terror Management Theory|Terror Management Theory]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

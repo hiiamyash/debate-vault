@@ -83,5 +83,5 @@ Redo this self-assessment every two months and log your scores ([[12 Progress Be
 
 <!--nav-->
 ---
-**Reading order (7/9):** ← Previous: [[06 Debater Learning Map|Debater Learning Map]] · [[09 Home|Home]] · Next: [[08 Debate Lord Code|Debate Lord Code]] →
+**Reading order (7/9):** ← Previous: [[06 Debater Learning Map|Debater Learning Map]] · [[00 Home|Home]] · Next: [[08 Debate Lord Code|Debate Lord Code]] →
 <!--/nav-->

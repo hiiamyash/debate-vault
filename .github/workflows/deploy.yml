@@ -30,7 +30,7 @@ jobs:
           rm -rf quartz/content
           mkdir quartz/content
           rsync -a --exclude='.git' --exclude='.github' --exclude='.obsidian' --exclude='_templates' --exclude='.gitignore' vault/ quartz/content/
-          cp "vault/00-Home/Home.md" quartz/content/index.md
+          cp "vault/00-Home/00 Home.md" quartz/content/index.md
           sed -i "s|baseUrl: \".*\"|baseUrl: \"${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}\"|" quartz/quartz.config.ts
       - name: Build
         working-directory: quartz

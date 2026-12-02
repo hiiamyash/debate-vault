@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Debate Tactics MOC
 
 > [!abstract] About this section
-> Debate Tactics: 40 notes. Back to [[09 Home|Home]].
+> Debate Tactics: 40 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -120,4 +120,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (30): [[26 Advanced Questioning|Advanced Questioning]], [[11 Advanced Refutation|Advanced Refutation]], [[12 Advanced Turns - Link and Impact|Advanced Turns - Link and Impact]], [[09 Agenda Control in Unmoderated Debates|Agenda Control in Unmoderated Debates]], [[31 Anticipating Opponents and Pre-Empts|Anticipating Opponents and Pre-Empts]], [[29 Concession Judo|Concession Judo]], [[19 Counter-Model and Counter-Proposal|Counter-Model and Counter-Proposal]], [[22 Crystallization|Crystallization]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

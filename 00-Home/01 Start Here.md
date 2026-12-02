@@ -19,7 +19,7 @@ The Debate Lord Vault is an **interlinked knowledge graph**, not a linear book. 
 
 ### Core Principles
 1. **Atomic Notes** — Each note covers one concept, tactic, fallacy, format, or person
-2. **Bidirectional Links** — `[[09 Home|Home]]` connect related ideas; use the graph view to explore
+2. **Bidirectional Links** — `[[00 Home|Home]]` connect related ideas; use the graph view to explore
 3. **MOCs (Maps of Content)** — Each folder has a `* MOC.md` that indexes and organizes its notes
 4. **Templates** — Consistent structure makes scanning and learning faster
 
@@ -108,7 +108,7 @@ Open [[00 Training and Drills MOC|Training and Drills MOC]] and pick one drill t
 > Filter the graph by tag (e.g., `#tactic/clean` or `#fallacy/relevance`) to see sub-networks.
 
 > [!tip] Create Your Own Links
-> As you learn, add `[[09 Home|Home]]` from your daily notes or personal MOCs to vault notes. The vault grows with you.
+> As you learn, add `[[00 Home|Home]]` from your daily notes or personal MOCs to vault notes. The vault grows with you.
 
 ---
 
@@ -122,7 +122,7 @@ Open [[00 Training and Drills MOC|Training and Drills MOC]] and pick one drill t
 ---
 
 ## Related
-- [[09 Home|Home]]
+- [[00 Home|Home]]
 - [[05 Reader Tracks|Reader Tracks]]
 - [[08 Debate Lord Code|Debate Lord Code]]
 - [[00 Foundations MOC|Foundations MOC]]
@@ -132,5 +132,5 @@ Open [[00 Training and Drills MOC|Training and Drills MOC]] and pick one drill t
 
 <!--nav-->
 ---
-**Reading order (1/9):** [[09 Home|Home]] · Next: [[02 How to Read This Book|How to Read This Book]] →
+**Reading order (1/9):** [[00 Home|Home]] · Next: [[02 How to Read This Book|How to Read This Book]] →
 <!--/nav-->

@@ -109,7 +109,7 @@ This vault classifies tactics by ethical valence. Know where the line is.
 ---
 
 ## Related
-- [[09 Home|Home]]
+- [[00 Home|Home]]
 - [[01 Start Here|Start Here]]
 - [[05 Reader Tracks|Reader Tracks]]
 - [[05 The Debater's Mindset|The Debater's Mindset]]
@@ -118,5 +118,5 @@ This vault classifies tactics by ethical valence. Know where the line is.
 
 <!--nav-->
 ---
-**Reading order (8/9):** ← Previous: [[07 Self-Assessment|Self-Assessment]] · [[09 Home|Home]]
+**Reading order (8/9):** ← Previous: [[07 Self-Assessment|Self-Assessment]] · [[00 Home|Home]]
 <!--/nav-->

@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Persuasion Psychology MOC
 
 > [!abstract] About this section
-> Persuasion Psychology: 29 notes. Back to [[09 Home|Home]].
+> Persuasion Psychology: 29 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -95,4 +95,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (2): [[14 Cultural Adaptation|Cultural Adaptation]], [[01 Persuasion Psychology Master Framework|Persuasion Psychology Master Framework]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

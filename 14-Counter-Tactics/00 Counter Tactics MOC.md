@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Counter Tactics MOC
 
 > [!abstract] About this section
-> Counter Tactics: 33 notes. Back to [[09 Home|Home]].
+> Counter Tactics: 33 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -103,4 +103,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (10): [[32 Counter Steelmanning|Counter Steelmanning]], [[28 Countering Emotional Manipulation|Countering Emotional Manipulation]], [[20 Countering Extension Abuses|Countering Extension Abuses]], [[29 Countering Gaslighting and DARVO|Countering Gaslighting and DARVO]], [[31 Countering Interruption and Volume|Countering Interruption and Volume]], [[25 Countering Sealioning|Countering Sealioning]], [[19 Countering Speed and Spreading|Countering Speed and Spreading]], [[11 Countering Technical Jargon as Shield|Countering Technical Jargon as Shield]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

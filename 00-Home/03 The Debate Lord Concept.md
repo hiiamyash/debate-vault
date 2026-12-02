@@ -60,5 +60,5 @@ Students, coaches, and anyone who argues for work or for fun. Choose a track in 
 
 <!--nav-->
 ---
-**Reading order (3/9):** ← Previous: [[02 How to Read This Book|How to Read This Book]] · [[09 Home|Home]] · Next: [[04 Debate Myths Debunked|Debate Myths Debunked]] →
+**Reading order (3/9):** ← Previous: [[02 How to Read This Book|How to Read This Book]] · [[00 Home|Home]] · Next: [[04 Debate Myths Debunked|Debate Myths Debunked]] →
 <!--/nav-->

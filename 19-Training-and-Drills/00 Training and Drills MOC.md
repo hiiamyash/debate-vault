@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Training and Drills MOC
 
 > [!abstract] About this section
-> Training and Drills: 53 notes. Back to [[09 Home|Home]].
+> Training and Drills: 53 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -148,4 +148,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (5): [[43 5-Question Trap|5-Question Trap]], [[39 Extension Finding Drill|Extension Finding Drill]], [[40 Kill-Shot Writing|Kill-Shot Writing]], [[38 Meta-Weighing Drill|Meta-Weighing Drill]], [[48 Reconstruct Speech from Flow|Reconstruct Speech from Flow]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

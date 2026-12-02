@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Motion Bank MOC
 
 > [!abstract] About this section
-> Motion Bank: 17 notes. Back to [[09 Home|Home]].
+> Motion Bank: 17 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -65,4 +65,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (5): [[07 Law Justice Motions|Law Justice Motions]], [[02 Motion Analysis Sketches - 50 Key Motions|Motion Analysis Sketches - 50 Key Motions]], [[05 Motions - International Relations|Motions - International Relations]], [[17 Motions - Regret, Narrative, Actor|Motions - Regret, Narrative, Actor]], [[09 Technology AI Motions|Technology AI Motions]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

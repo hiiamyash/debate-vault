@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Judging and Coaching MOC
 
 > [!abstract] About this section
-> Judging and Coaching: 25 notes. Back to [[09 Home|Home]].
+> Judging and Coaching: 25 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -83,4 +83,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (4): [[11 Adjudication Core and Judge Recruitment|Adjudication Core and Judge Recruitment]], [[12 Judging and Coaching Master Guide|Judging and Coaching Master Guide]], [[08 Panel Adjudication Dynamics|Panel Adjudication Dynamics]], [[25 Running Tournaments and Tabulation|Running Tournaments and Tabulation]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

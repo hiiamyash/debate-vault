@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Speech Roles and Teamwork MOC
 
 > [!abstract] About this section
-> Speech Roles and Teamwork: 21 notes. Back to [[09 Home|Home]].
+> Speech Roles and Teamwork: 21 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -77,4 +77,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (3): [[12 Final Speech Craft - Vision, Emotion, Logic|Final Speech Craft - Vision, Emotion, Logic]], [[11 Reply Speeches - WSDC and Australs|Reply Speeches - WSDC and Australs]], [[16 Three-Clashes Model|Three-Clashes Model]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

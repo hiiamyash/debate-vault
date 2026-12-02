@@ -244,7 +244,7 @@ created: 2026-11-28
 ---
 
 ## Related
-- [[09 Home|Home]]
+- [[00 Home|Home]]
 - [[01 Start Here|Start Here]]
 - [[05 Reader Tracks|Reader Tracks]]
 - [[08 Debate Lord Code|Debate Lord Code]]

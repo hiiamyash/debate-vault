@@ -65,5 +65,5 @@ When you catch yourself thinking a myth, ask what evidence supports it. Often it
 
 <!--nav-->
 ---
-**Reading order (4/9):** ← Previous: [[03 The Debate Lord Concept|The Debate Lord Concept]] · [[09 Home|Home]] · Next: [[05 Reader Tracks|Reader Tracks]] →
+**Reading order (4/9):** ← Previous: [[03 The Debate Lord Concept|The Debate Lord Concept]] · [[00 Home|Home]] · Next: [[05 Reader Tracks|Reader Tracks]] →
 <!--/nav-->

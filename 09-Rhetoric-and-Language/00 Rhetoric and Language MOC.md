@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Rhetoric and Language MOC
 
 > [!abstract] About this section
-> Rhetoric and Language: 26 notes. Back to [[09 Home|Home]].
+> Rhetoric and Language: 26 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -89,4 +89,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (3): [[15 Essentially Contested Concepts|Essentially Contested Concepts]], [[11 Frege - Sense and Reference|Frege - Sense and Reference]], [[10 Philosophy of Language - Wittgenstein|Philosophy of Language - Wittgenstein]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

@@ -176,5 +176,5 @@ Pick one debate by any of the people above (or anyone else) and take notes in fo
 
 <!--nav-->
 ---
-**Reading order (6/9):** ← Previous: [[05 Reader Tracks|Reader Tracks]] · [[09 Home|Home]] · Next: [[07 Self-Assessment|Self-Assessment]] →
+**Reading order (6/9):** ← Previous: [[05 Reader Tracks|Reader Tracks]] · [[00 Home|Home]] · Next: [[07 Self-Assessment|Self-Assessment]] →
 <!--/nav-->

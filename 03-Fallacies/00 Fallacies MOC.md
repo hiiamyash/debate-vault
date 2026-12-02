@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Fallacies MOC
 
 > [!abstract] About this section
-> Fallacies: 65 notes. Back to [[09 Home|Home]].
+> Fallacies: 65 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -173,4 +173,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (1): [[65 Kafkatrapping|Kafkatrapping]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

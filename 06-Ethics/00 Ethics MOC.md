@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Ethics MOC
 
 > [!abstract] About this section
-> Ethics: 38 notes. Back to [[09 Home|Home]].
+> Ethics: 38 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -118,4 +118,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (9): [[09 Aggregation Problems|Aggregation Problems]], [[38 Attacking Moral Frameworks Without Ad Hominem|Attacking Moral Frameworks Without Ad Hominem]], [[28 Contractualism - Scanlon|Contractualism - Scanlon]], [[35 Error Theory|Error Theory]], [[14 Kant's Categorical Imperative|Kant's Categorical Imperative]], [[11 Longtermism|Longtermism]], [[23 MacIntyre and Narrative Virtue|MacIntyre and Narrative Virtue]], [[37 Moral Uncertainty|Moral Uncertainty]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

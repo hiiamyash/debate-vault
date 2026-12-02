@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Thinkers MOC
 
 > [!abstract] About this section
-> Thinkers: 48 notes. Back to [[09 Home|Home]].
+> Thinkers: 48 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -131,4 +131,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (48): [[11 Adam Smith|Adam Smith]], [[18 Alexis de Tocqueville|Alexis de Tocqueville]], [[38 Amartya Sen|Amartya Sen]], [[45 Amos Tversky|Amos Tversky]], [[03 Aristotle|Aristotle]], [[20 Arthur Schopenhauer|Arthur Schopenhauer]], [[35 B.R. Ambedkar|B.R. Ambedkar]], [[22 Carl von Clausewitz|Carl von Clausewitz]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

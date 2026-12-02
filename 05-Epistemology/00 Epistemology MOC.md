@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Epistemology MOC
 
 > [!abstract] About this section
-> Epistemology: 22 notes. Back to [[09 Home|Home]].
+> Epistemology: 22 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -81,4 +81,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (5): [[14 Bayesian Reasoning|Bayesian Reasoning]], [[18 Hume's Guillotine|Hume's Guillotine]], [[15 Paradigms and Research Programs|Paradigms and Research Programs]], [[04 Reliabilism|Reliabilism]], [[16 Replication Crisis|Replication Crisis]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Core Debate Skills MOC
 
 > [!abstract] About this section
-> Core Debate Skills: 68 notes. Back to [[09 Home|Home]].
+> Core Debate Skills: 68 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -174,4 +174,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (29): [[26 Argumentation and Structure|Argumentation and Structure]], [[50 Attacking Evidence|Attacking Evidence]], [[51 Attacking Impacts|Attacking Impacts]], [[49 Attacking Warrants|Attacking Warrants]], [[22 Building a Personal Knowledge Base|Building a Personal Knowledge Base]], [[24 Case Files for Common Topics|Case Files for Common Topics]], [[32 Case Themes and Team Line|Case Themes and Team Line]], [[61 Choosing a Weighing Mechanism|Choosing a Weighing Mechanism]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

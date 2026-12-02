@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Case Studies MOC
 
 > [!abstract] About this section
-> Case Studies: 22 notes. Back to [[09 Home|Home]].
+> Case Studies: 22 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -77,4 +77,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (22): [[09 Buckley-Baldwin Cambridge 1965|Buckley-Baldwin Cambridge 1965]], [[10 Buckley-Vidal 1968|Buckley-Vidal 1968]], [[02 Cicero vs Catiline|Cicero vs Catiline]], [[22 Debate Lord Capstone Case Studies|Debate Lord Capstone Case Studies]], [[21 EUDC and Regional Championship Finals|EUDC and Regional Championship Finals]], [[05 Gandhi-Ambedkar Debates|Gandhi-Ambedkar Debates]], [[13 Intelligence Squared Debates|Intelligence Squared Debates]], [[08 Kennedy Nixon Presidential Debate 1960|Kennedy Nixon Presidential Debate 1960]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

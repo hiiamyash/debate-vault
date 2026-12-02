@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Debate Formats MOC
 
 > [!abstract] About this section
-> Debate Formats: 32 notes. Back to [[09 Home|Home]].
+> Debate Formats: 32 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -99,4 +99,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (6): [[06 BP Closing Half Strategy|BP Closing Half Strategy]], [[01 Master Format Guide|Master Format Guide]], [[29 Moot Court|Moot Court]], [[18 Policy Stock Issues and Topicality|Policy Stock Issues and Topicality]], [[25 Political and Televised Debates|Political and Televised Debates]], [[31 Supreme Court|Supreme Court]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

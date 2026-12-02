@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Philosophical Concepts MOC
 
 > [!abstract] About this section
-> Philosophical Concepts: 63 notes. Back to [[09 Home|Home]].
+> Philosophical Concepts: 63 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -167,4 +167,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (35): [[23 AI Consciousness|AI Consciousness]], [[36 Absurdism|Absurdism]], [[22 Animal Minds|Animal Minds]], [[06 Causation|Causation]], [[25 Compatibilism and Incompatibilism|Compatibilism and Incompatibilism]], [[19 Consciousness and the Hard Problem|Consciousness and the Hard Problem]], [[07 Counterfactuals and Possible Worlds|Counterfactuals and Possible Worlds]], [[55 Critical Theory|Critical Theory]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

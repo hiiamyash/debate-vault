@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Formal Logic MOC
 
 > [!abstract] About this section
-> Formal Logic: 28 notes. Back to [[09 Home|Home]].
+> Formal Logic: 28 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -94,4 +94,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Intermediate** (14): [[12 Biconditional Introduction and Elimination|Biconditional Introduction and Elimination]], [[23 Burden of Proof and Negative Claims|Burden of Proof and Negative Claims]], [[19 Conditional Proof|Conditional Proof]], [[22 Dilemmas and False Dilemmas|Dilemmas and False Dilemmas]], [[17 Existential Instantiation and Generalization|Existential Instantiation and Generalization]], [[24 Logic for Everyday Arguments|Logic for Everyday Arguments]], [[26 Modal Logic Basics|Modal Logic Basics]], [[27 Paradoxes - Liar and Sorites|Paradoxes - Liar and Sorites]] ...
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]

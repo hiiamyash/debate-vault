@@ -12,7 +12,7 @@ updated: 2026-11-29
 # Political Philosophy MOC
 
 > [!abstract] About this section
-> Political Philosophy: 35 notes. Back to [[09 Home|Home]].
+> Political Philosophy: 35 notes. Back to [[00 Home|Home]].
 
 ## Reading order
 
@@ -104,4 +104,4 @@ Read the notes in this order, top to bottom. Each stage builds on the one before
 - **Advanced** (4): [[13 Egalitarianism vs Sufficientarianism vs Prioritarianism|Egalitarianism vs Sufficientarianism vs Prioritarianism]], [[29 Fascism as Analytical Category|Fascism as Analytical Category]], [[34 International Law and Sovereignty|International Law and Sovereignty]], [[11 Rawls' Theory of Justice|Rawls' Theory of Justice]]
 
 ## Related maps
-- [[09 Home|Home]]
+- [[00 Home|Home]]
