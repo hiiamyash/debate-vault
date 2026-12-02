@@ -32,6 +32,22 @@ jobs:
           rsync -a --exclude='.git' --exclude='.github' --exclude='.obsidian' --exclude='_templates' --exclude='.gitignore' vault/ quartz/content/
           cp "vault/00-Home/00 Home.md" quartz/content/index.md
           sed -i "s|baseUrl: \".*\"|baseUrl: \"${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}\"|" quartz/quartz.config.ts
+      - name: Show reading-order numbers in site titles
+        run: |
+          python3 - <<'PY'
+          import os,re
+          for r,d,f in os.walk('quartz/content'):
+              for x in f:
+                  m=re.match(r'^(\d+) (.+)\.md$',x)
+                  if not m: continue
+                  p=os.path.join(r,x); t=open(p,encoding='utf8').read()
+                  fm=re.match(r'^---\n(.*?)\n---\n',t,re.S)
+                  if not fm: continue
+                  head=fm.group(1)
+                  new=m.group(1)+' '+m.group(2)
+                  head2=re.sub(r'(?m)^title:.*$','title: "'+new.replace('"','\\"')+'"',head,count=1)
+                  open(p,'w',encoding='utf8').write('---\n'+head2+'\n---\n'+t[fm.end():])
+          PY
       - name: Build
         working-directory: quartz
         run: |
